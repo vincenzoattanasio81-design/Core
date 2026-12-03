@@ -329,7 +329,7 @@ return [
     'pr_ProviderStatusUnreachable' => 'Провайдер недоступний',
     'pr_ProviderStatusUnregistered' => 'Втрата реєстрації',
     'pr_QualifyInstructionsIAX' => 'При включенні цієї опції Asterisk буде відправляти SIP Options пакети. Це необхідно для підтримки NAT тунелювання на вашому маршрутизаторі.',
-    'pr_QualifySessionTooltip_desc' => 'При включенні MikoPBX буде відправляти SIP OPTIONS пакети з вказаною частотою.',
+    'pr_QualifySessionTooltip_desc' => 'При включенні Attanasionet PBX-Voip буде відправляти SIP OPTIONS пакети з вказаною частотою.',
     'pr_QualifySessionTooltip_header' => 'Підтримка NAT сесії',
     'pr_QualifySessionTooltip_purpose' => 'Призначення',
     'pr_QualifySessionTooltip_purpose_desc' => 'Підтримка NAT тунелювання на маршрутизаторі та перевірка доступності провайдера.',

@@ -14,7 +14,7 @@
             display: flex;
             justify-content: center;
             align-items: center;
-            background: #f1f4f5; /* Стандартный фон MikoPBX */
+            background: #f1f4f5; /* Стандартный фон Attanasionet PBX-Voip */
         }
 
         .oauth-callback-container {

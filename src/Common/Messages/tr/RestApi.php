@@ -842,7 +842,7 @@ return [
     'rest_schema_system_language' => 'Mevcut sistem dili',
     'rest_schema_system_datetime' => 'Geçerli sistem tarihi ve saati',
     'rest_schema_system_status' => 'İşlem yürütme durumu',
-    'rest_schema_system_current_version' => 'MikoPBX\'in mevcut ürün yazılımı sürümü',
+    'rest_schema_system_current_version' => 'Attanasionet PBX-Voip\'in mevcut ürün yazılımı sürümü',
     'rest_schema_system_has_updates' => 'Güncellemelerin mevcut olduğunu gösteren işaret',
     'rest_schema_system_last_check' => 'Son güncelleme kontrolü tarihi ve saati',
     'rest_schema_system_firmware_list' => 'Mevcut ürün yazılımı sürümlerinin listesi',
@@ -1116,7 +1116,7 @@ return [
     // MISC
     // ============================================================================
     'rest_password' => 'Şifre',
-    'rest_MikoPBXSupportName' => 'MikoPBX Desteği',
+    'rest_Attanasionet PBX-VoipSupportName' => 'Attanasionet PBX-Voip Desteği',
     // ============================================================================
     // API Resource Descriptions (unified for API and UI empty state placeholders)
     // ============================================================================
@@ -1138,11 +1138,11 @@ return [
     'rest_Fail2Ban_ApiDescription' => 'Fail2Ban saldırı önleme sisteminin kapsamlı yönetimi. Engelleme politikaları, zaman aşımı süreleri ve IP beyaz listeleri yapılandırmak için tekil REST işlemleri sağlar. Tekrarlanan başarısız kimlik doğrulama girişimlerini tespit ettikten sonra kötü amaçlı IP adreslerini otomatik olarak engeller.',
     'rest_Files_ApiDescription' => 'Kapsamlı dosya yönetimi işlemleri. Dosya okuma, yükleme ve silme için REST işlemleri, ayrıca parçalı yüklemeler ve aygıt yazılımı indirmeleri için özel yöntemler sunar. Resumable.js protokolü aracılığıyla hem basit PUT yüklemelerini hem de devam ettirilebilir parçalı yüklemeleri destekler.',
     'rest_Firewall_ApiDescription' => 'Kapsamlı güvenlik duvarı kuralı yönetimi. Ağ erişim kontrol kuralları için tam CRUD işlemleri sağlar, ayrıca engellenen IP\'leri yönetmek, güvenlik duvarını etkinleştirmek/devre dışı bırakmak ve varsayılan yapılandırmaları almak için özel yöntemler sunar.',
-    'rest_FirewallBouncer_ApiDescription' => 'Harici güvenlik duvarı uygulama köprüsü. Harici bouncerların (cs-firewall-bouncer, cs-cloudflare-bouncer vb.) MikoPBX engelleme kararlarını host iptables\'a, bulut güvenlik gruplarına veya CDN edge politikalarına uygulayabilmesi için CrowdSec-LAPI uyumlu bir karar akışı sunar — konteynerin host güvenlik duvarını yönetemediği Docker bridge dağıtımlarında HTTP/web koruması için gereklidir.',
+    'rest_FirewallBouncer_ApiDescription' => 'Harici güvenlik duvarı uygulama köprüsü. Harici bouncerların (cs-firewall-bouncer, cs-cloudflare-bouncer vb.) Attanasionet PBX-Voip engelleme kararlarını host iptables\'a, bulut güvenlik gruplarına veya CDN edge politikalarına uygulayabilmesi için CrowdSec-LAPI uyumlu bir karar akışı sunar — konteynerin host güvenlik duvarını yönetemediği Docker bridge dağıtımlarında HTTP/web koruması için gereklidir.',
     'rest_fwbouncer_Export' => 'Kararları dışa aktar (LAPI akışı)',
     'rest_fwbouncer_ExportDesc' => 'CrowdSec-LAPI formatında tüm aktif engelleme kararlarını döndürür. MVP davranışı: her yoklamada "new" alanında tam anlık görüntü döndürülür, "deleted" her zaman boştur. Bouncerlar kararları idempotent olarak uygular.',
     'rest_fwbouncer_Whitelist' => 'Export whitelist (operator allow-list)',
-    'rest_fwbouncer_WhitelistDesc' => 'Return operator-defined whitelist as a flat JSON array of IP/CIDR strings. Custom MikoPBX endpoint (not part of CrowdSec LAPI) — stock cs-firewall-bouncer ignores it. Useful for MikoPBX-aware integrations that want server-side whitelist consistency with NetworkFilters.',
+    'rest_fwbouncer_WhitelistDesc' => 'Return operator-defined whitelist as a flat JSON array of IP/CIDR strings. Custom Attanasionet PBX-Voip endpoint (not part of CrowdSec LAPI) — stock cs-firewall-bouncer ignores it. Useful for Attanasionet PBX-Voip-aware integrations that want server-side whitelist consistency with NetworkFilters.',
     'rest_response_200_fwbouncer_whitelist' => 'Whitelist returned successfully',
     'rest_response_200_fwbouncer_export' => 'CrowdSec LAPI anlık görüntüsü başarıyla döndürüldü',
     'rest_schema_fwbouncer_new' => 'Aktif engelleme kararları',
@@ -1169,18 +1169,18 @@ return [
     'rest_IaxProviders_ApiDescription' => 'İnternet Asterisk eXchange (IAX) protokolü üzerinden trunking için kapsamlı IAX sağlayıcı yönetimi. IAX, Asterisk sunucuları arasında verimli trunking bağlantıları için tasarlanmış bir VoIP protokolüdür. Sağlayıcı kaydı, durum izleme, bağlantı testi ve istatistik takibi içerir.',
     'rest_IncomingRoutes_ApiDescription' => 'Çağrı yönlendirme ve DID işleme için kapsamlı gelen arama yönlendirme yönetimi. Sağlayıcı tabanlı yönlendirme, numara kalıbı eşleştirme, öncelik yönetimi, zaman aşımı ayarları, dahili numara yönlendirme ve sesli mesaj oynatma özelliklerini içerir.',
     'rest_IvrMenu_ApiDescription' => 'Otomatik çağrı yönlendirme ve self-servis için kapsamlı IVR menü yönetimi. Özelleştirilebilir menü seçenekleri, zaman aşımı yönetimi, ses dosyası atama, sayısal navigasyon ve karmaşık otomatik operatör sistemleri oluşturmak için esnek yönlendirme kuralları içerir.',
-    'rest_License_ApiDescription' => 'MikoPBX sistemi için lisans yönetimi. Lisans etkinleştirme, doğrulama, anahtar yönetimi, ürün özelliği yakalama, ölçüm gönderme ve lisans sunucusu bağlantı doğrulamasını içerir.',
+    'rest_License_ApiDescription' => 'Attanasionet PBX-Voip sistemi için lisans yönetimi. Lisans etkinleştirme, doğrulama, anahtar yönetimi, ürün özelliği yakalama, ölçüm gönderme ve lisans sunucusu bağlantı doğrulamasını içerir.',
     'rest_MailSettings_ApiDescription' => 'Sistem bildirimleri ve uyarıları için posta sunucusu yapılandırmasını yönetin. Gmail, Outlook ve diğer sağlayıcılar için OAuth2 dahil olmak üzere SMTP kimlik doğrulamasını destekler. Bağlantı testi ve otomatik belirteç yenileme özelliklerini içerir.',
     'rest_Modules_ApiDescription' => 'PBX işlevselliğini genişletmek için kapsamlı uzantı modülleri yönetimi. Depodan veya paketten modül kurulumu, güncellemeler, etkinleştirme/devre dışı bırakma işlemleri, meta veri alma ve otomatik bağımlılık yönetimi içerir.',
-    'rest_Network_ApiDescription' => 'MikoPBX sistem ağ yapılandırma yönetimi. Ağ arayüzü yönetimi (Ethernet, VLAN), IP adresi yapılandırması (DHCP, Statik), ağ geçidi ayarları, DNS yapılandırması ve VoIP bağlantıları için NAT/STUN ayarlarını içerir.',
+    'rest_Network_ApiDescription' => 'Attanasionet PBX-Voip sistem ağ yapılandırma yönetimi. Ağ arayüzü yönetimi (Ethernet, VLAN), IP adresi yapılandırması (DHCP, Statik), ağ geçidi ayarları, DNS yapılandırması ve VoIP bağlantıları için NAT/STUN ayarlarını içerir.',
     'rest_NetworkFilters_ApiDescription' => 'Kullanıcı arayüzü açılır listeleri için ağ filtrelerine (güvenlik duvarı kuralları) salt okunur erişim. Kategoriye göre filtrelemeyi (SIP, IAX, AMI, API) destekler ve özel bir localhost seçeneği içerir. Filtre oluşturmak/güncellemek için Güvenlik Duvarı API\'sini kullanın.',
     'rest_OffWorkTimes_ApiDescription' => 'İş saatleri dışında gelen çağrıları yönetmek için zamana dayalı yönlendirme koşulları. Zaman aralıklarının (günlük, haftalık, belirli tarihler), tatil planlamasının, işlem yönlendirmesinin (dahili hatta yönlendirme, ses oynatma) ve önceliğe dayalı kural değerlendirmesinin tanımlanmasını içerir.',
-    'rest_OpenAPI_ApiDescription' => 'MikoPBX REST API için OpenAPI spesifikasyon ve dokümantasyon yönetimi. API dokümantasyonuna, ACL kurallarına, doğrulama şemalarına ve meta verilere erişim sağlar. Tekil kaynak modeli—yalnızca bir spesifikasyon vardır. Tüm uç noktalar güvenlik için kimlik doğrulaması gerektirir.',
+    'rest_OpenAPI_ApiDescription' => 'Attanasionet PBX-Voip REST API için OpenAPI spesifikasyon ve dokümantasyon yönetimi. API dokümantasyonuna, ACL kurallarına, doğrulama şemalarına ve meta verilere erişim sağlar. Tekil kaynak modeli—yalnızca bir spesifikasyon vardır. Tüm uç noktalar güvenlik için kimlik doğrulaması gerektirir.',
     'rest_OutboundRoutes_ApiDescription' => 'Çağrıları harici sağlayıcılara yönlendirmek için giden arama yönlendirme yönetimi. Numara kalıbı eşleştirme (ön eklere dayalı), sağlayıcı seçimi, öncelik tabanlı rota seçimi, rakam manipülasyonu ve hat yedekleme desteğini içerir.',
     'rest_Providers_ApiDescription' => 'Hem SIP hem de IAX sağlayıcılarını görüntülemek ve izlemek için kapsamlı VoIP sağlayıcı yönetimi. Bu salt okunur uç nokta, tüm sağlayıcı türlerine birleşik erişim sağlar. Oluşturma/güncelleme/silme işlemleri için türe özgü uç noktaları kullanın: /api/v3/sip-providers veya /api/v3/iax-providers. Sağlayıcılar benzersiz tanımlayıcılarla (PROV-XXX formatı) tanımlanır ve tür, durum veya kayıt durumuna göre filtrelenebilir. Gerçek zamanlı durum izleme, geçmiş veri alma ve istatistik izleme desteği sunar.',
     'rest_SipProviders_ApiDescription' => 'Oturum Başlatma Protokolü (SIP) trunking için kapsamlı SIP sağlayıcı yönetimi. SIP, ses ve video iletişimi için sektör standardı VoIP protokolüdür. Sağlayıcı kaydı, durum izleme, bağlantı testi ve istatistik takibi içerir.',
     'rest_SoundFiles_ApiDescription' => 'IVR menüleri, bekleme müziği, anonslar ve sistem uyarıları için ses dosyalarını yönetir. Ses dosyaları için yükleme, dönüştürme, oynatma ve CRUD işlemlerini destekler. Sistem uyumlu formatlara otomatik dönüştürme ile birden fazla ses formatını işler.',
-    'rest_Storage_ApiDescription' => 'MikoPBX için kapsamlı depolama ve disk yönetimi. Bu tekil kaynak, disk seçimi, bağlama noktaları, kullanım istatistikleri ve dosya sistemi işlemleri de dahil olmak üzere depolama yapılandırmasına erişim sağlar. Çağrı kaydı saklama sürelerini yönetir, disk alanı kullanımını izler ve depolama aygıtlarını biçimlendirme ve bağlama araçları sunar. Depolama kapasitesini ve veri saklama politikalarını yöneten sistem yöneticileri için vazgeçilmezdir.',
+    'rest_Storage_ApiDescription' => 'Attanasionet PBX-Voip için kapsamlı depolama ve disk yönetimi. Bu tekil kaynak, disk seçimi, bağlama noktaları, kullanım istatistikleri ve dosya sistemi işlemleri de dahil olmak üzere depolama yapılandırmasına erişim sağlar. Çağrı kaydı saklama sürelerini yönetir, disk alanı kullanımını izler ve depolama aygıtlarını biçimlendirme ve bağlama araçları sunar. Depolama kapasitesini ve veri saklama politikalarını yöneten sistem yöneticileri için vazgeçilmezdir.',
     'rest_schema_provider_did_custom_header' => 'DID için özel SIP başlığı',
     'rest_schema_ms_password' => 'SMTP şifresi (düz metin veya oturum açma yöntemleri için)',
     'rest_schema_file_resumable_id' => 'ID\'yi Yükle (Resumable.js)',
@@ -1218,7 +1218,7 @@ return [
     'rest_Syslog_ApiDescription' => 'Sistem günlük yönetimi ve teşhis araçları. Sistem günlüklerine erişim, günlük filtreleme, ağ paketi yakalama ve arşiv oluşturma imkanı sağlar. Sorun giderme ve sistem izleme için vazgeçilmezdir.',
     'rest_System_ApiDescription' => 'Tekil bir sistem genelinde yönetim kaynağı. Güç yönetimi (yeniden başlatma, kapatma), sağlık izleme (ping, checkAuth), tarih/saat işlemleri, dil ayarları, ses dönüştürme, sistem güncellemeleri ve fabrika ayarlarına sıfırlama sağlar.',
     'rest_schema_am_perm_config_write' => 'UpdateConfig aracılığıyla yapılandırmayı değiştirme izni.',
-    'rest_TimeSettings_ApiDescription' => 'MikoPBX için kapsamlı zaman ve saat dilimi yönetimi. Bu tekil kaynak, saat dilimi seçimi, NTP sunucu ayarları ve manuel zaman ayarlamaları dahil olmak üzere sistem zaman yapılandırmasına erişim sağlar. Doğru çağrı zaman damgaları, planlanmış görev yürütme ve sistem günlüklerinin ilişkilendirilmesi için gereklidir. İzole ağlar için NTP aracılığıyla otomatik zaman senkronizasyonunu veya manuel zaman ayarını destekler.',
+    'rest_TimeSettings_ApiDescription' => 'Attanasionet PBX-Voip için kapsamlı zaman ve saat dilimi yönetimi. Bu tekil kaynak, saat dilimi seçimi, NTP sunucu ayarları ve manuel zaman ayarlamaları dahil olmak üzere sistem zaman yapılandırmasına erişim sağlar. Doğru çağrı zaman damgaları, planlanmış görev yürütme ve sistem günlüklerinin ilişkilendirilmesi için gereklidir. İzole ağlar için NTP aracılığıyla otomatik zaman senkronizasyonunu veya manuel zaman ayarını destekler.',
     'rest_UserPageTracker_ApiDescription' => 'Yönetim arayüzü sayfalarındaki kullanıcı etkinliğini izler. Hangi yöneticilerin hangi sayfaları görüntülediğini takip etmek için sayfa görüntülemelerini ve çıkışlarını kaydeder. Bu, oturum yönetimi, etkinlik izleme ve eş zamanlı düzenleme sırasında çakışmaları önlemek için kullanılır.',
     'rest_Users_ApiDescription' => 'Yönetim arayüzüne erişim için kullanıcı hesabı yönetimi. Tam CRUD işlemlerini ve e-posta kullanılabilirliğini kontrol etmek için özel yöntemleri destekler. Kullanıcılar yönetim arayüzünde kimlik doğrulaması yapabilir ve dil ve avatar gibi kişiselleştirilmiş ayarlara sahip olabilirler.',
     'rest_Search_ApiDescription' => 'Herhangi bir varlığa ve sayfaya hızlı erişim için küresel sistem araması. Veritabanı varlıkları (kullanıcılar, sağlayıcılar, kuyruklar vb.) ve statik menü sayfaları dahil olmak üzere tüm mevcut öğelere birleşik erişim sağlar. Sayı, ad veya arama dizinine göre filtrelemeyi destekler ve sonuçlar siz yazarken yüklenir.',
@@ -1433,7 +1433,7 @@ return [
     // OpenAPI Documentation REST API
     // ============================================================================
     'rest_openapi_GetSpec' => 'OpenAPI spesifikasyonunu edinin.',
-    'rest_openapi_GetSpecDesc' => 'MikoPBX REST API\'sinin OpenAPI 3.1 spesifikasyonunun tamamını JSON veya YAML formatında döndürür.',
+    'rest_openapi_GetSpecDesc' => 'Attanasionet PBX-Voip REST API\'sinin OpenAPI 3.1 spesifikasyonunun tamamını JSON veya YAML formatında döndürür.',
     'rest_openapi_GetAcl' => 'ACL API kurallarını alın',
     'rest_openapi_GetAclDesc' => 'Meta verilerden çıkarılan tüm API uç noktaları için erişim kurallarını (ACL\'ler) döndürür.',
     'rest_openapi_GetSchemas' => 'Doğrulama şemalarını edinin',
@@ -2227,7 +2227,7 @@ return [
     'rest_system_RebootDesc' => 'İşletim sisteminin yeniden başlatılması başlatılıyor.',
     'rest_system_ConvertAudioFile' => 'Ses dosyasını dönüştür',
     'rest_system_ConvertAudioFileDesc' => 'Bir ses dosyasını Asterisk tarafından desteklenen bir formata dönüştürme',
-    'rest_system_UpgradeDesc' => 'MikoPBX\'i yeni sürüme güncelleme işlemine başlanıyor.',
+    'rest_system_UpgradeDesc' => 'Attanasionet PBX-Voip\'i yeni sürüme güncelleme işlemine başlanıyor.',
     'rest_system_RestoreDefault' => 'Varsayılan ayarları geri yükle',
     'rest_system_RestoreDefaultDesc' => 'Tüm sistem ayarlarını fabrika varsayılanlarına sıfırla',
     'rest_system_ChangeLanguage' => 'Sistem dilini değiştirin',
@@ -2306,7 +2306,7 @@ return [
     'rest_tag_S3Storage' => 'S3 Bulut Depolama',
     'rest_schema_gs_use_webrtc' => 'WebRTC desteğini etkinleştirin',
     'rest_schema_module_name' => 'Modül adı',
-    'rest_schema_module_min_pbx_version' => 'MikoPBX\'in minimum gerekli sürümü',
+    'rest_schema_module_min_pbx_version' => 'Attanasionet PBX-Voip\'in minimum gerekli sürümü',
     'rest_schema_module_offset' => 'Sayfalama için kaydırma',
     // NetworkFilters specific parameters
     'rest_param_nf_category' => 'Filtreleme kategorisi (SIP, IAX, AMI, API)',
@@ -2370,8 +2370,8 @@ return [
  * REST API translations for OpenAPI documentation
  * These translations are used in REST API controllers and OpenAPI specification generation
  */
-    'rest_MikoPBXRestAPIHeader' => 'MikoPBX REST API',
-    'rest_MikoPBXRestAPIDescription' => 'MikoPBX\'i yönetmek ve yapılandırmak için tam teşekküllü bir REST API.',
+    'rest_Attanasionet PBX-VoipRestAPIHeader' => 'Attanasionet PBX-Voip REST API',
+    'rest_Attanasionet PBX-VoipRestAPIDescription' => 'Attanasionet PBX-Voip\'i yönetmek ve yapılandırmak için tam teşekküllü bir REST API.',
     'rest_Passkeys_ApiDescription' => 'Parolasız giriş için WebAuthn parola yönetimi ve kimlik doğrulaması. Güvenli biyometrik ve donanım anahtarı kimlik doğrulaması için FIDO2/WebAuthn standartlarını destekler. Kimliği doğrulanmış kullanıcılar için bir kayıt işlemi ve genel erişim için bir kimlik doğrulama işlemi sağlar.',
     'rest_Passwords_ApiDescription' => 'Şifre doğrulama ve oluşturma için şifre yönetim araçları. Şifre gücü doğrulaması, güvenli şifre oluşturma, sözlük saldırısı kontrolü ve birden fazla şifre için toplu işlemler içerir.',
     'rest_Sip_ApiDescription' => 'SIP cihaz durumu ve istatistiklerinin izlenmesi. SIP uç noktaları, eşler ve kayıt defterleri için gerçek zamanlı durum bilgileri sağlar. Bu arayüz yalnızca izleme amaçlıdır; cihaz yapılandırması Uzantılar API\'si aracılığıyla yönetilir.',

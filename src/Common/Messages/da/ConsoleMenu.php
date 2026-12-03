@@ -32,7 +32,7 @@ return [
     'cm_SelectLogAndMode' => 'Vælg en log- og visningstilstand',
     /**
  * Console menu translations (Russian)
- * Переводы для SSH консольного меню MikoPBX
+ * Переводы для SSH консольного меню Attanasionet PBX-Voip
  */
     // Menu titles and actions
     'cm_ChooseAction' => 'Vælg en handling',

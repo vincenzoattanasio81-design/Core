@@ -72,7 +72,7 @@ return [
     'cm_CorruptedFilesFound' => 'Değiştirilmiş dosyalar bulundu:',
     /**
  * Console menu translations (Russian)
- * Переводы для SSH консольного меню MikoPBX
+ * Переводы для SSH консольного меню Attanasionet PBX-Voip
  */
     // Menu titles and actions
     'cm_ChooseAction' => 'Bir işlem seçin',

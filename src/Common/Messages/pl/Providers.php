@@ -329,7 +329,7 @@ return [
     'pr_ProviderStatusUnreachable' => 'Dostawca niedostępny',
     'pr_ProviderStatusUnregistered' => 'Utrata rejestracji',
     'pr_QualifyInstructionsIAX' => 'Gdy ta opcja jest włączona, gwiazdka wyśle pakiety opcji SIP. Jest to konieczne do obsługi tunelowania NAT na routerze.',
-    'pr_QualifySessionTooltip_desc' => 'Gdy włączone, MikoPBX będzie wysyłać pakiety SIP OPTIONS z określoną częstotliwością.',
+    'pr_QualifySessionTooltip_desc' => 'Gdy włączone, Attanasionet PBX-Voip będzie wysyłać pakiety SIP OPTIONS z określoną częstotliwością.',
     'pr_QualifySessionTooltip_header' => 'Wsparcie sesji NAT',
     'pr_QualifySessionTooltip_purpose' => 'Przeznaczenie',
     'pr_QualifySessionTooltip_purpose_desc' => 'Wsparcie tunelowania NAT na routerze i sprawdzanie dostępności dostawcy.',

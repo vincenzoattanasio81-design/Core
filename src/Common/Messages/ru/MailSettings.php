@@ -1,6 +1,6 @@
 <?php
 /*
- * MikoPBX - free phone system for small business
+ * Attanasionet PBX-Voip - free phone system for small business
  * Copyright © 2017-2025 Alexey Portnov and Nikolay Beketov
  *
  * This program is free software: you can redistribute it and/or modify
@@ -430,7 +430,7 @@ return [
     'ms_EmailNotification_Voicemail_HelpText' => 'Вы можете прослушать запись, открыв прикреплённый к письму аудиофайл.',
 
     // Login Notifications
-    'ms_EmailNotification_Login_Subject' => 'Вход в панель администратора MikoPBX',
+    'ms_EmailNotification_Login_Subject' => 'Вход в панель администратора Attanasionet PBX-Voip',
     'ms_EmailNotification_Login_Preheader' => 'Обнаружен новый вход в систему',
     'ms_EmailNotification_Login_Message' => 'Зафиксирован вход в административную панель вашей АТС.',
     'ms_EmailNotification_Login_Username' => 'Пользователь',
@@ -483,12 +483,12 @@ return [
     'ms_EmailNotification_SSHPassword_IPAddress' => 'IP адрес',
     'ms_EmailNotification_SSHPassword_Time' => 'Время изменения',
     'ms_EmailNotification_SSHPassword_SecurityNotice' => 'Предупреждение безопасности',
-    'ms_EmailNotification_SSHPassword_SecurityAction' => 'SSH пароль был изменен вне веб-интерфейса MikoPBX. Если это были не вы, немедленно проверьте настройки безопасности.',
+    'ms_EmailNotification_SSHPassword_SecurityAction' => 'SSH пароль был изменен вне веб-интерфейса Attanasionet PBX-Voip. Если это были не вы, немедленно проверьте настройки безопасности.',
     'ms_EmailNotification_SSHPassword_ReviewSecuritySettings' => 'Проверить настройки безопасности',
     'ms_EmailNotification_SSHPassword_Footer' => 'Это критическое уведомление безопасности. Игнорирование этого сообщения может привести к компрометации системы.',
 
     // System Problems Notifications
-    'ms_EmailNotification_SystemProblems_Subject' => 'Обнаружены проблемы в работе MikoPBX',
+    'ms_EmailNotification_SystemProblems_Subject' => 'Обнаружены проблемы в работе Attanasionet PBX-Voip',
     'ms_EmailNotification_SystemProblems_Preheader' => 'Требуется внимание администратора',
     'ms_EmailNotification_SystemProblems_Message' => 'В системе обнаружено проблем: %count%. Требуется ваше внимание.',
     'ms_EmailNotification_SystemProblems_DetectedProblems' => 'Обнаруженные проблемы',

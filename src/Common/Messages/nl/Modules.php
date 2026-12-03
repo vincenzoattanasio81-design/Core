@@ -57,7 +57,7 @@ return [
     'ext_ModuleChangeStatusError' => 'Problemen bij het wijzigen van de modulestatus',
     'ext_ModuleChangedObjects' => 'De volgende objecten gewijzigd',
     'ext_ModuleChangelogTab' => 'Versiegeschiedenis',
-    'ext_ModuleDependsHigherVersion' => '%version% of een nieuwere versie van MikoPBX is vereist om de module te installeren',
+    'ext_ModuleDependsHigherVersion' => '%version% of een nieuwere versie van Attanasionet PBX-Voip is vereist om de module te installeren',
     'ext_ModuleDescriptionTab' => 'Modulebeschrijving',
     'ext_ModuleDisabledStatusDisabled' => 'Module uitgeschakeld',
     'ext_ModuleDisabledStatusEnabled' => 'Module inbegrepen',
@@ -90,7 +90,7 @@ return [
     'ext_SettingsForModule' => 'Module-instellingen:',
     'ext_ShowModuleItemAtMainMenu' => 'Toon module in zijbalk',
     'ext_ShowModuleRepoDetails' => 'Open een gedetailleerde modulebeschrijving',
-    'ext_SystemVersionRequired' => 'Minimaal compatibele versie van MikoPBX',
+    'ext_SystemVersionRequired' => 'Minimaal compatibele versie van Attanasionet PBX-Voip',
     'ext_TableColumnDescription' => 'Module naam',
     'ext_TableColumnDeveloper' => 'Ontwikkelaar',
     'ext_TableColumnVersion' => 'Versie',
@@ -117,8 +117,8 @@ return [
     // Module package validation errors
     'ext_FileNotFound' => 'Modulebestand niet gevonden: %filePath%',
     // Module compatibility validation
-    'ext_ModuleIncompatibleWithVersion' => 'Module %module% is niet compatibel met de huidige versie van MikoPBX.',
-    'ext_ModuleMethodSignatureIncompatibility' => 'Module %module% is incompatibel met de huidige versie van MikoPBX: incompatibiliteit van methodesignatuur gedetecteerd',
+    'ext_ModuleIncompatibleWithVersion' => 'Module %module% is niet compatibel met de huidige versie van Attanasionet PBX-Voip.',
+    'ext_ModuleMethodSignatureIncompatibility' => 'Module %module% is incompatibel met de huidige versie van Attanasionet PBX-Voip: incompatibiliteit van methodesignatuur gedetecteerd',
     'ext_ConfigureModule' => 'Module configureren',
     'ext_ConfirmUpdate' => 'Update toepassen',
     'ext_FailedToLoadChangelog' => 'Kon de changelog niet laden vanuit de repository. Probeer het later opnieuw.',

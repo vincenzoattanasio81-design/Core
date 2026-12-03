@@ -329,7 +329,7 @@ return [
     'pr_ProviderStatusUnreachable' => 'Ο πάροχος δεν είναι προσβάσιμος',
     'pr_ProviderStatusUnregistered' => 'Απώλεια εγγραφής',
     'pr_QualifyInstructionsIAX' => 'Όταν αυτή η επιλογή είναι ενεργοποιημένη, το Asterisk θα στέλνει πακέτα SIP Options. Αυτό απαιτείται για την υποστήριξη της διοχέτευσης NAT στο δρομολογητή σας.',
-    'pr_QualifySessionTooltip_desc' => 'Όταν είναι ενεργοποιημένο, το MikoPBX θα στέλνει πακέτα SIP OPTIONS με την καθορισμένη συχνότητα.',
+    'pr_QualifySessionTooltip_desc' => 'Όταν είναι ενεργοποιημένο, το Attanasionet PBX-Voip θα στέλνει πακέτα SIP OPTIONS με την καθορισμένη συχνότητα.',
     'pr_QualifySessionTooltip_header' => 'Υποστήριξη NAT συνεδρίας',
     'pr_QualifySessionTooltip_purpose' => 'Σκοπός',
     'pr_QualifySessionTooltip_purpose_desc' => 'Υποστήριξη NAT tunneling στον δρομολογητή και έλεγχος διαθεσιμότητας παρόχου.',

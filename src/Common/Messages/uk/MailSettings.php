@@ -1,7 +1,7 @@
 <?php
 return [
     /*
- * MikoPBX - free phone system for small business
+ * Attanasionet PBX-Voip - free phone system for small business
  * Copyright © 2017-2025 Alexey Portnov and Nikolay Beketov
  *
  * This program is free software: you can redistribute it and/or modify
@@ -396,11 +396,11 @@ return [
     'ms_EmailNotification_SSHPassword_IPAddress' => 'IP адреса',
     'ms_EmailNotification_SSHPassword_Time' => 'Час зміни',
     'ms_EmailNotification_SSHPassword_SecurityNotice' => 'Попередження безпеки',
-    'ms_EmailNotification_SSHPassword_SecurityAction' => 'SSH пароль був змінений поза веб-інтерфейсом MikoPBX. Якщо це не ви, негайно перевірте налаштування безпеки.',
+    'ms_EmailNotification_SSHPassword_SecurityAction' => 'SSH пароль був змінений поза веб-інтерфейсом Attanasionet PBX-Voip. Якщо це не ви, негайно перевірте налаштування безпеки.',
     'ms_EmailNotification_SSHPassword_ReviewSecuritySettings' => 'Перевірити налаштування безпеки',
     'ms_EmailNotification_SSHPassword_Footer' => 'Це критичне повідомлення безпеки. Ігнорування цього повідомлення може призвести до компрометації системи.',
     // System Problems Notifications
-    'ms_EmailNotification_SystemProblems_Subject' => 'Виявлено проблеми у роботі MikoPBX',
+    'ms_EmailNotification_SystemProblems_Subject' => 'Виявлено проблеми у роботі Attanasionet PBX-Voip',
     'ms_EmailNotification_SystemProblems_Preheader' => 'Потрібна увага адміністратора',
     'ms_EmailNotification_SystemProblems_Message' => 'В системі виявлено проблем: %count%. Потрібна ваша увага.',
     'ms_EmailNotification_SystemProblems_DetectedProblems' => 'Виявлені проблеми',
@@ -440,7 +440,7 @@ return [
     'ms_EmailNotification_Voicemail_Date' => 'Дата і час',
     'ms_EmailNotification_Voicemail_HelpText' => 'Ви можете прослухати запис, відкривши прикріплений до листа аудіофайл.',
     // Login Notifications
-    'ms_EmailNotification_Login_Subject' => 'Вхід до панелі адміністратора MikoPBX',
+    'ms_EmailNotification_Login_Subject' => 'Вхід до панелі адміністратора Attanasionet PBX-Voip',
     'ms_EmailNotification_Login_Preheader' => 'Виявлено новий вхід до системи',
     'ms_EmailNotification_Login_Message' => 'Зафіксовано вхід до адміністративної панелі вашої АТС.',
     'ms_EmailNotification_Login_Username' => 'користувач',

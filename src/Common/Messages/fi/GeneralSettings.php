@@ -1,7 +1,7 @@
 <?php
 return [
     /*
- * MikoPBX - free phone system for small business
+ * Attanasionet PBX-Voip - free phone system for small business
  * Copyright © 2017-2023 Alexey Portnov and Nikolay Beketov
  *
  * This program is free software: you can redistribute it and/or modify
@@ -447,7 +447,7 @@ return [
     'gs_AJAMEnabledTooltip_disable_2' => 'Käytetään vain suoraa AMI-yhteyttä',
     'gs_AJAMEnabledTooltip_disable_3' => 'Avoimen porttien minimointivaatimukset',
     'gs_AJAMEnabledTooltip_warning_header' => 'Tärkeää:',
-    'gs_AJAMEnabledTooltip_warning' => 'Jotkut MikoPBX-moduulit voivat käyttää AJAM:ia toiminnassaan',
+    'gs_AJAMEnabledTooltip_warning' => 'Jotkut Attanasionet PBX-Voip-moduulit voivat käyttää AJAM:ia toiminnassaan',
     'gs_AJAMEnabledTooltip_note' => 'AJAM käyttää samoja tunnistetietoja kuin AMI-managerit',
     // SSHAuthorizedKeys tooltip
     'gs_SSHAuthorizedKeysTooltip_header' => 'Valtuutetut SSH-avaimet',
@@ -499,7 +499,7 @@ return [
     'gs_WEBHTTPSPublicKeyTooltip_desc' => 'SSL/TLS-sertifikaatin julkinen osa HTTPS-yhteyksien salaamiseen ja siirrettävien tietojen suojaamiseen.',
     'gs_WEBHTTPSPublicKeyTooltip_what_is' => 'Mikä SSL-sertifikaatti on:',
     'gs_WEBHTTPSPublicKeyTooltip_what_is_desc' => 'Digitaalinen asiakirja, joka vahvistaa palvelimen aitouden ja tarjoaa tietojen salauksen selaimen ja palvelimen välillä',
-    'gs_WEBHTTPSPublicKeyTooltip_where_used' => 'Missä käytetään MikoPBX:ssä:',
+    'gs_WEBHTTPSPublicKeyTooltip_where_used' => 'Missä käytetään Attanasionet PBX-Voip:ssä:',
     'gs_WEBHTTPSPublicKeyTooltip_used_nginx' => 'HTTPS-pääsy web-käyttöliittymään (Nginx)',
     'gs_WEBHTTPSPublicKeyTooltip_used_webrtc' => 'WebRTC-yhteydet (pakollinen selainpuheluille)',
     'gs_WEBHTTPSPublicKeyTooltip_used_ajam' => 'Turvalliset AJAM-yhteydet HTTPS:n kautta',
@@ -507,7 +507,7 @@ return [
     'gs_WEBHTTPSPublicKeyTooltip_format' => 'Sertifikaatin muoto:',
     'gs_WEBHTTPSPublicKeyTooltip_format_desc' => 'PEM-muoto, alkaa -----BEGIN CERTIFICATE----- ja päättyy -----END CERTIFICATE-----',
     'gs_WEBHTTPSPublicKeyTooltip_obtain' => 'Tavat hankkia sertifikaatti:',
-    'gs_WEBHTTPSPublicKeyTooltip_obtain_letsencrypt' => 'Let\'s Encrypt -moduuli MikoPBX:lle - automaattinen ilmaisten sertifikaattien hankkiminen ja päivittäminen',
+    'gs_WEBHTTPSPublicKeyTooltip_obtain_letsencrypt' => 'Let\'s Encrypt -moduuli Attanasionet PBX-Voip:lle - automaattinen ilmaisten sertifikaattien hankkiminen ja päivittäminen',
     'gs_WEBHTTPSPublicKeyTooltip_obtain_ca' => 'Osto sertifikaattiviranomaiselta (DigiCert, Comodo, GlobalSign)',
     'gs_WEBHTTPSPublicKeyTooltip_obtain_self' => 'Itse allekirjoitettu sertifikaatti (luodaan automaattisesti, mutta aiheuttaa varoituksia selaimissa)',
     'gs_WEBHTTPSPublicKeyTooltip_chain' => 'Sertifikaattiketju:',
@@ -545,7 +545,7 @@ return [
     'gs_SendMetricsTooltip_collected_errors' => 'JavaScript-virheet web-käyttöliittymässä',
     'gs_SendMetricsTooltip_collected_crashes' => 'PHP-poikkeukset ja kriittiset backend-virheet',
     'gs_SendMetricsTooltip_collected_performance' => 'Suorituskykymittarit ja vastausajat',
-    'gs_SendMetricsTooltip_collected_version' => 'MikoPBX-versio ja asennetut moduulit',
+    'gs_SendMetricsTooltip_collected_version' => 'Attanasionet PBX-Voip-versio ja asennetut moduulit',
     'gs_SendMetricsTooltip_collected_environment' => 'Ympäristön tyyppi (production/development)',
     'gs_SendMetricsTooltip_benefits' => 'Käyttöönoton edut:',
     'gs_SendMetricsTooltip_benefit_quick_fixes' => 'Automaattiset ilmoitukset kehittäjille ongelmista',

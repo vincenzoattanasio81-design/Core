@@ -329,7 +329,7 @@ return [
     'pr_ProviderStatusUnreachable' => 'პროვაიდერი მიუწვდომელი',
     'pr_ProviderStatusUnregistered' => 'რეგისტრაციის დაკარგვა',
     'pr_QualifyInstructionsIAX' => 'ამ ოფციის ჩართვისას Asterisk გააგზავნის SIP OPTIONS პაკეტებს. ეს აუცილებელია NAT გვირაბის მხარდასაჭერად თქვენს როუტერზე.',
-    'pr_QualifySessionTooltip_desc' => 'ჩართვისას, MikoPBX გააგზავნის SIP OPTIONS პაკეტებს მითითებული სიხშირით.',
+    'pr_QualifySessionTooltip_desc' => 'ჩართვისას, Attanasionet PBX-Voip გააგზავნის SIP OPTIONS პაკეტებს მითითებული სიხშირით.',
     'pr_QualifySessionTooltip_header' => 'NAT სესიის მხარდაჭერა',
     'pr_QualifySessionTooltip_purpose' => 'დანიშნულება',
     'pr_QualifySessionTooltip_purpose_desc' => 'NAT გვირაბის მხარდაჭერა როუტერზე და პროვაიდერის ხელმისაწვდომობის შემოწმება.',

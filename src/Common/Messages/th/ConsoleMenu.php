@@ -75,7 +75,7 @@ return [
     'cm_SubnetValidationFailed' => 'คำนำหน้าไม่ถูกต้อง IPv4: 1-32 (เช่น 24), IPv6: 1-128 (เช่น 64)',
     /**
  * Console menu translations (Russian)
- * Переводы для SSH консольного меню MikoPBX
+ * Переводы для SSH консольного меню Attanasionet PBX-Voip
  */
     // Menu titles and actions
     'cm_ChooseAction' => 'เลือกการกระทำ',

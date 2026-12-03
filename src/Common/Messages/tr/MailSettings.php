@@ -1,7 +1,7 @@
 <?php
 return [
     /*
- * MikoPBX - free phone system for small business
+ * Attanasionet PBX-Voip - free phone system for small business
  * Copyright © 2017-2025 Alexey Portnov and Nikolay Beketov
  *
  * This program is free software: you can redistribute it and/or modify
@@ -374,7 +374,7 @@ return [
     // Security Log Growth Notifications
     'ms_EmailNotification_SecurityLog_Subject' => 'Güvenlik Uyarısı: Güvenlik kayıtlarında şüpheli etkinlik tespit edildi.',
     'ms_EmailNotification_SecurityLog_Preheader' => 'Asterisk güvenlik günlüğünde hızlı büyüme tespit edildi.',
-    'ms_EmailNotification_SSHPassword_SecurityAction' => 'SSH şifresi MikoPBX web arayüzünün dışında değiştirildi. Eğer bunu siz yapmadıysanız, güvenlik ayarlarınızı hemen kontrol edin.',
+    'ms_EmailNotification_SSHPassword_SecurityAction' => 'SSH şifresi Attanasionet PBX-Voip web arayüzünün dışında değiştirildi. Eğer bunu siz yapmadıysanız, güvenlik ayarlarınızı hemen kontrol edin.',
     'ms_EmailNotification_SMTPTest_Encryption' => 'Şifreleme',
     'ms_EmailNotification_SMTPTest_Authentication' => 'Kimlik Doğrulama',
     'ms_EmailNotification_SMTPTest_FromAddress' => 'Gönderenin adresi',
@@ -403,7 +403,7 @@ return [
     'ms_EmailNotification_SSHPassword_ReviewSecuritySettings' => 'Güvenlik ayarlarını kontrol edin.',
     'ms_EmailNotification_SSHPassword_Footer' => 'Bu kritik bir güvenlik uyarısıdır. Bu mesajı görmezden gelmemeniz sisteminizin güvenliğinin tehlikeye girmesine neden olabilir.',
     // System Problems Notifications
-    'ms_EmailNotification_SystemProblems_Subject' => 'MikoPBX\'te sorunlar tespit edildi.',
+    'ms_EmailNotification_SystemProblems_Subject' => 'Attanasionet PBX-Voip\'te sorunlar tespit edildi.',
     'ms_EmailNotification_SystemProblems_Preheader' => 'Yöneticinin ilgisi gereklidir',
     'ms_EmailNotification_SystemProblems_Message' => 'Sistem dikkatinizi gerektiren %count% sorun tespit etti.',
     'ms_EmailNotification_SystemProblems_DetectedProblems' => 'Tespit edilen sorunlar',
@@ -435,7 +435,7 @@ return [
     'ms_EmailNotification_Voicemail_Date' => 'Tarih ve saat',
     'ms_EmailNotification_Voicemail_HelpText' => 'Ekteki ses dosyasını açarak kaydı dinleyebilirsiniz.',
     // Login Notifications
-    'ms_EmailNotification_Login_Subject' => 'MikoPBX yönetim paneline giriş yapın.',
+    'ms_EmailNotification_Login_Subject' => 'Attanasionet PBX-Voip yönetim paneline giriş yapın.',
     'ms_EmailNotification_Login_Preheader' => 'Yeni giriş tespit edildi.',
     'ms_EmailNotification_Login_Message' => 'PBX\'inizin yönetim paneline giriş yapıldığı tespit edildi.',
     'ms_EmailNotification_Login_Username' => 'kullanıcı',

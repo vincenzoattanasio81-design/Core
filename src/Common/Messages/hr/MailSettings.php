@@ -1,7 +1,7 @@
 <?php
 return [
     /*
- * MikoPBX - free phone system for small business
+ * Attanasionet PBX-Voip - free phone system for small business
  * Copyright © 2017-2025 Alexey Portnov and Nikolay Beketov
  *
  * This program is free software: you can redistribute it and/or modify
@@ -381,7 +381,7 @@ return [
     'ms_EmailNotification_Voicemail_Date' => 'Datum i vrijeme',
     'ms_EmailNotification_Voicemail_HelpText' => 'Snimku možete preslušati otvaranjem priložene audio datoteke.',
     // Login Notifications
-    'ms_EmailNotification_Login_Subject' => 'Prijava na administratorsku ploču MikoPBX-a',
+    'ms_EmailNotification_Login_Subject' => 'Prijava na administratorsku ploču Attanasionet PBX-Voip-a',
     'ms_EmailNotification_Login_Preheader' => 'Otkrivena nova prijava',
     'ms_EmailNotification_Login_Username' => 'korisnik',
     'ms_EmailNotification_Login_IPAddress' => 'IP adresa',
@@ -399,7 +399,7 @@ return [
     'ms_EmailNotification_SSHPassword_Subject' => 'Upozorenje: SSH lozinka je promijenjena.',
     'ms_EmailNotification_SSHPassword_Preheader' => 'SSH lozinka je promijenjena',
     'ms_EmailNotification_SSHPassword_SecurityNotice' => 'Sigurnosno upozorenje',
-    'ms_EmailNotification_SSHPassword_SecurityAction' => 'SSH lozinka je promijenjena izvan web sučelja MikoPBX-a. Ako to niste bili vi, odmah provjerite sigurnosne postavke.',
+    'ms_EmailNotification_SSHPassword_SecurityAction' => 'SSH lozinka je promijenjena izvan web sučelja Attanasionet PBX-Voip-a. Ako to niste bili vi, odmah provjerite sigurnosne postavke.',
     'ms_EmailNotification_SMTPTest_SMTPServer' => 'SMTP poslužitelj',
     'ms_EmailNotification_SMTPTest_Port' => 'Luka',
     'ms_EmailNotification_SMTPTest_Encryption' => 'Šifriranje',
@@ -466,5 +466,5 @@ return [
     'ms_EmailNotification_SSHPassword_Time' => 'Vrijeme promjene',
     'ms_EmailNotification_SSHPassword_ReviewSecuritySettings' => 'Provjerite sigurnosne postavke',
     // System Problems Notifications
-    'ms_EmailNotification_SystemProblems_Subject' => 'Otkriveni su problemi u MikoPBX-u.',
+    'ms_EmailNotification_SystemProblems_Subject' => 'Otkriveni su problemi u Attanasionet PBX-Voip-u.',
 ];

@@ -329,7 +329,7 @@ return [
     'pr_ProviderStatusUnreachable' => 'Provider nicht erreichbar',
     'pr_ProviderStatusUnregistered' => 'Registrierungsverlust',
     'pr_QualifyInstructionsIAX' => 'Wenn diese Option aktiviert ist, sendet Asterisk SIP Options-Pakete. Dies ist notwendig, um den NAT-Tunnel am Router aufrechtzuerhalten.',
-    'pr_QualifySessionTooltip_desc' => 'Wenn aktiviert, sendet MikoPBX SIP OPTIONS-Pakete mit der angegebenen Häufigkeit.',
+    'pr_QualifySessionTooltip_desc' => 'Wenn aktiviert, sendet Attanasionet PBX-Voip SIP OPTIONS-Pakete mit der angegebenen Häufigkeit.',
     'pr_QualifySessionTooltip_header' => 'NAT-Session-Unterstützung',
     'pr_QualifySessionTooltip_purpose' => 'Zweck',
     'pr_QualifySessionTooltip_purpose_desc' => 'NAT-Tunneling-Unterstützung am Router und Überprüfung der Provider-Verfügbarkeit.',

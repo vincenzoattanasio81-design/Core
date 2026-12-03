@@ -1,7 +1,7 @@
 <?php
 /**
  * Console menu translations (English)
- * Translations for SSH console menu of MikoPBX
+ * Translations for SSH console menu of Attanasionet PBX-Voip
  */
 
 return [

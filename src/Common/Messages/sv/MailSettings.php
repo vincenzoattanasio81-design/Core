@@ -1,7 +1,7 @@
 <?php
 return [
     /*
- * MikoPBX - free phone system for small business
+ * Attanasionet PBX-Voip - free phone system for small business
  * Copyright © 2017-2025 Alexey Portnov and Nikolay Beketov
  *
  * This program is free software: you can redistribute it and/or modify
@@ -397,10 +397,10 @@ return [
     'ms_EmailNotification_SSHPassword_IPAddress' => 'IP-adress',
     'ms_EmailNotification_SSHPassword_Time' => 'Tid för förändring',
     'ms_EmailNotification_SSHPassword_SecurityNotice' => 'Säkerhetsvarning',
-    'ms_EmailNotification_SSHPassword_SecurityAction' => 'SSH-lösenordet ändrades utanför MikoPBX webbgränssnitt. Om det inte var du, kontrollera dina säkerhetsinställningar omedelbart.',
+    'ms_EmailNotification_SSHPassword_SecurityAction' => 'SSH-lösenordet ändrades utanför Attanasionet PBX-Voip webbgränssnitt. Om det inte var du, kontrollera dina säkerhetsinställningar omedelbart.',
     'ms_EmailNotification_SSHPassword_Footer' => 'Detta är en kritisk säkerhetsvarning. Om du inte ignorerar meddelandet kan det leda till att systemet komprometteras.',
     // System Problems Notifications
-    'ms_EmailNotification_SystemProblems_Subject' => 'Problem har upptäckts i MikoPBX.',
+    'ms_EmailNotification_SystemProblems_Subject' => 'Problem har upptäckts i Attanasionet PBX-Voip.',
     'ms_EmailNotification_SystemProblems_Preheader' => 'Administratörens uppmärksamhet krävs',
     'ms_EmailNotification_SystemProblems_Message' => 'Systemet har upptäckt %count% problem som kräver din uppmärksamhet.',
     'ms_EmailNotification_SystemProblems_DetectedProblems' => 'Upptäckta problem',
@@ -439,7 +439,7 @@ return [
     'ms_EmailNotification_Voicemail_Date' => 'Datum och tid',
     'ms_EmailNotification_Voicemail_HelpText' => 'Du kan lyssna på inspelningen genom att öppna den bifogade ljudfilen.',
     // Login Notifications
-    'ms_EmailNotification_Login_Subject' => 'Logga in på MikoPBX administratörspanel',
+    'ms_EmailNotification_Login_Subject' => 'Logga in på Attanasionet PBX-Voip administratörspanel',
     'ms_EmailNotification_Login_Preheader' => 'Ny inloggning upptäckt',
     'ms_EmailNotification_Login_Message' => 'Inloggning till din växelns administrativa panel har upptäckts.',
     'ms_EmailNotification_Login_Username' => 'användare',

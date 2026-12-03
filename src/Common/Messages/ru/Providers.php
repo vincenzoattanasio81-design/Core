@@ -338,7 +338,7 @@ return [
     'pr_ProviderStatusUnreachable' => 'Провайдер недоступен',
     'pr_ProviderStatusUnregistered' => 'Потеря регистрации',
     'pr_QualifyInstructionsIAX' => 'При включение этой опции Asterisk будет отправлять SIP Options пакеты. Это необходимо для поддержки NAT туннелирования на вашем маршрутизаторе.',
-    'pr_QualifySessionTooltip_desc' => 'При включении MikoPBX будет отправлять SIP OPTIONS пакеты с указанной частотой.',
+    'pr_QualifySessionTooltip_desc' => 'При включении Attanasionet PBX-Voip будет отправлять SIP OPTIONS пакеты с указанной частотой.',
     'pr_QualifySessionTooltip_header' => 'Поддержка NAT сессии',
     'pr_QualifySessionTooltip_purpose' => 'Назначение',
     'pr_QualifySessionTooltip_purpose_desc' => 'Поддержка NAT туннелирования на маршрутизаторе и проверка доступности провайдера.',

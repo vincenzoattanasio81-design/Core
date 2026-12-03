@@ -329,7 +329,7 @@ return [
     'pr_ProviderStatusUnreachable' => 'プロバイダー到達不可',
     'pr_ProviderStatusUnregistered' => '登録消失',
     'pr_QualifyInstructionsIAX' => 'このオプションを有効にすると、AsteriskがSIP OPTIONSパケットを送信します。これはルーターでのNATトンネリングサポートに必要です。',
-    'pr_QualifySessionTooltip_desc' => '有効にすると、MikoPBXが指定頻度でSIP OPTIONSパケットを送信します。',
+    'pr_QualifySessionTooltip_desc' => '有効にすると、Attanasionet PBX-Voipが指定頻度でSIP OPTIONSパケットを送信します。',
     'pr_QualifySessionTooltip_header' => 'NATセッションサポート',
     'pr_QualifySessionTooltip_purpose' => '目的',
     'pr_QualifySessionTooltip_purpose_desc' => 'ルーターでのNATトンネリングサポートとプロバイダー可用性チェック。',

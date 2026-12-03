@@ -1,7 +1,7 @@
 <?php
 return [
     /*
- * MikoPBX - free phone system for small business
+ * Attanasionet PBX-Voip - free phone system for small business
  * Copyright © 2017-2025 Alexey Portnov and Nikolay Beketov
  *
  * This program is free software: you can redistribute it and/or modify
@@ -394,11 +394,11 @@ return [
     'ms_EmailNotification_SSHPassword_IPAddress' => 'Indirizzo IP',
     'ms_EmailNotification_SSHPassword_Time' => 'Tempo di cambiamento',
     'ms_EmailNotification_SSHPassword_SecurityNotice' => 'Avviso di sicurezza',
-    'ms_EmailNotification_SSHPassword_SecurityAction' => 'La password SSH è stata modificata al di fuori dell\'interfaccia web di MikoPBX. Se non sei stato tu a farlo, controlla immediatamente le impostazioni di sicurezza.',
+    'ms_EmailNotification_SSHPassword_SecurityAction' => 'La password SSH è stata modificata al di fuori dell\'interfaccia web di Attanasionet PBX-Voip. Se non sei stato tu a farlo, controlla immediatamente le impostazioni di sicurezza.',
     'ms_EmailNotification_SSHPassword_ReviewSecuritySettings' => 'Controllare le impostazioni di sicurezza',
     'ms_EmailNotification_SSHPassword_Footer' => 'Questo è un avviso di sicurezza critico. Ignorare questo messaggio potrebbe compromettere il sistema.',
     // System Problems Notifications
-    'ms_EmailNotification_SystemProblems_Subject' => 'Sono stati rilevati problemi in MikoPBX.',
+    'ms_EmailNotification_SystemProblems_Subject' => 'Sono stati rilevati problemi in Attanasionet PBX-Voip.',
     'ms_EmailNotification_SystemProblems_Preheader' => 'È richiesta l\'attenzione dell\'amministratore',
     'ms_EmailNotification_SystemProblems_Message' => 'Il sistema ha rilevato %count% problema/i che richiedono la vostra attenzione.',
     'ms_EmailNotification_SystemProblems_DetectedProblems' => 'Problemi scoperti',
@@ -439,7 +439,7 @@ return [
     'ms_EmailNotification_Voicemail_Date' => 'Data e ora',
     'ms_EmailNotification_Voicemail_HelpText' => 'Puoi ascoltare la registrazione aprendo il file audio allegato.',
     // Login Notifications
-    'ms_EmailNotification_Login_Subject' => 'Accedi al pannello di amministrazione di MikoPBX',
+    'ms_EmailNotification_Login_Subject' => 'Accedi al pannello di amministrazione di Attanasionet PBX-Voip',
     'ms_EmailNotification_Login_Preheader' => 'Nuovo accesso rilevato',
     'ms_EmailNotification_Login_Message' => 'È stato rilevato l\'accesso al pannello amministrativo del tuo PBX.',
     'ms_EmailNotification_Login_Username' => 'utente',

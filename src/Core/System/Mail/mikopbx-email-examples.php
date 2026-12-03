@@ -6,7 +6,7 @@ declare(strict_types=1);
  * MikoPBX Email Template Usage Examples
  * 
  * This file demonstrates how to use the universal email template
- * for different types of notifications in MikoPBX system.
+ * for different types of notifications in Attanasionet PBX-Voip.
  * 
  * PSR-12 compliant code style
  */
@@ -69,7 +69,7 @@ class EmailTemplateExamples
                           'If you need assistance, contact your system administrator.',
             
             // Footer
-            'FOOTER_MESSAGE' => 'This is an automated notification from your MikoPBX system.',
+            'FOOTER_MESSAGE' => 'This is an automated notification from your Attanasionet PBX-Voip.',
             'IF_UNSUBSCRIBE' => false,
             'IF_POWERED_BY' => true,
         ];

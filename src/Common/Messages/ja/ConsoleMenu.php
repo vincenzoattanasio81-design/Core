@@ -55,7 +55,7 @@ return [
     'cm_ModuleEnableFailed' => 'モジュールを有効にできませんでした',
     /**
  * Console menu translations (Russian)
- * Переводы для SSH консольного меню MikoPBX
+ * Переводы для SSH консольного меню Attanasionet PBX-Voip
  */
     // Menu titles and actions
     'cm_ChooseAction' => 'アクションを選択',

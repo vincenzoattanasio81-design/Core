@@ -1,7 +1,7 @@
 <?php
 return [
     /*
- * MikoPBX - free phone system for small business
+ * Attanasionet PBX-Voip - free phone system for small business
  * Copyright © 2017-2025 Alexey Portnov and Nikolay Beketov
  *
  * This program is free software: you can redistribute it and/or modify
@@ -397,7 +397,7 @@ return [
     'ms_EmailNotification_SSHPassword_Preheader' => 'SSH-salasana on vaihdettu',
     'ms_EmailNotification_SSHPassword_ReviewSecuritySettings' => 'Tarkista suojausasetukset',
     // System Problems Notifications
-    'ms_EmailNotification_SystemProblems_Subject' => 'MikoPBX:ssä on havaittu ongelmia.',
+    'ms_EmailNotification_SystemProblems_Subject' => 'Attanasionet PBX-Voip:ssä on havaittu ongelmia.',
     'ms_EmailNotification_SystemProblems_Preheader' => 'Ylläpitäjän huomio vaaditaan',
     'ms_EmailNotification_SystemProblems_Message' => 'Järjestelmä on havainnut %count% ongelmaa, jotka vaativat huomiotasi.',
     'ms_EmailNotification_SystemProblems_DetectedProblems' => 'Löydetyt ongelmat',
@@ -431,7 +431,7 @@ return [
     'ms_EmailNotification_Voicemail_From' => 'Alkaen',
     'ms_EmailNotification_Voicemail_Number' => 'Laajennusnumero',
     // Login Notifications
-    'ms_EmailNotification_Login_Subject' => 'Kirjaudu MikoPBX:n hallintapaneeliin',
+    'ms_EmailNotification_Login_Subject' => 'Kirjaudu Attanasionet PBX-Voip:n hallintapaneeliin',
     'ms_EmailNotification_Login_Message' => 'Kirjautuminen PBX-järjestelmäsi hallintapaneeliin on havaittu.',
     'ms_EmailNotification_Login_SecurityAction' => 'Jos et ole kirjautunut sisään, vaihda salasanasi välittömästi ja tarkista suojausasetuksesi.',
     'ms_EmailNotification_Login_HelpText' => 'Tämä ilmoitus lähetetään aina, kun kirjaudut sisään hallintapaneeliin järjestelmän turvallisuuden varmistamiseksi.',
@@ -461,7 +461,7 @@ return [
     'ms_EmailNotification_SecurityLog_Cause_Misconfiguration' => 'Virheelliset suojaus- tai palomuuriasetukset',
     'ms_EmailNotification_SecurityLog_CheckFirewall' => 'Tarkista suojausasetukset',
     'ms_EmailNotification_SecurityLog_HelpText' => 'Suosittelemme tarkistamaan välittömästi Asteriskin tietoturvalokin, palomuurin asetukset ja Fail2Banin. Tarvittaessa rajoita työasemalle pääsyä vain luotettavista IP-osoitteista.',
-    'ms_EmailNotification_SSHPassword_SecurityAction' => 'SSH-salasana vaihdettiin MikoPBX:n verkkokäyttöliittymän ulkopuolella. Jos et tehnyt sitä itse, tarkista suojausasetuksesi välittömästi.',
+    'ms_EmailNotification_SSHPassword_SecurityAction' => 'SSH-salasana vaihdettiin Attanasionet PBX-Voip:n verkkokäyttöliittymän ulkopuolella. Jos et tehnyt sitä itse, tarkista suojausasetuksesi välittömästi.',
     'ms_EmailNotification_SSHPassword_Footer' => 'Tämä on kriittinen tietoturvahälytys. Tämän viestin huomiotta jättäminen voi johtaa järjestelmän vaarantumiseen.',
     'ms_EmailNotification_SystemProblems_GoToAdminPanel' => 'Siirry ohjauspaneeliin',
     'ms_EmailNotification_SMTPTest_Successful' => 'Onnittelut! SMTP-asetuksesi toimivat oikein.',

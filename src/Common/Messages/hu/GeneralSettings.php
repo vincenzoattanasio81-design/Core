@@ -393,11 +393,11 @@ return [
     'gs_WEBHTTPSPublicKeyTooltip_desc' => 'Az SSL/TLS tanúsítvány nyilvános része a HTTPS kapcsolatok titkosításához és az átvitt adatok védelméhez.',
     'gs_WEBHTTPSPublicKeyTooltip_what_is' => 'Mi az SSL tanúsítvány:',
     'gs_WEBHTTPSPublicKeyTooltip_what_is_desc' => 'Egy digitális dokumentum, amely igazolja a szerver hitelességét, és biztosítja az adatok titkosítását a böngésző és a szerver között.',
-    'gs_WEBHTTPSPublicKeyTooltip_where_used' => 'Hol használják a MikoPBX-ben:',
+    'gs_WEBHTTPSPublicKeyTooltip_where_used' => 'Hol használják a Attanasionet PBX-Voip-ben:',
     'gs_WEBHTTPSPublicKeyTooltip_used_nginx' => 'HTTPS hozzáférés a webes felülethez (Nginx)',
     'gs_WEBHTTPSPublicKeyTooltip_format_desc' => 'PEM formátum, -----BEGIN CERTIFICATE------ karakterekkel kezdődik és -----END CERTIFICATE------ karakterekkel végződik',
     'gs_WEBHTTPSPublicKeyTooltip_obtain' => 'A tanúsítvány megszerzésének módjai:',
-    'gs_WEBHTTPSPublicKeyTooltip_obtain_letsencrypt' => 'Let\'s Encrypt modul MikoPBX-hez - automatikusan letölti és frissíti az ingyenes tanúsítványokat',
+    'gs_WEBHTTPSPublicKeyTooltip_obtain_letsencrypt' => 'Let\'s Encrypt modul Attanasionet PBX-Voip-hez - automatikusan letölti és frissíti az ingyenes tanúsítványokat',
     'gs_WEBHTTPSPublicKeyTooltip_obtain_ca' => 'Tanúsító hatóságtól (DigiCert, Comodo, GlobalSign) történő vásárlás',
     'gs_WEBHTTPSPublicKeyTooltip_obtain_self' => 'Önaláírt tanúsítvány (automatikusan generálódik, de böngészőfigyelmeztetéseket okoz)',
     'gs_WEBHTTPSPublicKeyTooltip_chain' => 'Tanúsítványlánc:',
@@ -422,7 +422,7 @@ return [
     'gs_FeaturesTab' => 'Hívásátirányítások',
     'gs_APITab' => 'AMI&ARI',
     /*
- * MikoPBX - free phone system for small business
+ * Attanasionet PBX-Voip - free phone system for small business
  * Copyright © 2017-2023 Alexey Portnov and Nikolay Beketov
  *
  * This program is free software: you can redistribute it and/or modify
@@ -457,7 +457,7 @@ return [
     'gs_SendMetricsTooltip_collected_errors' => 'JavaScript hibák a webes felületen',
     'gs_SendMetricsTooltip_collected_crashes' => 'PHP kivételek és kritikus háttérhibák',
     'gs_SendMetricsTooltip_collected_performance' => 'Teljesítménymutatók és válaszidő',
-    'gs_SendMetricsTooltip_collected_version' => 'MikoPBX verzió és telepített modulok',
+    'gs_SendMetricsTooltip_collected_version' => 'Attanasionet PBX-Voip verzió és telepített modulok',
     'gs_SendMetricsTooltip_collected_environment' => 'Környezet típusa (termelés/fejlesztés)',
     'gs_SendMetricsTooltip_benefits' => 'A befogadás előnyei:',
     'gs_SendMetricsTooltip_benefit_quick_fixes' => 'A fejlesztők automatikus értesítése a problémákról',
@@ -557,7 +557,7 @@ return [
     'gs_AJAMEnabledTooltip_when_disable' => 'Mikor lehet letiltani:',
     'gs_AJAMEnabledTooltip_disable_3' => 'A nyitott portok minimalizálására vonatkozó követelmények',
     'gs_AJAMEnabledTooltip_warning_header' => 'Fontos:',
-    'gs_AJAMEnabledTooltip_warning' => 'Néhány MikoPBX modul képes az AJAM használatára a működéséhez.',
+    'gs_AJAMEnabledTooltip_warning' => 'Néhány Attanasionet PBX-Voip modul képes az AJAM használatára a működéséhez.',
     'gs_AJAMEnabledTooltip_note' => 'Az AJAM ugyanazokat a hitelesítő adatokat használja, mint az AMI-kezelők.',
     'gs_SSHAuthorizedKeysTooltip_benefits' => 'A használat előnyei:',
     'gs_SSHAuthorizedKeysTooltip_benefit_4' => 'Egyéni hozzáférés minden rendszergazdának',

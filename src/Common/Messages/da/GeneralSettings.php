@@ -1,7 +1,7 @@
 <?php
 return [
     /*
- * MikoPBX - free phone system for small business
+ * Attanasionet PBX-Voip - free phone system for small business
  * Copyright © 2017-2023 Alexey Portnov and Nikolay Beketov
  *
  * This program is free software: you can redistribute it and/or modify
@@ -447,7 +447,7 @@ return [
     'gs_AJAMEnabledTooltip_disable_2' => 'Bruger kun direkte AMI forbindelse',
     'gs_AJAMEnabledTooltip_disable_3' => 'Krav om minimering af åbne porte',
     'gs_AJAMEnabledTooltip_warning_header' => 'Vigtigt:',
-    'gs_AJAMEnabledTooltip_warning' => 'Nogle MikoPBX moduler kan bruge AJAM til deres arbejde',
+    'gs_AJAMEnabledTooltip_warning' => 'Nogle Attanasionet PBX-Voip moduler kan bruge AJAM til deres arbejde',
     'gs_AJAMEnabledTooltip_note' => 'AJAM bruger de samme legitimationsoplysninger som AMI managere',
     // SSHAuthorizedKeys tooltip
     'gs_SSHAuthorizedKeysTooltip_header' => 'Autoriserede SSH nøgler',
@@ -499,7 +499,7 @@ return [
     'gs_WEBHTTPSPublicKeyTooltip_desc' => 'Offentlig del af SSL/TLS certifikat til kryptering af HTTPS forbindelser og beskyttelse af transmitterede data.',
     'gs_WEBHTTPSPublicKeyTooltip_what_is' => 'Hvad er SSL certifikat:',
     'gs_WEBHTTPSPublicKeyTooltip_what_is_desc' => 'Digitalt dokument, der bekræfter serverens autenticitet og sikrer datakryptering mellem browser og server',
-    'gs_WEBHTTPSPublicKeyTooltip_where_used' => 'Hvor bruges det i MikoPBX:',
+    'gs_WEBHTTPSPublicKeyTooltip_where_used' => 'Hvor bruges det i Attanasionet PBX-Voip:',
     'gs_WEBHTTPSPublicKeyTooltip_used_nginx' => 'HTTPS adgang til web-interface (Nginx)',
     'gs_WEBHTTPSPublicKeyTooltip_used_webrtc' => 'WebRTC forbindelser (obligatorisk for browseropkald)',
     'gs_WEBHTTPSPublicKeyTooltip_used_ajam' => 'Sikre AJAM forbindelser via HTTPS',
@@ -507,7 +507,7 @@ return [
     'gs_WEBHTTPSPublicKeyTooltip_format' => 'Certifikatformat:',
     'gs_WEBHTTPSPublicKeyTooltip_format_desc' => 'PEM format, starter med -----BEGIN CERTIFICATE----- og slutter med -----END CERTIFICATE-----',
     'gs_WEBHTTPSPublicKeyTooltip_obtain' => 'Måder at få certifikat:',
-    'gs_WEBHTTPSPublicKeyTooltip_obtain_letsencrypt' => 'Let\'s Encrypt modul til MikoPBX - automatisk anskaffelse og opdatering af gratis certifikater',
+    'gs_WEBHTTPSPublicKeyTooltip_obtain_letsencrypt' => 'Let\'s Encrypt modul til Attanasionet PBX-Voip - automatisk anskaffelse og opdatering af gratis certifikater',
     'gs_WEBHTTPSPublicKeyTooltip_obtain_ca' => 'Køb fra certifikat authority (DigiCert, Comodo, GlobalSign)',
     'gs_WEBHTTPSPublicKeyTooltip_obtain_self' => 'Selvsigneret certifikat (genereres automatisk, men forårsager advarsler i browsere)',
     'gs_WEBHTTPSPublicKeyTooltip_chain' => 'Certifikat kæde:',
@@ -545,7 +545,7 @@ return [
     'gs_SendMetricsTooltip_collected_errors' => 'JavaScript fejl i web-interface',
     'gs_SendMetricsTooltip_collected_crashes' => 'PHP undtagelser og kritiske backend fejl',
     'gs_SendMetricsTooltip_collected_performance' => 'Ydeevne metrikker og responstider',
-    'gs_SendMetricsTooltip_collected_version' => 'MikoPBX version og installerede moduler',
+    'gs_SendMetricsTooltip_collected_version' => 'Attanasionet PBX-Voip version og installerede moduler',
     'gs_SendMetricsTooltip_collected_environment' => 'Miljø type (production/development)',
     'gs_SendMetricsTooltip_benefits' => 'Fordele ved aktivering:',
     'gs_SendMetricsTooltip_benefit_quick_fixes' => 'Automatisk notifikation til udviklere om problemer',

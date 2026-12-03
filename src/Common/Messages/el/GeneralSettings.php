@@ -1,7 +1,7 @@
 <?php
 return [
     /*
- * MikoPBX - free phone system for small business
+ * Attanasionet PBX-Voip - free phone system for small business
  * Copyright © 2017-2023 Alexey Portnov and Nikolay Beketov
  *
  * This program is free software: you can redistribute it and/or modify
@@ -447,7 +447,7 @@ return [
     'gs_AJAMEnabledTooltip_disable_2' => 'Χρησιμοποιείται μόνο άμεση σύνδεση AMI',
     'gs_AJAMEnabledTooltip_disable_3' => 'Απαιτήσεις ελαχιστοποίησης ανοιχτών πορτών',
     'gs_AJAMEnabledTooltip_warning_header' => 'Σημαντικό:',
-    'gs_AJAMEnabledTooltip_warning' => 'Ορισμένες μονάδες MikoPBX μπορεί να χρησιμοποιούν AJAM για τη λειτουργία τους',
+    'gs_AJAMEnabledTooltip_warning' => 'Ορισμένες μονάδες Attanasionet PBX-Voip μπορεί να χρησιμοποιούν AJAM για τη λειτουργία τους',
     'gs_AJAMEnabledTooltip_note' => 'Το AJAM χρησιμοποιεί τα ίδια διαπιστευτήρια με τους διαχειριστές AMI',
     // SSHAuthorizedKeys tooltip
     'gs_SSHAuthorizedKeysTooltip_header' => 'Εξουσιοδοτημένα κλειδιά SSH',
@@ -499,7 +499,7 @@ return [
     'gs_WEBHTTPSPublicKeyTooltip_desc' => 'Δημόσιο μέρος του πιστοποιητικού SSL/TLS για κρυπτογράφηση συνδέσεων HTTPS και προστασία μεταδιδόμενων δεδομένων.',
     'gs_WEBHTTPSPublicKeyTooltip_what_is' => 'Τι είναι το πιστοποιητικό SSL:',
     'gs_WEBHTTPSPublicKeyTooltip_what_is_desc' => 'Ψηφιακό έγγραφο που επιβεβαιώνει την αυθεντικότητα του διακομιστή και παρέχει κρυπτογράφηση δεδομένων μεταξύ περιηγητή και διακομιστή',
-    'gs_WEBHTTPSPublicKeyTooltip_where_used' => 'Πού χρησιμοποιείται στο MikoPBX:',
+    'gs_WEBHTTPSPublicKeyTooltip_where_used' => 'Πού χρησιμοποιείται στο Attanasionet PBX-Voip:',
     'gs_WEBHTTPSPublicKeyTooltip_used_nginx' => 'Πρόσβαση HTTPS στη διεπαφή web (Nginx)',
     'gs_WEBHTTPSPublicKeyTooltip_used_webrtc' => 'Συνδέσεις WebRTC (υποχρεωτικό για κλήσεις περιηγητή)',
     'gs_WEBHTTPSPublicKeyTooltip_used_ajam' => 'Ασφαλείς συνδέσεις AJAM μέσω HTTPS',
@@ -507,7 +507,7 @@ return [
     'gs_WEBHTTPSPublicKeyTooltip_format' => 'Μορφή πιστοποιητικού:',
     'gs_WEBHTTPSPublicKeyTooltip_format_desc' => 'Μορφή PEM, ξεκινά με -----BEGIN CERTIFICATE----- και τελειώνει με -----END CERTIFICATE-----',
     'gs_WEBHTTPSPublicKeyTooltip_obtain' => 'Τρόποι απόκτησης πιστοποιητικού:',
-    'gs_WEBHTTPSPublicKeyTooltip_obtain_letsencrypt' => 'Μονάδα Let\'s Encrypt για MikoPBX - αυτόματη απόκτηση και ενημέρωση δωρεάν πιστοποιητικών',
+    'gs_WEBHTTPSPublicKeyTooltip_obtain_letsencrypt' => 'Μονάδα Let\'s Encrypt για Attanasionet PBX-Voip - αυτόματη απόκτηση και ενημέρωση δωρεάν πιστοποιητικών',
     'gs_WEBHTTPSPublicKeyTooltip_obtain_ca' => 'Αγορά από φορέα πιστοποίησης (DigiCert, Comodo, GlobalSign)',
     'gs_WEBHTTPSPublicKeyTooltip_obtain_self' => 'Αυτοϋπογεγραμμένο πιστοποιητικό (δημιουργείται αυτόματα, αλλά προκαλεί προειδοποιήσεις στους περιηγητές)',
     'gs_WEBHTTPSPublicKeyTooltip_chain' => 'Αλυσίδα πιστοποιητικών:',
@@ -545,7 +545,7 @@ return [
     'gs_SendMetricsTooltip_collected_errors' => 'Σφάλματα JavaScript στη διεπαφή web',
     'gs_SendMetricsTooltip_collected_crashes' => 'Εξαιρέσεις PHP και κρίσιμα σφάλματα backend',
     'gs_SendMetricsTooltip_collected_performance' => 'Μετρικές απόδοσης και χρόνους απόκρισης',
-    'gs_SendMetricsTooltip_collected_version' => 'Έκδοση MikoPBX και εγκατεστημένες μονάδες',
+    'gs_SendMetricsTooltip_collected_version' => 'Έκδοση Attanasionet PBX-Voip και εγκατεστημένες μονάδες',
     'gs_SendMetricsTooltip_collected_environment' => 'Τύπος περιβάλλοντος (production/development)',
     'gs_SendMetricsTooltip_benefits' => 'Πλεονεκτήματα ενεργοποίησης:',
     'gs_SendMetricsTooltip_benefit_quick_fixes' => 'Αυτόματη ειδοποίηση προγραμματιστών για προβλήματα',

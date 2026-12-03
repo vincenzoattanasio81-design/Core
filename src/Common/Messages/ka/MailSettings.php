@@ -1,7 +1,7 @@
 <?php
 return [
     /*
- * MikoPBX - free phone system for small business
+ * Attanasionet PBX-Voip - free phone system for small business
  * Copyright © 2017-2025 Alexey Portnov and Nikolay Beketov
  *
  * This program is free software: you can redistribute it and/or modify
@@ -380,7 +380,7 @@ return [
     'ms_EmailNotification_SecurityLog_GrowthRate' => 'ზრდის ტემპი',
     'ms_EmailNotification_SSHPassword_ChangedBy' => 'შეიცვალა',
     'ms_EmailNotification_SSHPassword_SecurityNotice' => 'უსაფრთხოების გაფრთხილება',
-    'ms_EmailNotification_SSHPassword_SecurityAction' => 'SSH პაროლი MikoPBX-ის ვებ ინტერფეისის გარეთ შეიცვალა. თუ ეს თქვენ არ იყავით, დაუყოვნებლივ შეამოწმეთ თქვენი უსაფრთხოების პარამეტრები.',
+    'ms_EmailNotification_SSHPassword_SecurityAction' => 'SSH პაროლი Attanasionet PBX-Voip-ის ვებ ინტერფეისის გარეთ შეიცვალა. თუ ეს თქვენ არ იყავით, დაუყოვნებლივ შეამოწმეთ თქვენი უსაფრთხოების პარამეტრები.',
     'ms_EmailNotification_SMTPTest_SMTPServer' => 'SMTP სერვერი',
     'ms_EmailNotification_SMTPTest_Encryption' => 'დაშიფვრა',
     'ms_EmailNotification_SMTPTest_Authentication' => 'ავთენტიფიკაცია',
@@ -402,7 +402,7 @@ return [
     'ms_EmailNotification_SSHPassword_ReviewSecuritySettings' => 'შეამოწმეთ უსაფრთხოების პარამეტრები',
     'ms_EmailNotification_SSHPassword_Footer' => 'ეს კრიტიკული უსაფრთხოების გაფრთხილებაა. ამ შეტყობინების იგნორირების გარეშე, შესაძლოა, სისტემის დაზიანება გამოიწვიოს.',
     // System Problems Notifications
-    'ms_EmailNotification_SystemProblems_Subject' => 'MikoPBX-ში პრობლემები აღმოჩენილია.',
+    'ms_EmailNotification_SystemProblems_Subject' => 'Attanasionet PBX-Voip-ში პრობლემები აღმოჩენილია.',
     'ms_EmailNotification_SystemProblems_Preheader' => 'ადმინისტრატორის ყურადღებაა საჭირო',
     'ms_EmailNotification_SystemProblems_Message' => 'სისტემამ აღმოაჩინა %count% პრობლემა, რომელიც მოითხოვს თქვენს ყურადღებას.',
     'ms_EmailNotification_SystemProblems_DetectedProblems' => 'აღმოჩენილი პრობლემები',
@@ -439,7 +439,7 @@ return [
     'ms_EmailNotification_Voicemail_Date' => 'თარიღი და დრო',
     'ms_EmailNotification_Voicemail_HelpText' => 'ჩანაწერის მოსმენა შეგიძლიათ თანდართული აუდიო ფაილის გახსნით.',
     // Login Notifications
-    'ms_EmailNotification_Login_Subject' => 'შედით MikoPBX-ის ადმინისტრაციულ პანელში',
+    'ms_EmailNotification_Login_Subject' => 'შედით Attanasionet PBX-Voip-ის ადმინისტრაციულ პანელში',
     'ms_EmailNotification_Login_Preheader' => 'ახალი შესვლა აღმოჩენილია',
     'ms_EmailNotification_Login_Message' => 'თქვენი PBX-ის ადმინისტრაციულ პანელში შესვლა აღმოჩენილია.',
     'ms_EmailNotification_Login_Username' => 'მომხმარებელი',

@@ -16,7 +16,7 @@
                 <div class="ui icon basic button action-playback-button disabled" data-field="{{ id }}">
                     <i class="play icon"></i>
                 </div>
-                {% if isAllowed('modify','MikoPBX\AdminCabinet\Controllers\SoundFilesController') %}
+                {% if isAllowed('modify','Attanasionet PBX-Voip\AdminCabinet\Controllers\SoundFilesController') %}
                     <a href="{{ url('sound-files/modify/custom') }}" class="ui icon basic button" target="_blank">
                         <i class="add circle icon"></i>
                     </a>

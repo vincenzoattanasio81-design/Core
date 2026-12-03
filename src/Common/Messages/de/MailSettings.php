@@ -1,7 +1,7 @@
 <?php
 return [
     /*
- * MikoPBX - free phone system for small business
+ * Attanasionet PBX-Voip - free phone system for small business
  * Copyright © 2017-2025 Alexey Portnov and Nikolay Beketov
  *
  * This program is free software: you can redistribute it and/or modify
@@ -390,11 +390,11 @@ return [
     'ms_EmailNotification_SSHPassword_IPAddress' => 'IP-Adresse',
     'ms_EmailNotification_SSHPassword_Time' => 'Zeit des Wandels',
     'ms_EmailNotification_SSHPassword_SecurityNotice' => 'Sicherheitswarnung',
-    'ms_EmailNotification_SSHPassword_SecurityAction' => 'Das SSH-Passwort wurde außerhalb der MikoPBX-Weboberfläche geändert. Falls Sie dies nicht selbst verschuldet haben, überprüfen Sie umgehend Ihre Sicherheitseinstellungen.',
+    'ms_EmailNotification_SSHPassword_SecurityAction' => 'Das SSH-Passwort wurde außerhalb der Attanasionet PBX-Voip-Weboberfläche geändert. Falls Sie dies nicht selbst verschuldet haben, überprüfen Sie umgehend Ihre Sicherheitseinstellungen.',
     'ms_EmailNotification_SSHPassword_ReviewSecuritySettings' => 'Sicherheitseinstellungen prüfen',
     'ms_EmailNotification_SSHPassword_Footer' => 'Dies ist eine kritische Sicherheitswarnung. Wenn Sie diese Meldung nicht ignorieren, kann dies zu einer Kompromittierung Ihres Systems führen.',
     // System Problems Notifications
-    'ms_EmailNotification_SystemProblems_Subject' => 'In MikoPBX wurden Probleme festgestellt.',
+    'ms_EmailNotification_SystemProblems_Subject' => 'In Attanasionet PBX-Voip wurden Probleme festgestellt.',
     'ms_EmailNotification_SystemProblems_PleaseResolve' => 'Bitte beheben Sie die festgestellten Probleme so schnell wie möglich, um einen stabilen Betrieb der Telefonstation zu gewährleisten.',
     'ms_EmailNotification_SMTPTest_Successful' => 'Herzlichen Glückwunsch! Ihre SMTP-Einstellungen funktionieren einwandfrei.',
     'ms_EmailNotification_SMTPTest_Port' => 'Hafen',
@@ -421,7 +421,7 @@ return [
     'ms_EmailNotification_Voicemail_Date' => 'Uhrzeit/Datum',
     'ms_EmailNotification_Voicemail_HelpText' => 'Sie können die Aufnahme anhören, indem Sie die angehängte Audiodatei öffnen.',
     // Login Notifications
-    'ms_EmailNotification_Login_Subject' => 'Melden Sie sich im MikoPBX-Adminbereich an.',
+    'ms_EmailNotification_Login_Subject' => 'Melden Sie sich im Attanasionet PBX-Voip-Adminbereich an.',
     'ms_EmailNotification_Login_Preheader' => 'Neue Anmeldung erkannt',
     'ms_EmailNotification_Login_Message' => 'Es wurde eine Anmeldung am Administrationsbereich Ihrer Telefonanlage festgestellt.',
     'ms_EmailNotification_Login_Username' => 'Nutzer',

@@ -329,7 +329,7 @@ return [
     'pr_ProviderStatusUnreachable' => 'Provayder əlçatan deyil',
     'pr_ProviderStatusUnregistered' => 'Qeydiyyat itirildi',
     'pr_QualifyInstructionsIAX' => 'Bu seçim aktiv olduqda, Asterisk SIP Options paketlərini göndərəcək. Bu, marşrutlaşdırıcınızda NAT tunelini dəstəkləmək üçün tələb olunur.',
-    'pr_QualifySessionTooltip_desc' => 'Aktiv olduqda MikoPBX göstərilən tezlikdə SIP OPTIONS paketləri göndərəcək.',
+    'pr_QualifySessionTooltip_desc' => 'Aktiv olduqda Attanasionet PBX-Voip göstərilən tezlikdə SIP OPTIONS paketləri göndərəcək.',
     'pr_QualifySessionTooltip_header' => 'NAT sesiyasının dəstəyi',
     'pr_QualifySessionTooltip_purpose' => 'Məqsəd',
     'pr_QualifySessionTooltip_purpose_desc' => 'Marşrutlaşdırıcıda NAT tunelinin dəstəyi və provayderin əlçatanlığının yoxlanması.',

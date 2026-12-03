@@ -1,7 +1,7 @@
 <?php
 return [
     /*
- * MikoPBX - free phone system for small business
+ * Attanasionet PBX-Voip - free phone system for small business
  * Copyright © 2017-2025 Alexey Portnov and Nikolay Beketov
  *
  * This program is free software: you can redistribute it and/or modify
@@ -392,7 +392,7 @@ return [
     'ms_EmailNotification_Voicemail_Date' => '日時',
     'ms_EmailNotification_Voicemail_HelpText' => '添付の音声ファイルを開いて録音を聴くことができます。',
     // Login Notifications
-    'ms_EmailNotification_Login_Subject' => 'MikoPBX管理パネルにログイン',
+    'ms_EmailNotification_Login_Subject' => 'Attanasionet PBX-Voip管理パネルにログイン',
     'ms_EmailNotification_Login_Preheader' => '新しいログインが検出されました',
     'ms_EmailNotification_Login_Message' => 'PBX の管理パネルへのログインが検出されました。',
     'ms_EmailNotification_Login_Username' => 'ユーザー',
@@ -438,11 +438,11 @@ return [
     'ms_EmailNotification_SSHPassword_IPAddress' => 'IPアドレス',
     'ms_EmailNotification_SSHPassword_Time' => '変化の時',
     'ms_EmailNotification_SSHPassword_SecurityNotice' => 'セキュリティ警告',
-    'ms_EmailNotification_SSHPassword_SecurityAction' => 'SSHパスワードがMikoPBXウェブインターフェース外で変更されました。心当たりがない場合は、直ちにセキュリティ設定をご確認ください。',
+    'ms_EmailNotification_SSHPassword_SecurityAction' => 'SSHパスワードがAttanasionet PBX-Voipウェブインターフェース外で変更されました。心当たりがない場合は、直ちにセキュリティ設定をご確認ください。',
     'ms_EmailNotification_SSHPassword_ReviewSecuritySettings' => 'セキュリティ設定を確認する',
     'ms_EmailNotification_SSHPassword_Footer' => 'これは重大なセキュリティ警告です。このメッセージを無視すると、システムが侵害される可能性があります。',
     // System Problems Notifications
-    'ms_EmailNotification_SystemProblems_Subject' => 'MikoPBX で問題が検出されました。',
+    'ms_EmailNotification_SystemProblems_Subject' => 'Attanasionet PBX-Voip で問題が検出されました。',
     'ms_EmailNotification_SystemProblems_Preheader' => '管理者の注意が必要',
     'ms_EmailNotification_SystemProblems_Message' => 'システムは対応が必要な %count% 件の問題を検出しました。',
     'ms_EmailNotification_SystemProblems_DetectedProblems' => '発見された問題',

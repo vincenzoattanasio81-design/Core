@@ -1,7 +1,7 @@
 <?php
 return [
     /*
- * MikoPBX - free phone system for small business
+ * Attanasionet PBX-Voip - free phone system for small business
  * Copyright © 2017-2023 Alexey Portnov and Nikolay Beketov
  *
  * This program is free software: you can redistribute it and/or modify
@@ -223,15 +223,15 @@ return [
     'gs_SystemEmailForNotifications' => 'Системна email адреса',
     'gs_SystemEmailForNotificationsDescription' => 'Email адреса для системних сповіщень та попереджень.',
     'gs_CloudInstanceId' => 'ID хмарного екземпляра',
-    'gs_CloudInstanceIdDescription' => 'Унікальний ID для цього хмарного екземпляра MikoPBX.',
+    'gs_CloudInstanceIdDescription' => 'Унікальний ID для цього хмарного екземпляра Attanasionet PBX-Voip.',
     'gs_CloudPublicKey' => 'Хмарний публічний ключ',
     'gs_CloudPublicKeyDescription' => 'Публічний ключ для безпечного зв\'язку з хмарними сервісами.',
     'gs_CloudSecretKey' => 'Хмарний секретний ключ',
     'gs_CloudSecretKeyDescription' => 'Секретний ключ для автентифікації хмарного сервісу.',
     'gs_PBXVersion' => 'Версія PBX',
-    'gs_PBXVersionDescription' => 'Поточна версія системи MikoPBX.',
+    'gs_PBXVersionDescription' => 'Поточна версія системи Attanasionet PBX-Voip.',
     'gs_BuildNumber' => 'Номер збірки',
-    'gs_BuildNumberDescription' => 'Номер збірки для цієї версії MikoPBX.',
+    'gs_BuildNumberDescription' => 'Номер збірки для цієї версії Attanasionet PBX-Voip.',
     'gs_ExternalSIPHostname' => 'Зовнішнє SIP ім\'я хоста',
     'gs_ExternalSIPHostnameDescription' => 'Публічне ім\'я хоста або IP адреса для зовнішніх SIP з\'єднань.',
     'gs_ExternalSIPPort' => 'Зовнішній SIP порт',
@@ -243,9 +243,9 @@ return [
     'gs_LicenseKey' => 'Ліцензійний ключ',
     'gs_LicenseKeyDescription' => 'Комерційний ліцензійний ключ для розширених функцій.',
     'gs_MarketPlaceLogin' => 'Вхід на ринок',
-    'gs_MarketPlaceLoginDescription' => 'Ім\'я користувача для ринку MikoPBX для завантаження модулів.',
+    'gs_MarketPlaceLoginDescription' => 'Ім\'я користувача для ринку Attanasionet PBX-Voip для завантаження модулів.',
     'gs_MarketPlacePassword' => 'Пароль ринку',
-    'gs_MarketPlacePasswordDescription' => 'Пароль для ринку MikoPBX.',
+    'gs_MarketPlacePasswordDescription' => 'Пароль для ринку Attanasionet PBX-Voip.',
     'gs_PBXCallParkingExt' => 'Внутрішній номер паркування дзвінків',
     'gs_PBXCallParkingExtDescription' => 'Внутрішній номер для паркування дзвінків.',
     'gs_PBXCallParkingStartSlot' => 'Перше місце паркування',
@@ -818,7 +818,7 @@ return [
     'gs_AJAMEnabledTooltip_disable_2' => 'Використовується лише пряме AMI підключення',
     'gs_AJAMEnabledTooltip_disable_3' => 'Вимоги мінімізації відкритих портів',
     'gs_AJAMEnabledTooltip_warning_header' => 'Важливо:',
-    'gs_AJAMEnabledTooltip_warning' => 'Деякі модулі MikoPBX можуть використовувати AJAM для своєї роботи',
+    'gs_AJAMEnabledTooltip_warning' => 'Деякі модулі Attanasionet PBX-Voip можуть використовувати AJAM для своєї роботи',
     'gs_AJAMEnabledTooltip_note' => 'AJAM використовує ті ж облікові дані, що і менеджери AMI',
     'gs_SSHAuthorizedKeysTooltip_what_is' => 'Що таке SSH ключі:',
     'gs_SSHAuthorizedKeysTooltip_what_is_desc' => 'Криптографічна пара ключів (публічний та приватний) для безпечної автентифікації без передачі пароля',
@@ -856,14 +856,14 @@ return [
     // WEBHTTPSPublicKey tooltip
     'gs_WEBHTTPSPublicKeyTooltip_header' => 'SSL/TLS сертифікат (публічний ключ)',
     'gs_WEBHTTPSPublicKeyTooltip_what_is_desc' => 'Цифровий документ, що підтверджує справжність сервера та забезпечує шифрування даних між браузером та сервером',
-    'gs_WEBHTTPSPublicKeyTooltip_where_used' => 'Де використовується в MikoPBX:',
+    'gs_WEBHTTPSPublicKeyTooltip_where_used' => 'Де використовується в Attanasionet PBX-Voip:',
     'gs_WEBHTTPSPublicKeyTooltip_used_nginx' => 'HTTPS доступ до веб-інтерфейсу (Nginx)',
     'gs_WEBHTTPSPublicKeyTooltip_used_webrtc' => 'WebRTC з\'єднання (обов\'язково для браузерних дзвінків)',
     'gs_WEBHTTPSPublicKeyTooltip_used_api' => 'Захищений REST API для інтеграцій',
     'gs_WEBHTTPSPublicKeyTooltip_format' => 'Формат сертифіката:',
     'gs_WEBHTTPSPublicKeyTooltip_format_desc' => 'PEM формат починається з -----BEGIN CERTIFICATE----- і закінчується -----END CERTIFICATE-----',
     'gs_WEBHTTPSPublicKeyTooltip_obtain' => 'Способи отримання сертифіката:',
-    'gs_WEBHTTPSPublicKeyTooltip_obtain_letsencrypt' => 'Модуль Let\'s Encrypt для MikoPBX - автоматичне отримання та оновлення безкоштовних сертифікатів',
+    'gs_WEBHTTPSPublicKeyTooltip_obtain_letsencrypt' => 'Модуль Let\'s Encrypt для Attanasionet PBX-Voip - автоматичне отримання та оновлення безкоштовних сертифікатів',
     'gs_WEBHTTPSPublicKeyTooltip_obtain_ca' => 'Купівля центру сертифікації (DigiCert, Comodo, GlobalSign)',
     'gs_WEBHTTPSPublicKeyTooltip_note' => 'Рекомендація: використовуйте модуль Let\'s Encrypt для автоматичного керування сертифікатами',
     'gs_WEBHTTPSPublicKeyTooltip_footer' => 'Важливо: після зміни сертифіката відбудеться перезапуск веб-сервера',
@@ -930,7 +930,7 @@ return [
     'gs_ARIEnabledTooltip_desc' => 'RESTful API для створення сучасних програм реального часу з Asterisk.',
     'gs_ARIEnabledTooltip_what_is' => 'Що таке ARI:',
     'gs_ARIEnabledTooltip_default' => 'Значення за замовчуванням:',
-    'gs_SendMetricsTooltip_collected_version' => 'Версія MikoPBX та встановлені модулі',
+    'gs_SendMetricsTooltip_collected_version' => 'Версія Attanasionet PBX-Voip та встановлені модулі',
     'gs_SendMetricsTooltip_collected_environment' => 'Тип оточення (production/development)',
     'gs_SendMetricsTooltip_benefits' => 'Переваги включення:',
     'gs_ARIAllowedOriginsTooltip_format_desc' => 'Список URL через кому (наприклад: http://example.com, https://app.example.com)',

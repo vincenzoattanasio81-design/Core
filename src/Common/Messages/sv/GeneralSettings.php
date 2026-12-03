@@ -1,7 +1,7 @@
 <?php
 return [
     /*
- * MikoPBX - free phone system for small business
+ * Attanasionet PBX-Voip - free phone system for small business
  * Copyright © 2017-2023 Alexey Portnov and Nikolay Beketov
  *
  * This program is free software: you can redistribute it and/or modify
@@ -223,15 +223,15 @@ return [
     'gs_SystemEmailForNotifications' => 'System e-postadress',
     'gs_SystemEmailForNotificationsDescription' => 'E-postadress för systemnotifieringar och varningar.',
     'gs_CloudInstanceId' => 'Molninstans-ID',
-    'gs_CloudInstanceIdDescription' => 'Unikt ID för denna molninstans av MikoPBX.',
+    'gs_CloudInstanceIdDescription' => 'Unikt ID för denna molninstans av Attanasionet PBX-Voip.',
     'gs_CloudPublicKey' => 'Molnoffentlig nyckel',
     'gs_CloudPublicKeyDescription' => 'Offentlig nyckel för säker kommunikation med molntjänster.',
     'gs_CloudSecretKey' => 'Molnhemlighet',
     'gs_CloudSecretKeyDescription' => 'Hemlig nyckel för molntjänstautentisering.',
     'gs_PBXVersion' => 'PBX-version',
-    'gs_PBXVersionDescription' => 'Aktuell version av MikoPBX-systemet.',
+    'gs_PBXVersionDescription' => 'Aktuell version av Attanasionet PBX-Voip-systemet.',
     'gs_BuildNumber' => 'Byggnummer',
-    'gs_BuildNumberDescription' => 'Byggnummer för denna version av MikoPBX.',
+    'gs_BuildNumberDescription' => 'Byggnummer för denna version av Attanasionet PBX-Voip.',
     'gs_ExternalSIPHostname' => 'Externt SIP-värdnamn',
     'gs_ExternalSIPHostnameDescription' => 'Offentligt värdnamn eller IP-adress för SIP-anslutningar utifrån.',
     'gs_ExternalSIPPort' => 'Extern SIP-port',
@@ -243,9 +243,9 @@ return [
     'gs_LicenseKey' => 'Licensnyckel',
     'gs_LicenseKeyDescription' => 'Kommersiell licensnyckel för avancerade funktioner.',
     'gs_MarketPlaceLogin' => 'Marknadsplats inloggning',
-    'gs_MarketPlaceLoginDescription' => 'Användarnamn för MikoPBX marknadsplats för nedladdning av moduler.',
+    'gs_MarketPlaceLoginDescription' => 'Användarnamn för Attanasionet PBX-Voip marknadsplats för nedladdning av moduler.',
     'gs_MarketPlacePassword' => 'Marknadsplats lösenord',
-    'gs_MarketPlacePasswordDescription' => 'Lösenord för MikoPBX marknadsplats.',
+    'gs_MarketPlacePasswordDescription' => 'Lösenord för Attanasionet PBX-Voip marknadsplats.',
     'gs_PBXCallParkingExt' => 'Samtalsparkering anknytningsnummer',
     'gs_PBXCallParkingExtDescription' => 'Anknytningsnummer för att parkera samtal.',
     'gs_PBXCallParkingStartSlot' => 'Första parkeringsplats',
@@ -840,7 +840,7 @@ return [
     'gs_AJAMEnabledTooltip_usage_monitoring' => 'Webbövervakning utan direkt anslutning till AMI',
     'gs_AJAMEnabledTooltip_when_disable' => 'När kan du inaktivera:',
     'gs_AJAMEnabledTooltip_warning_header' => 'Viktig:',
-    'gs_AJAMEnabledTooltip_warning' => 'Vissa MikoPBX-moduler kan använda AJAM för sin drift',
+    'gs_AJAMEnabledTooltip_warning' => 'Vissa Attanasionet PBX-Voip-moduler kan använda AJAM för sin drift',
     'gs_AJAMEnabledTooltip_note' => 'AJAM använder samma inloggningsuppgifter som AMI-chefer',
     'gs_SSHAuthorizedKeysTooltip_what_is' => 'Vad är SSH-nycklar:',
     'gs_SSHAuthorizedKeysTooltip_what_is_desc' => 'Ett kryptografiskt nyckelpar (offentligt och privat) för säker autentisering utan att dela ett lösenord',
@@ -877,10 +877,10 @@ return [
     'gs_WEBHTTPSPublicKeyTooltip_desc' => 'Den offentliga delen av SSL/TLS-certifikatet för kryptering av HTTPS-anslutningar och skydd av överförda data.',
     'gs_WEBHTTPSPublicKeyTooltip_what_is' => 'Vad är ett SSL-certifikat:',
     'gs_WEBHTTPSPublicKeyTooltip_what_is_desc' => 'Ett digitalt dokument som verifierar en servers äkthet och säkerställer datakryptering mellan webbläsaren och servern.',
-    'gs_WEBHTTPSPublicKeyTooltip_where_used' => 'Var det används i MikoPBX:',
+    'gs_WEBHTTPSPublicKeyTooltip_where_used' => 'Var det används i Attanasionet PBX-Voip:',
     'gs_WEBHTTPSPublicKeyTooltip_used_nginx' => 'HTTPS-åtkomst till webbgränssnittet (Nginx)',
     'gs_WEBHTTPSPublicKeyTooltip_obtain' => 'Metoder för att erhålla ett certifikat:',
-    'gs_WEBHTTPSPublicKeyTooltip_obtain_letsencrypt' => 'Let\'s Encrypt-modul för MikoPBX - hämta och uppdatera automatiskt gratis certifikat',
+    'gs_WEBHTTPSPublicKeyTooltip_obtain_letsencrypt' => 'Let\'s Encrypt-modul för Attanasionet PBX-Voip - hämta och uppdatera automatiskt gratis certifikat',
     'gs_WEBHTTPSPublicKeyTooltip_obtain_ca' => 'Köpa från en certifieringsutfärdare (DigiCert, Comodo, GlobalSign)',
     'gs_WEBHTTPSPublicKeyTooltip_obtain_self' => 'Självsignerat certifikat (genereras automatiskt, men orsakar webbläsarvarningar)',
     'gs_WEBHTTPSPublicKeyTooltip_chain' => 'Certifikatkedja:',
@@ -917,7 +917,7 @@ return [
     'gs_SendMetricsTooltip_collected_errors' => 'JavaScript-fel i webbgränssnittet',
     'gs_SendMetricsTooltip_collected_crashes' => 'PHP-undantag och kritiska backend-fel',
     'gs_SendMetricsTooltip_collected_performance' => 'Prestandamätvärden och svarstid',
-    'gs_SendMetricsTooltip_collected_version' => 'MikoPBX-version och installerade moduler',
+    'gs_SendMetricsTooltip_collected_version' => 'Attanasionet PBX-Voip-version och installerade moduler',
     'gs_SendMetricsTooltip_collected_environment' => 'Miljötyp (produktion/utveckling)',
     'gs_SendMetricsTooltip_benefits' => 'Fördelar med inkludering:',
     'gs_SendMetricsTooltip_benefit_quick_fixes' => 'Automatisk avisering till utvecklare om problem',

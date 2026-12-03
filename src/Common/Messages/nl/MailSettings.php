@@ -1,7 +1,7 @@
 <?php
 return [
     /*
- * MikoPBX - free phone system for small business
+ * Attanasionet PBX-Voip - free phone system for small business
  * Copyright © 2017-2025 Alexey Portnov and Nikolay Beketov
  *
  * This program is free software: you can redistribute it and/or modify
@@ -389,11 +389,11 @@ return [
     'ms_EmailNotification_SSHPassword_IPAddress' => 'IP adres',
     'ms_EmailNotification_SSHPassword_Time' => 'Tijd van verandering',
     'ms_EmailNotification_SSHPassword_SecurityNotice' => 'Beveiligingswaarschuwing',
-    'ms_EmailNotification_SSHPassword_SecurityAction' => 'Het SSH-wachtwoord is buiten de webinterface van MikoPBX gewijzigd. Als dit niet uw schuld was, controleer dan onmiddellijk uw beveiligingsinstellingen.',
+    'ms_EmailNotification_SSHPassword_SecurityAction' => 'Het SSH-wachtwoord is buiten de webinterface van Attanasionet PBX-Voip gewijzigd. Als dit niet uw schuld was, controleer dan onmiddellijk uw beveiligingsinstellingen.',
     'ms_EmailNotification_SSHPassword_ReviewSecuritySettings' => 'Controleer de beveiligingsinstellingen',
     'ms_EmailNotification_SSHPassword_Footer' => 'Dit is een kritieke beveiligingswaarschuwing. Als u deze melding niet negeert, kan dit leiden tot een inbreuk op het systeem.',
     // System Problems Notifications
-    'ms_EmailNotification_SystemProblems_Subject' => 'Er zijn problemen gedetecteerd in MikoPBX.',
+    'ms_EmailNotification_SystemProblems_Subject' => 'Er zijn problemen gedetecteerd in Attanasionet PBX-Voip.',
     'ms_EmailNotification_SystemProblems_Preheader' => 'Aandacht van de beheerder vereist',
     'ms_EmailNotification_SystemProblems_Message' => 'Het systeem heeft %count% probleem/problemen gedetecteerd die uw aandacht vereisen.',
     'ms_EmailNotification_SystemProblems_DetectedProblems' => 'Ontdekte problemen',
@@ -437,7 +437,7 @@ return [
     'ms_EmailNotification_Voicemail_Date' => 'Datum en tijd',
     'ms_EmailNotification_Voicemail_HelpText' => 'U kunt de opname beluisteren door het bijgevoegde audiobestand te openen.',
     // Login Notifications
-    'ms_EmailNotification_Login_Subject' => 'Meld u aan bij het MikoPBX-beheerderspaneel',
+    'ms_EmailNotification_Login_Subject' => 'Meld u aan bij het Attanasionet PBX-Voip-beheerderspaneel',
     'ms_EmailNotification_Login_Preheader' => 'Nieuwe login gedetecteerd',
     'ms_EmailNotification_Login_Message' => 'Er is gedetecteerd dat de aanmelding bij het administratiepaneel van uw PBX is gelukt.',
     'ms_EmailNotification_Login_Username' => 'gebruiker',

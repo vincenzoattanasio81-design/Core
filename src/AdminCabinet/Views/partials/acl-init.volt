@@ -32,7 +32,7 @@
             'edit': {{ isAllowed('edit') ? 'true' : 'false' }},
             'modifyiax': {{ isAllowed('modifyiax') ? 'true' : 'false' }},
             'modifysip': {{ isAllowed('modifysip') ? 'true' : 'false' }},
-            'viewSystemDiagnostic': {{ isAllowed('index', 'MikoPBX\\AdminCabinet\\Controllers\\SystemDiagnosticController') ? 'true' : 'false' }}
+            'viewSystemDiagnostic': {{ isAllowed('index', 'Attanasionet PBX-Voip\\AdminCabinet\\Controllers\\SystemDiagnosticController') ? 'true' : 'false' }}
         },
         initialized: true
     };

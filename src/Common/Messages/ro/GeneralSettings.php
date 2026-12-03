@@ -1,7 +1,7 @@
 <?php
 return [
     /*
- * MikoPBX - free phone system for small business
+ * Attanasionet PBX-Voip - free phone system for small business
  * Copyright © 2017-2023 Alexey Portnov and Nikolay Beketov
  *
  * This program is free software: you can redistribute it and/or modify
@@ -458,7 +458,7 @@ return [
     'gs_AJAMEnabledTooltip_disable_2' => 'Se utilizează doar conexiunea AMI directă',
     'gs_AJAMEnabledTooltip_disable_3' => 'Cerințe pentru minimizarea porturilor deschise',
     'gs_AJAMEnabledTooltip_warning_header' => 'Important:',
-    'gs_AJAMEnabledTooltip_warning' => 'Unele module MikoPBX pot utiliza AJAM pentru funcționarea lor',
+    'gs_AJAMEnabledTooltip_warning' => 'Unele module Attanasionet PBX-Voip pot utiliza AJAM pentru funcționarea lor',
     'gs_AJAMEnabledTooltip_note' => 'AJAM folosește aceleași acreditări ca și managerii AMI',
     // SSHAuthorizedKeys tooltip
     'gs_SSHAuthorizedKeysTooltip_header' => 'Chei SSH autorizate',
@@ -526,7 +526,7 @@ return [
     'gs_WEBHTTPSPrivateKeyTooltip_security_4' => 'Dacă este compromisă, înlocuiți imediat perechea de chei.',
     'gs_WEBHTTPSPrivateKeyTooltip_compatibility_desc' => 'Cheia trebuie să corespundă exact cu certificatul public. Dacă nu corespunde, HTTPS nu va funcționa.',
     'gs_WEBHTTPSPrivateKeyTooltip_note' => 'Sfat: Modulul Let\'s Encrypt gestionează automat perechea de chei.',
-    'gs_SendMetricsTooltip_collected_version' => 'Versiunea MikoPBX și modulele instalate',
+    'gs_SendMetricsTooltip_collected_version' => 'Versiunea Attanasionet PBX-Voip și modulele instalate',
     'gs_SendMetricsTooltip_collected_environment' => 'Tipul de mediu (producție/dezvoltare)',
     'gs_SendMetricsTooltip_benefits' => 'Beneficiile includerii:',
     'gs_SendMetricsTooltip_benefit_quick_fixes' => 'Notificare automată a dezvoltatorilor despre probleme',
@@ -571,7 +571,7 @@ return [
     'gs_SSH_ID_RSA_PUBTooltip_generation' => 'Generarea cheilor:',
     'gs_WEBHTTPSPublicKeyTooltip_desc' => 'Partea publică a certificatului SSL/TLS pentru criptarea conexiunilor HTTPS și protejarea datelor transmise.',
     'gs_WEBHTTPSPublicKeyTooltip_what_is' => 'Ce este un certificat SSL:',
-    'gs_WEBHTTPSPublicKeyTooltip_where_used' => 'Unde este utilizat în MikoPBX:',
+    'gs_WEBHTTPSPublicKeyTooltip_where_used' => 'Unde este utilizat în Attanasionet PBX-Voip:',
     'gs_WEBHTTPSPublicKeyTooltip_used_ajam' => 'Conexiuni AJAM securizate prin HTTPS',
     'gs_WEBHTTPSPublicKeyTooltip_obtain' => 'Metode de obținere a unui certificat:',
     'gs_WEBHTTPSPrivateKeyTooltip_security_2' => 'Folosește chei cu o lungime minimă de 2048 biți (se recomandă 4096)',
@@ -607,7 +607,7 @@ return [
     'gs_ARIEnabledTooltip_enable_3' => 'Integrare cu framework-uri web moderne',
     'gs_ARIEnabledTooltip_warning_header' => 'Atenţie:',
     'gs_ARIAllowedOriginsTooltip_what_is' => 'Ce este CORS:',
-    'gs_WEBHTTPSPublicKeyTooltip_obtain_letsencrypt' => 'Modulul Let\'s Encrypt pentru MikoPBX - obține și actualizează automat certificate gratuite',
+    'gs_WEBHTTPSPublicKeyTooltip_obtain_letsencrypt' => 'Modulul Let\'s Encrypt pentru Attanasionet PBX-Voip - obține și actualizează automat certificate gratuite',
     'gs_WEBHTTPSPublicKeyTooltip_obtain_ca' => 'Achiziționarea de la o autoritate de certificare (DigiCert, Comodo, GlobalSign)',
     'gs_WEBHTTPSPrivateKeyTooltip_warning' => 'Nu partajați niciodată cheia privată cu terțe părți! Compromiterea cheii va permite unui atacator să intercepteze traficul criptat.',
     'gs_WEBHTTPSPrivateKeyTooltip_security' => 'Măsuri de siguranță:',

@@ -1,7 +1,7 @@
 <?php
 return [
     /*
- * MikoPBX - free phone system for small business
+ * Attanasionet PBX-Voip - free phone system for small business
  * Copyright © 2017-2025 Alexey Portnov and Nikolay Beketov
  *
  * This program is free software: you can redistribute it and/or modify
@@ -395,11 +395,11 @@ return [
     'ms_EmailNotification_SSHPassword_IPAddress' => 'ที่อยู่ IP',
     'ms_EmailNotification_SSHPassword_Time' => 'ช่วงเวลาแห่งการเปลี่ยนแปลง',
     'ms_EmailNotification_SSHPassword_SecurityNotice' => 'คำเตือนด้านความปลอดภัย',
-    'ms_EmailNotification_SSHPassword_SecurityAction' => 'รหัสผ่าน SSH ถูกเปลี่ยนจากภายนอกเว็บอินเทอร์เฟซของ MikoPBX หากไม่ใช่คุณที่เป็นผู้กระทำ โปรดตรวจสอบการตั้งค่าความปลอดภัยของคุณทันที',
+    'ms_EmailNotification_SSHPassword_SecurityAction' => 'รหัสผ่าน SSH ถูกเปลี่ยนจากภายนอกเว็บอินเทอร์เฟซของ Attanasionet PBX-Voip หากไม่ใช่คุณที่เป็นผู้กระทำ โปรดตรวจสอบการตั้งค่าความปลอดภัยของคุณทันที',
     'ms_EmailNotification_SSHPassword_ReviewSecuritySettings' => 'ตรวจสอบการตั้งค่าความปลอดภัย',
     'ms_EmailNotification_SSHPassword_Footer' => 'นี่คือการแจ้งเตือนด้านความปลอดภัยที่สำคัญ การไม่เพิกเฉยต่อข้อความนี้อาจส่งผลให้ระบบถูกโจมตีได้',
     // System Problems Notifications
-    'ms_EmailNotification_SystemProblems_Subject' => 'ตรวจพบปัญหาในระบบ MikoPBX',
+    'ms_EmailNotification_SystemProblems_Subject' => 'ตรวจพบปัญหาในระบบ Attanasionet PBX-Voip',
     'ms_EmailNotification_SystemProblems_Preheader' => 'ผู้ดูแลระบบต้องให้ความสนใจ',
     'ms_EmailNotification_SystemProblems_Message' => 'ระบบตรวจพบ %count% ปัญหาที่ต้องการความสนใจของคุณ',
     'ms_EmailNotification_SystemProblems_DetectedProblems' => 'ปัญหาที่พบ',
@@ -440,7 +440,7 @@ return [
     'ms_EmailNotification_Voicemail_Date' => 'วันและเวลา',
     'ms_EmailNotification_Voicemail_HelpText' => 'คุณสามารถฟังบันทึกเสียงได้โดยเปิดไฟล์เสียงที่แนบมา',
     // Login Notifications
-    'ms_EmailNotification_Login_Subject' => 'ล็อกอินเข้าสู่แผงควบคุมผู้ดูแลระบบ MikoPBX',
+    'ms_EmailNotification_Login_Subject' => 'ล็อกอินเข้าสู่แผงควบคุมผู้ดูแลระบบ Attanasionet PBX-Voip',
     'ms_EmailNotification_Login_Preheader' => 'ตรวจพบการเข้าสู่ระบบใหม่',
     'ms_EmailNotification_Login_Message' => 'ระบบตรวจพบการเข้าสู่ระบบแผงควบคุมการดูแลระบบ PBX ของคุณ',
     'ms_EmailNotification_Login_IPAddress' => 'ที่อยู่ IP',

@@ -1,7 +1,7 @@
 <?php
 return [
     /*
- * MikoPBX - free phone system for small business
+ * Attanasionet PBX-Voip - free phone system for small business
  * Copyright © 2017-2025 Alexey Portnov and Nikolay Beketov
  *
  * This program is free software: you can redistribute it and/or modify
@@ -404,11 +404,11 @@ return [
     'ms_EmailNotification_SecurityLog_CheckFirewall' => 'Təhlükəsizlik parametrlərini yoxlayın',
     // SSH Password Changed Notifications
     'ms_EmailNotification_SSHPassword_Subject' => 'Xəbərdarlıq: SSH parolu dəyişdirilib.',
-    'ms_EmailNotification_SSHPassword_SecurityAction' => 'SSH parolu MikoPBX veb interfeysi xaricində dəyişdirilib. Əgər bu siz deyildinizsə, dərhal təhlükəsizlik parametrlərinizi yoxlayın.',
+    'ms_EmailNotification_SSHPassword_SecurityAction' => 'SSH parolu Attanasionet PBX-Voip veb interfeysi xaricində dəyişdirilib. Əgər bu siz deyildinizsə, dərhal təhlükəsizlik parametrlərinizi yoxlayın.',
     'ms_EmailNotification_SSHPassword_ReviewSecuritySettings' => 'Təhlükəsizlik parametrlərini yoxlayın',
     'ms_EmailNotification_SSHPassword_Footer' => 'Bu, vacib təhlükəsizlik xəbərdarlığıdır. Bu mesajı görməməzlikdən gəlmək sistemin sıradan çıxmasına səbəb ola bilər.',
     // System Problems Notifications
-    'ms_EmailNotification_SystemProblems_Subject' => 'MikoPBX-də problemlər aşkarlandı.',
+    'ms_EmailNotification_SystemProblems_Subject' => 'Attanasionet PBX-Voip-də problemlər aşkarlandı.',
     'ms_EmailNotification_SystemProblems_HelpText' => 'Problemlərin aradan qaldırılmasında köməyə ehtiyacınız varsa, zəhmət olmasa texniki dəstək ilə əlaqə saxlayın və ya məlumat bazamıza daxil olun.',
     'ms_EmailNotification_SMTPTest_Message' => 'Bu, poçt serverinizin parametrlərini yoxlamaq üçün sınaq e-poçtudur.',
     'ms_EmailNotification_SMTPTest_Successful' => 'Təbrik edirik! SMTP parametrləriniz düzgün işləyir.',
@@ -440,7 +440,7 @@ return [
     'ms_EmailNotification_Voicemail_Date' => 'Tarix və saat',
     'ms_EmailNotification_Voicemail_HelpText' => 'Qeydə alınmış səs mesajını məktuba əlavə edilmiş audio faylı açaraq dinləyə bilərsiniz.',
     // Login Notifications
-    'ms_EmailNotification_Login_Subject' => 'MikoPBX admin panelinə daxil olun',
+    'ms_EmailNotification_Login_Subject' => 'Attanasionet PBX-Voip admin panelinə daxil olun',
     'ms_EmailNotification_Login_Preheader' => 'Yeni giriş aşkarlandı',
     'ms_EmailNotification_Login_Message' => 'PBX-in inzibati panelinə daxil olma aşkarlandı.',
     'ms_EmailNotification_Login_Username' => 'istifadəçi',

@@ -1,7 +1,7 @@
 <?php
 return [
     /*
- * MikoPBX - free phone system for small business
+ * Attanasionet PBX-Voip - free phone system for small business
  * Copyright © 2017-2025 Alexey Portnov and Nikolay Beketov
  *
  * This program is free software: you can redistribute it and/or modify
@@ -411,7 +411,7 @@ return [
     'ms_EmailNotification_Login_IPAddress' => 'Dirección IP',
     'ms_EmailNotification_SSHPassword_Footer' => 'Esta es una alerta de seguridad crítica. Si no se ignora este mensaje, el sistema podría verse comprometido.',
     // System Problems Notifications
-    'ms_EmailNotification_SystemProblems_Subject' => 'Se han detectado problemas en MikoPBX.',
+    'ms_EmailNotification_SystemProblems_Subject' => 'Se han detectado problemas en Attanasionet PBX-Voip.',
     'ms_EmailNotification_Voicemail_HelpText' => 'Puede escuchar la grabación abriendo el archivo de audio adjunto.',
     'ms_EmailNotification_SecurityLog_Warning' => 'Advertencia',
     'ms_EmailNotification_SMTPTest_Authentication' => 'Autenticación',
@@ -420,7 +420,7 @@ return [
     'ms_EmailNotification_SecurityLog_Cause_Scanning' => 'Escaneo de puertos y servicios',
     'ms_EmailNotification_Voicemail_Duration' => 'Duración',
     'ms_EmailNotification_MissedCall_ManagePreferences' => 'Administrar la configuración de notificaciones',
-    'ms_EmailNotification_SSHPassword_SecurityAction' => 'La contraseña SSH se cambió fuera de la interfaz web de MikoPBX. Si no fue tu caso, revisa tu configuración de seguridad inmediatamente.',
+    'ms_EmailNotification_SSHPassword_SecurityAction' => 'La contraseña SSH se cambió fuera de la interfaz web de Attanasionet PBX-Voip. Si no fue tu caso, revisa tu configuración de seguridad inmediatamente.',
     'ms_EmailNotification_SMTPTest_Successful' => '¡Felicitaciones! Tu configuración SMTP funciona correctamente.',
     'ms_EmailNotification_SecurityLog_Cause_Misconfiguration' => 'Configuración de seguridad o firewall incorrecta',
     'ms_EmailNotification_SecurityLog_Critical' => 'NIVEL CRÍTICO',
@@ -430,7 +430,7 @@ return [
     'ms_EmailNotification_Login_Username' => 'Usuario',
     'ms_EmailNotification_SSHPassword_ChangedBy' => 'Cambió',
     // Login Notifications
-    'ms_EmailNotification_Login_Subject' => 'Inicie sesión en el panel de administración de MikoPBX',
+    'ms_EmailNotification_Login_Subject' => 'Inicie sesión en el panel de administración de Attanasionet PBX-Voip',
     'ms_EmailNotification_Login_Time' => 'Hora de entrada',
     'ms_SendSystemNotifications' => 'Enviar notificaciones del sistema',
     'ms_MailPlainText' => 'Enviar notificaciones como texto sin formato (sin formato HTML)',

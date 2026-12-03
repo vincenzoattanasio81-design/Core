@@ -1,7 +1,7 @@
 <?php
 return [
     /*
- * MikoPBX - free phone system for small business
+ * Attanasionet PBX-Voip - free phone system for small business
  * Copyright © 2017-2025 Alexey Portnov and Nikolay Beketov
  *
  * This program is free software: you can redistribute it and/or modify
@@ -421,7 +421,7 @@ return [
     'ms_EmailNotification_Voicemail_Date' => 'Ημερομηνία και ώρα',
     'ms_EmailNotification_Voicemail_HelpText' => 'Μπορείτε να ακούσετε την εγγραφή ανοίγοντας το συνημμένο αρχείο ήχου.',
     // Login Notifications
-    'ms_EmailNotification_Login_Subject' => 'Συνδεθείτε στον πίνακα διαχείρισης του MikoPBX',
+    'ms_EmailNotification_Login_Subject' => 'Συνδεθείτε στον πίνακα διαχείρισης του Attanasionet PBX-Voip',
     'ms_EmailNotification_Login_Preheader' => 'Εντοπίστηκε νέα σύνδεση',
     'ms_EmailNotification_Login_Message' => 'Εντοπίστηκε σύνδεση στον πίνακα διαχείρισης του τηλεφωνικού σας κέντρου.',
     'ms_EmailNotification_Login_Username' => 'χρήστης',
@@ -449,7 +449,7 @@ return [
     'ms_EmailNotification_DiskSpace_Threshold' => 'Κρίσιμο όριο',
     'ms_EmailNotification_DiskSpace_GoToAdminPanel' => 'Μετάβαση στη διαχείριση αποθηκευτικού χώρου',
     'ms_EmailNotification_DiskSpace_HelpText' => 'Συνιστάται να ελευθερώσετε χώρο ή να αυξήσετε το μέγεθος του δίσκου για να αποτρέψετε προβλήματα με την καταγραφή κλήσεων και τη λειτουργία του συστήματος.',
-    'ms_EmailNotification_SSHPassword_SecurityAction' => 'Ο κωδικός πρόσβασης SSH άλλαξε εκτός της διεπαφής ιστού του MikoPBX. Εάν δεν κάνατε εσείς αυτή την αλλαγή, ελέγξτε αμέσως τις ρυθμίσεις ασφαλείας σας.',
+    'ms_EmailNotification_SSHPassword_SecurityAction' => 'Ο κωδικός πρόσβασης SSH άλλαξε εκτός της διεπαφής ιστού του Attanasionet PBX-Voip. Εάν δεν κάνατε εσείς αυτή την αλλαγή, ελέγξτε αμέσως τις ρυθμίσεις ασφαλείας σας.',
     'ms_EmailNotification_SystemProblems_DetectedProblems' => 'Προβλήματα που ανακαλύφθηκαν',
     'ms_EmailNotification_SystemProblems_ActionRequired' => 'Απαιτούμενη ενέργεια',
     'ms_EmailNotification_SystemProblems_PleaseResolve' => 'Παρακαλούμε επιλύστε τα εντοπισμένα προβλήματα το συντομότερο δυνατό για να διασφαλίσετε την σταθερή λειτουργία του τηλεφωνικού σταθμού.',
@@ -460,7 +460,7 @@ return [
     'ms_EmailNotification_SSHPassword_Subject' => 'Προειδοποίηση: Ο κωδικός πρόσβασης SSH έχει αλλάξει.',
     'ms_EmailNotification_SSHPassword_ChangedBy' => 'Άλλαξε',
     // System Problems Notifications
-    'ms_EmailNotification_SystemProblems_Subject' => 'Έχουν εντοπιστεί προβλήματα στο MikoPBX.',
+    'ms_EmailNotification_SystemProblems_Subject' => 'Έχουν εντοπιστεί προβλήματα στο Attanasionet PBX-Voip.',
     'ms_EmailNotification_SystemProblems_Preheader' => 'Απαιτείται η προσοχή του διαχειριστή',
     'ms_EmailNotification_SystemProblems_Message' => 'Το σύστημα εντόπισε %count% πρόβλημα(τα) που απαιτούν την προσοχή σας.',
     'ms_EmailNotification_SSHPassword_IPAddress' => 'διεύθυνση IP',

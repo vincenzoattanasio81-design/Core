@@ -1,7 +1,7 @@
 <?php
 return [
     /*
- * MikoPBX - free phone system for small business
+ * Attanasionet PBX-Voip - free phone system for small business
  * Copyright © 2017-2023 Alexey Portnov and Nikolay Beketov
  *
  * This program is free software: you can redistribute it and/or modify
@@ -346,7 +346,7 @@ return [
     'pr_ProviderStatusUnreachable' => 'Provider unreachable',
     'pr_ProviderStatusUnregistered' => 'Registration lost',
     'pr_QualifyInstructionsIAX' => 'If this option is enabled, Asterisk will send SIP Options packets. This is necessary to support NAT tunneling on your router.',
-    'pr_QualifySessionTooltip_desc' => 'When enabled, MikoPBX will send SIP OPTIONS packets at the specified frequency.',
+    'pr_QualifySessionTooltip_desc' => 'When enabled, Attanasionet PBX-Voip will send SIP OPTIONS packets at the specified frequency.',
     'pr_QualifySessionTooltip_header' => 'NAT session support',
     'pr_QualifySessionTooltip_purpose' => 'Purpose',
     'pr_QualifySessionTooltip_purpose_desc' => 'Support NAT tunneling on router and check provider availability.',

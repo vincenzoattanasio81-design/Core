@@ -1,7 +1,7 @@
 <?php
 return [
     /*
- * MikoPBX - free phone system for small business
+ * Attanasionet PBX-Voip - free phone system for small business
  * Copyright © 2017-2025 Alexey Portnov and Nikolay Beketov
  *
  * This program is free software: you can redistribute it and/or modify
@@ -395,11 +395,11 @@ return [
     'ms_EmailNotification_SSHPassword_IPAddress' => 'Địa chỉ IP',
     'ms_EmailNotification_SSHPassword_Time' => 'Thời điểm thay đổi',
     'ms_EmailNotification_SSHPassword_SecurityNotice' => 'Cảnh báo bảo mật',
-    'ms_EmailNotification_SSHPassword_SecurityAction' => 'Mật khẩu SSH đã được thay đổi bên ngoài giao diện web của MikoPBX. Nếu bạn không phải là người thực hiện việc này, hãy kiểm tra ngay cài đặt bảo mật của mình.',
+    'ms_EmailNotification_SSHPassword_SecurityAction' => 'Mật khẩu SSH đã được thay đổi bên ngoài giao diện web của Attanasionet PBX-Voip. Nếu bạn không phải là người thực hiện việc này, hãy kiểm tra ngay cài đặt bảo mật của mình.',
     'ms_EmailNotification_SSHPassword_ReviewSecuritySettings' => 'Kiểm tra cài đặt bảo mật',
     'ms_EmailNotification_SSHPassword_Footer' => 'Đây là cảnh báo an ninh nghiêm trọng. Việc bỏ qua thông báo này có thể dẫn đến việc hệ thống bị xâm phạm.',
     // System Problems Notifications
-    'ms_EmailNotification_SystemProblems_Subject' => 'Đã phát hiện sự cố trong hệ thống MikoPBX.',
+    'ms_EmailNotification_SystemProblems_Subject' => 'Đã phát hiện sự cố trong hệ thống Attanasionet PBX-Voip.',
     'ms_EmailNotification_SystemProblems_Preheader' => 'Cần sự chú ý của người quản lý',
     'ms_EmailNotification_SystemProblems_Message' => 'Hệ thống đã phát hiện %count% sự cố cần sự chú ý của bạn.',
     'ms_EmailNotification_SystemProblems_DetectedProblems' => 'Các vấn đề được phát hiện',
@@ -440,7 +440,7 @@ return [
     'ms_EmailNotification_Voicemail_Date' => 'Ngày giờ',
     'ms_EmailNotification_Voicemail_HelpText' => 'Bạn có thể nghe bản ghi âm bằng cách mở tệp âm thanh đính kèm.',
     // Login Notifications
-    'ms_EmailNotification_Login_Subject' => 'Đăng nhập vào bảng điều khiển quản trị MikoPBX.',
+    'ms_EmailNotification_Login_Subject' => 'Đăng nhập vào bảng điều khiển quản trị Attanasionet PBX-Voip.',
     'ms_EmailNotification_Login_Preheader' => 'Phát hiện đăng nhập mới',
     'ms_EmailNotification_Login_Message' => 'Đã phát hiện đăng nhập vào bảng quản trị của tổng đài PBX.',
     'ms_EmailNotification_Login_Username' => 'người dùng',

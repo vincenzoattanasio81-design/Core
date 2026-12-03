@@ -329,7 +329,7 @@ return [
     'pr_ProviderStatusUnreachable' => 'Nhà cung cấp không thể truy cập',
     'pr_ProviderStatusUnregistered' => 'Mất đăng ký',
     'pr_QualifyInstructionsIAX' => 'Khi tùy chọn này được bật, Asterisk sẽ gửi các gói SIP Options. Điều này cần thiết để hỗ trợ NAT tunneling trên router của bạn.',
-    'pr_QualifySessionTooltip_desc' => 'Khi được bật, MikoPBX sẽ gửi các gói SIP OPTIONS với tần suất được chỉ định.',
+    'pr_QualifySessionTooltip_desc' => 'Khi được bật, Attanasionet PBX-Voip sẽ gửi các gói SIP OPTIONS với tần suất được chỉ định.',
     'pr_QualifySessionTooltip_header' => 'Hỗ trợ phiên NAT',
     'pr_QualifySessionTooltip_purpose' => 'Mục đích',
     'pr_QualifySessionTooltip_purpose_desc' => 'Hỗ trợ NAT tunneling trên router và kiểm tra tính khả dụng của nhà cung cấp.',

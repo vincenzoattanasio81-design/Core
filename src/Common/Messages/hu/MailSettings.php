@@ -1,7 +1,7 @@
 <?php
 return [
     /*
- * MikoPBX - free phone system for small business
+ * Attanasionet PBX-Voip - free phone system for small business
  * Copyright © 2017-2025 Alexey Portnov and Nikolay Beketov
  *
  * This program is free software: you can redistribute it and/or modify
@@ -405,11 +405,11 @@ return [
     'ms_EmailNotification_SSHPassword_IPAddress' => 'IP-cím',
     'ms_EmailNotification_SSHPassword_Time' => 'A változás ideje',
     'ms_EmailNotification_SSHPassword_SecurityNotice' => 'Biztonsági figyelmeztetés',
-    'ms_EmailNotification_SSHPassword_SecurityAction' => 'Az SSH jelszót a MikoPBX webes felületén kívül módosították. Ha nem Ön változtatta meg, azonnal ellenőrizze a biztonsági beállításait.',
+    'ms_EmailNotification_SSHPassword_SecurityAction' => 'Az SSH jelszót a Attanasionet PBX-Voip webes felületén kívül módosították. Ha nem Ön változtatta meg, azonnal ellenőrizze a biztonsági beállításait.',
     'ms_EmailNotification_SSHPassword_ReviewSecuritySettings' => 'Biztonsági beállítások ellenőrzése',
     'ms_EmailNotification_SSHPassword_Footer' => 'Ez egy kritikus biztonsági riasztás. Az üzenet figyelmen kívül hagyása a rendszer kompromittálásához vezethet.',
     // System Problems Notifications
-    'ms_EmailNotification_SystemProblems_Subject' => 'Problémákat észleltek a MikoPBX-ben.',
+    'ms_EmailNotification_SystemProblems_Subject' => 'Problémákat észleltek a Attanasionet PBX-Voip-ben.',
     'ms_EmailNotification_SystemProblems_Preheader' => 'Adminisztrátori beavatkozás szükséges',
     'ms_EmailNotification_SystemProblems_Message' => 'A rendszer %count% problémát észlelt, amelyek figyelmet igényelnek.',
     'ms_EmailNotification_SystemProblems_DetectedProblems' => 'Felfedezett problémák',
@@ -439,7 +439,7 @@ return [
     'ms_EmailNotification_Voicemail_Date' => 'Dátum és idő',
     'ms_EmailNotification_Voicemail_HelpText' => 'A felvételt a csatolt hangfájl megnyitásával hallgathatja meg.',
     // Login Notifications
-    'ms_EmailNotification_Login_Subject' => 'Bejelentkezés a MikoPBX adminisztrációs felületére',
+    'ms_EmailNotification_Login_Subject' => 'Bejelentkezés a Attanasionet PBX-Voip adminisztrációs felületére',
     'ms_EmailNotification_Login_Preheader' => 'Új bejelentkezés észlelve',
     'ms_EmailNotification_Login_Message' => 'Bejelentkezés történt az alközpont adminisztrációs paneljére.',
     'ms_EmailNotification_Login_Username' => 'felhasználó',

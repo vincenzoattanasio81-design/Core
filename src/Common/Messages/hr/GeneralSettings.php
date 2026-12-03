@@ -253,7 +253,7 @@ return [
     'gs_AJAMEnabledTooltip_when_disable' => 'Kada možete onemogućiti:',
     'gs_AJAMEnabledTooltip_disable_1' => 'Ne postoje web aplikacije koje rade s PBX-om',
     'gs_AJAMEnabledTooltip_disable_3' => 'Zahtjevi za minimiziranje otvorenih portova',
-    'gs_AJAMEnabledTooltip_warning' => 'Neki MikoPBX moduli mogu koristiti AJAM za svoj rad',
+    'gs_AJAMEnabledTooltip_warning' => 'Neki Attanasionet PBX-Voip moduli mogu koristiti AJAM za svoj rad',
     'gs_AJAMEnabledTooltip_note' => 'AJAM koristi iste vjerodajnice kao i AMI upravitelji',
     // SSHAuthorizedKeys tooltip
     'gs_SSHAuthorizedKeysTooltip_header' => 'Autorizirani SSH ključevi',
@@ -284,7 +284,7 @@ return [
     'gs_WEBHTTPSPublicKeyTooltip_desc' => 'Javni dio SSL/TLS certifikata za šifriranje HTTPS veza i zaštitu prenesenih podataka.',
     'gs_WEBHTTPSPublicKeyTooltip_what_is' => 'Što je SSL certifikat:',
     'gs_WEBHTTPSPublicKeyTooltip_what_is_desc' => 'Digitalni dokument koji provjerava autentičnost poslužitelja i osigurava šifriranje podataka između preglednika i poslužitelja.',
-    'gs_WEBHTTPSPublicKeyTooltip_where_used' => 'Gdje se koristi u MikoPBX-u:',
+    'gs_WEBHTTPSPublicKeyTooltip_where_used' => 'Gdje se koristi u Attanasionet PBX-Voip-u:',
     'gs_WEBHTTPSPublicKeyTooltip_used_nginx' => 'HTTPS pristup web sučelju (Nginx)',
     'gs_WEBHTTPSPublicKeyTooltip_used_webrtc' => 'WebRTC veze (potrebne za pozive preglednika)',
     'gs_WEBHTTPSPublicKeyTooltip_used_ajam' => 'Sigurne AJAM veze putem HTTPS-a',
@@ -292,7 +292,7 @@ return [
     'gs_WEBHTTPSPublicKeyTooltip_format' => 'Format certifikata:',
     'gs_WEBHTTPSPublicKeyTooltip_format_desc' => 'PEM format, počinje s -----BEGIN CERTIFICATE----- i završava s -----END CERTIFICATE-----',
     'gs_WEBHTTPSPublicKeyTooltip_obtain' => 'Načini dobivanja certifikata:',
-    'gs_WEBHTTPSPublicKeyTooltip_obtain_letsencrypt' => 'Modul Let\'s Encrypt za MikoPBX - automatsko preuzimanje i ažuriranje besplatnih certifikata',
+    'gs_WEBHTTPSPublicKeyTooltip_obtain_letsencrypt' => 'Modul Let\'s Encrypt za Attanasionet PBX-Voip - automatsko preuzimanje i ažuriranje besplatnih certifikata',
     'gs_WEBHTTPSPublicKeyTooltip_obtain_ca' => 'Kupnja od certifikacijskog tijela (DigiCert, Comodo, GlobalSign)',
     'gs_WEBHTTPSPublicKeyTooltip_obtain_self' => 'Samopotpisani certifikat (generira se automatski, ali uzrokuje upozorenja preglednika)',
     'gs_WEBHTTPSPublicKeyTooltip_chain' => 'Lanac certifikata:',
@@ -329,7 +329,7 @@ return [
     'gs_SendMetricsTooltip_what_collected' => 'Koji se podaci prikupljaju:',
     'gs_SendMetricsTooltip_note' => 'Preporučuje se: Ostavite omogućeno za produkcijske sustave. Podaci se prenose samo kada postoji internetska veza.',
     /*
- * MikoPBX - free phone system for small business
+ * Attanasionet PBX-Voip - free phone system for small business
  * Copyright © 2017-2023 Alexey Portnov and Nikolay Beketov
  *
  * This program is free software: you can redistribute it and/or modify
@@ -357,7 +357,7 @@ return [
     'gs_RTPStunServerTooltip_format' => 'Format snimanja',
     'gs_SendMetricsTooltip_collected_crashes' => 'PHP iznimke i kritične backend pogreške',
     'gs_SendMetricsTooltip_collected_performance' => 'Mjerni podaci o performansama i vrijeme odziva',
-    'gs_SendMetricsTooltip_collected_version' => 'Verzija MikoPBX-a i instalirani moduli',
+    'gs_SendMetricsTooltip_collected_version' => 'Verzija Attanasionet PBX-Voip-a i instalirani moduli',
     'gs_SendMetricsTooltip_collected_environment' => 'Vrsta okruženja (produkcija/razvoj)',
     'gs_SendMetricsTooltip_benefits' => 'Prednosti uključivanja:',
     'gs_SendMetricsTooltip_benefit_quick_fixes' => 'Automatsko obavještavanje programera o problemima',

@@ -141,11 +141,11 @@ return [
     'rest_AsteriskManagers_ApiDescription' => 'Gestión de usuarios de la Interfaz de Administrador de Asterisk (AMI) para la administración de PBX. Los usuarios de AMI proporcionan acceso programático a Asterisk para la supervisión, la gestión y la integración. Incluye gestión de permisos, autenticación segura y control de acceso administrativo.',
     'rest_DialplanApplications_ApiDescription' => 'Administre aplicaciones de plan de marcado para obtener lógica y funciones de procesamiento de llamadas personalizadas.',
     'rest_Firewall_ApiDescription' => 'Gestión integral de reglas de firewall. Ofrece operaciones CRUD completas para las reglas de control de acceso a la red, además de métodos personalizados para gestionar IP bloqueadas, habilitar/deshabilitar el firewall y recuperar configuraciones predeterminadas.',
-    'rest_FirewallBouncer_ApiDescription' => 'Puente de aplicación de firewall externo. Expone un flujo de decisiones compatible con CrowdSec-LAPI para que los bouncers externos (cs-firewall-bouncer, cs-cloudflare-bouncer, etc.) puedan aplicar las decisiones de bloqueo de MikoPBX en iptables del host, grupos de seguridad en la nube o políticas de borde CDN — necesario para la protección HTTP/web en despliegues Docker bridge donde el contenedor no puede gestionar el firewall del host.',
+    'rest_FirewallBouncer_ApiDescription' => 'Puente de aplicación de firewall externo. Expone un flujo de decisiones compatible con CrowdSec-LAPI para que los bouncers externos (cs-firewall-bouncer, cs-cloudflare-bouncer, etc.) puedan aplicar las decisiones de bloqueo de Attanasionet PBX-Voip en iptables del host, grupos de seguridad en la nube o políticas de borde CDN — necesario para la protección HTTP/web en despliegues Docker bridge donde el contenedor no puede gestionar el firewall del host.',
     'rest_fwbouncer_Export' => 'Exportar decisiones (flujo LAPI)',
     'rest_fwbouncer_ExportDesc' => 'Devuelve todas las decisiones de bloqueo activas en formato CrowdSec-LAPI. Comportamiento MVP: se devuelve un snapshot completo en "new" en cada consulta, "deleted" siempre vacío. Los bouncers aplican las decisiones de forma idempotente.',
     'rest_fwbouncer_Whitelist' => 'Export whitelist (operator allow-list)',
-    'rest_fwbouncer_WhitelistDesc' => 'Return operator-defined whitelist as a flat JSON array of IP/CIDR strings. Custom MikoPBX endpoint (not part of CrowdSec LAPI) — stock cs-firewall-bouncer ignores it. Useful for MikoPBX-aware integrations that want server-side whitelist consistency with NetworkFilters.',
+    'rest_fwbouncer_WhitelistDesc' => 'Return operator-defined whitelist as a flat JSON array of IP/CIDR strings. Custom Attanasionet PBX-Voip endpoint (not part of CrowdSec LAPI) — stock cs-firewall-bouncer ignores it. Useful for Attanasionet PBX-Voip-aware integrations that want server-side whitelist consistency with NetworkFilters.',
     'rest_response_200_fwbouncer_whitelist' => 'Whitelist returned successfully',
     'rest_response_200_fwbouncer_export' => 'Snapshot CrowdSec LAPI devuelto correctamente',
     'rest_schema_fwbouncer_new' => 'Decisiones de bloqueo activas',
@@ -167,7 +167,7 @@ return [
     'rest_schema_clientip_mode' => 'Resultado de la detección del modo de red Docker',
     'rest_schema_clientip_docker' => 'True cuando se ejecuta dentro de un contenedor Docker',
     'rest_schema_clientip_verdict' => 'Diagnóstico de una palabra que la UI convierte en mensaje legible',
-    'rest_License_ApiDescription' => 'Gestión de licencias para el sistema MikoPBX. Incluye activación de licencias, validación, gestión de claves, captura de características del producto, envío de métricas y verificación de la conexión al servidor de licencias.',
+    'rest_License_ApiDescription' => 'Gestión de licencias para el sistema Attanasionet PBX-Voip. Incluye activación de licencias, validación, gestión de claves, captura de características del producto, envío de métricas y verificación de la conexión al servidor de licencias.',
     'rest_OffWorkTimes_ApiDescription' => 'Condiciones de enrutamiento basadas en tiempo para la gestión de llamadas fuera del horario laboral. Incluye la definición de rangos de tiempo (diarios, semanales, fechas específicas), programación de días festivos, enrutamiento de acciones (desvío a una extensión, reproducción de audio) y evaluación de reglas basadas en prioridades.',
     // ============================================================================
     // Resource Names (for placeholder replacement in response messages)
@@ -1113,7 +1113,7 @@ return [
     'rest_system_UpdateMailSettingsDesc' => 'Actualización de la configuración del servidor de correo para enviar notificaciones',
     'rest_system_ConvertAudioFile' => 'Convertir archivo de audio',
     'rest_system_ConvertAudioFileDesc' => 'Convertir un archivo de audio a un formato compatible con Asterisk',
-    'rest_system_UpgradeDesc' => 'Iniciando el proceso de actualización de MikoPBX a una nueva versión',
+    'rest_system_UpgradeDesc' => 'Iniciando el proceso de actualización de Attanasionet PBX-Voip a una nueva versión',
     'rest_system_RestoreDefaultDesc' => 'Restablecer todas las configuraciones del sistema a los valores predeterminados de fábrica',
     'rest_system_ChangeLanguage' => 'Cambiar el idioma del sistema',
     'rest_system_CheckIfNewReleaseAvailable' => 'Comprobación rápida de una nueva versión',
@@ -1135,7 +1135,7 @@ return [
     'rest_schema_system_audio_filename' => 'Ruta al archivo de audio',
     'rest_schema_system_datetime' => 'Fecha y hora actuales del sistema',
     'rest_schema_system_status' => 'Estado de ejecución de la operación',
-    'rest_schema_system_current_version' => 'Versión actual del firmware de MikoPBX',
+    'rest_schema_system_current_version' => 'Versión actual del firmware de Attanasionet PBX-Voip',
     'rest_schema_system_has_updates' => 'Bandera que indica que hay actualizaciones disponibles',
     'rest_schema_system_last_check' => 'Fecha y hora de la última comprobación de actualización',
     'rest_schema_system_firmware_list' => 'Lista de versiones de firmware disponibles',
@@ -1299,7 +1299,7 @@ return [
     'rest_schema_module_id' => 'Identificador de módulo interno',
     'rest_schema_module_installed' => 'El módulo está instalado',
     'rest_schema_module_limit' => 'Límite de publicaciones por página',
-    'rest_schema_module_min_pbx_version' => 'Versión mínima requerida de MikoPBX',
+    'rest_schema_module_min_pbx_version' => 'Versión mínima requerida de Attanasionet PBX-Voip',
     'rest_schema_module_offset' => 'Desplazamiento para paginación',
     'rest_schema_module_order' => 'Orden de clasificación de los resultados',
     'rest_schema_module_path' => 'Ruta de instalación del módulo',
@@ -1420,9 +1420,9 @@ return [
  * REST API translations for OpenAPI documentation
  * These translations are used in REST API controllers and OpenAPI specification generation
  */
-    'rest_MikoPBXRestAPIHeader' => 'API REST de MikoPBX',
-    'rest_MikoPBXRestAPIDescription' => 'Una API REST completa para administrar y configurar MikoPBX',
-    'rest_MikoPBXSupportName' => 'Soporte de MikoPBX',
+    'rest_Attanasionet PBX-VoipRestAPIHeader' => 'API REST de Attanasionet PBX-Voip',
+    'rest_Attanasionet PBX-VoipRestAPIDescription' => 'Una API REST completa para administrar y configurar Attanasionet PBX-Voip',
+    'rest_Attanasionet PBX-VoipSupportName' => 'Soporte de Attanasionet PBX-Voip',
     // ============================================================================
     // API Resource Descriptions (unified for API and UI empty state placeholders)
     // ============================================================================
@@ -1453,9 +1453,9 @@ return [
     'rest_IvrMenu_ApiDescription' => 'Gestión integral del menú IVR para el enrutamiento automatizado de llamadas y el autoservicio. Incluye opciones de menú personalizables, gestión de tiempos de espera, asignación de archivos de audio, navegación numérica y reglas de enrutamiento flexibles para crear sistemas complejos de operador automatizado.',
     'rest_MailSettings_ApiDescription' => 'Administre la configuración del servidor de correo para las notificaciones y alertas del sistema. Admite autenticación SMTP, incluyendo OAuth2, para Gmail, Outlook y otros proveedores. Incluye pruebas de conexión y renovación automática de tokens.',
     'rest_Modules_ApiDescription' => 'Gestión integral de módulos de extensión para ampliar la funcionalidad de la centralita. Incluye la instalación de módulos desde un repositorio o paquete, actualizaciones, habilitación/deshabilitación de operaciones, recuperación de metadatos y gestión automática de dependencias.',
-    'rest_Network_ApiDescription' => 'Gestión de la configuración de red del sistema MikoPBX. Incluye la gestión de interfaces de red (Ethernet, VLAN), configuración de direcciones IP (DHCP, estáticas), configuración de puertas de enlace, configuración de DNS y configuración de NAT/STUN para conexiones VoIP.',
+    'rest_Network_ApiDescription' => 'Gestión de la configuración de red del sistema Attanasionet PBX-Voip. Incluye la gestión de interfaces de red (Ethernet, VLAN), configuración de direcciones IP (DHCP, estáticas), configuración de puertas de enlace, configuración de DNS y configuración de NAT/STUN para conexiones VoIP.',
     'rest_NetworkFilters_ApiDescription' => 'Acceso de solo lectura a filtros de red (reglas de firewall) para listas desplegables de la interfaz de usuario. Admite filtrado por categoría (SIP, IAX, AMI, API) e incluye una opción especial para el host local. Para crear o actualizar filtros, utilice la API de firewall.',
-    'rest_OpenAPI_ApiDescription' => 'Especificación OpenAPI y gestión de documentación para la API REST de MikoPBX. Proporciona acceso a la documentación de la API, reglas de ACL, esquemas de validación y metadatos. Patrón de recurso singleton: solo existe una especificación. Todos los endpoints requieren autenticación por seguridad.',
+    'rest_OpenAPI_ApiDescription' => 'Especificación OpenAPI y gestión de documentación para la API REST de Attanasionet PBX-Voip. Proporciona acceso a la documentación de la API, reglas de ACL, esquemas de validación y metadatos. Patrón de recurso singleton: solo existe una especificación. Todos los endpoints requieren autenticación por seguridad.',
     'rest_OutboundRoutes_ApiDescription' => 'Gestión de enrutamiento saliente para dirigir llamadas a proveedores externos. Incluye coincidencia de patrones numéricos (basada en prefijos), selección de proveedor, selección de ruta por prioridad, manipulación de dígitos y compatibilidad con conmutación por error de troncales.',
     'rest_Passkeys_ApiDescription' => 'Gestión y autenticación de claves WebAuthn para inicio de sesión sin contraseña. Compatible con los estándares FIDO2/WebAuthn para autenticación biométrica segura y con clave de hardware. Ofrece un proceso de registro para usuarios autenticados y un proceso de autenticación para acceso público.',
     'rest_Passwords_ApiDescription' => 'Utilidades de gestión de contraseñas para validación y generación. Incluye validación de la seguridad de las contraseñas, generación segura de contraseñas, comprobación de ataques de diccionario y operaciones por lotes para múltiples contraseñas.',
@@ -1463,7 +1463,7 @@ return [
     'rest_Sip_ApiDescription' => 'Monitoreo del estado y las estadísticas de dispositivos SIP. Proporciona información de estado en tiempo real para terminales SIP, pares y registros. Esta interfaz es solo para monitoreo; la configuración del dispositivo se gestiona mediante la API de Extensiones.',
     'rest_SipProviders_ApiDescription' => 'Gestión integral de proveedores SIP para troncales SIP (Protocolo de Inicio de Sesión). SIP es el protocolo VoIP estándar de la industria para comunicaciones de voz y video. Incluye registro de proveedores, monitoreo de estado, pruebas de conexión y seguimiento de estadísticas.',
     'rest_SoundFiles_ApiDescription' => 'Gestiona archivos de audio para menús de IVR, música en espera, anuncios e indicaciones del sistema. Admite la carga, conversión, reproducción y operaciones CRUD para archivos de audio. Admite múltiples formatos de audio con conversión automática a formatos compatibles con el sistema.',
-    'rest_Storage_ApiDescription' => 'Gestión integral de almacenamiento y discos para MikoPBX. Este recurso único proporciona acceso a la configuración del almacenamiento, incluyendo la selección de discos, puntos de montaje, estadísticas de uso y operaciones del sistema de archivos. Gestiona los periodos de retención de las grabaciones de llamadas, monitoriza el uso del espacio en disco y proporciona herramientas para formatear y montar dispositivos de almacenamiento. Esencial para administradores de sistemas que gestionan la capacidad de almacenamiento y las políticas de retención de datos.',
+    'rest_Storage_ApiDescription' => 'Gestión integral de almacenamiento y discos para Attanasionet PBX-Voip. Este recurso único proporciona acceso a la configuración del almacenamiento, incluyendo la selección de discos, puntos de montaje, estadísticas de uso y operaciones del sistema de archivos. Gestiona los periodos de retención de las grabaciones de llamadas, monitoriza el uso del espacio en disco y proporciona herramientas para formatear y montar dispositivos de almacenamiento. Esencial para administradores de sistemas que gestionan la capacidad de almacenamiento y las políticas de retención de datos.',
     'Firewall' => 'Regla de firewall',
     'Custom Files' => 'Edición de archivos del sistema',
     'Passwords' => 'Contraseñas',
@@ -1602,7 +1602,7 @@ return [
     'rest_Sysinfo_ApiDescription' => 'Un recurso de información y diagnóstico del sistema único. Proporciona información detallada sobre hardware, configuración de red, plataforma de virtualización y datos DMI. Una interfaz de solo lectura para la monitorización y resolución de problemas del sistema.',
     'rest_Syslog_ApiDescription' => 'Herramientas de gestión y diagnóstico de registros del sistema. Proporciona acceso a registros del sistema, filtrado de registros, captura de paquetes de red y generación de archivos. Esencial para la resolución de problemas y la monitorización del sistema.',
     'rest_System_ApiDescription' => 'Un recurso de gestión único para todo el sistema. Ofrece administración de energía (reinicio, apagado), monitoreo del estado (ping, checkAuth), operaciones de fecha y hora, configuración de idioma, conversión de audio, actualizaciones del sistema y restablecimiento de fábrica.',
-    'rest_TimeSettings_ApiDescription' => 'Gestión completa de hora y zona horaria para MikoPBX. Este recurso único proporciona acceso a la configuración horaria del sistema, incluyendo la selección de zona horaria, la configuración del servidor NTP y los ajustes manuales de la hora. Es esencial para garantizar la precisión de las marcas de tiempo de las llamadas, la ejecución de tareas programadas y la correlación de los registros del sistema. Admite la sincronización horaria automática mediante NTP o la configuración manual de la hora para redes aisladas.',
+    'rest_TimeSettings_ApiDescription' => 'Gestión completa de hora y zona horaria para Attanasionet PBX-Voip. Este recurso único proporciona acceso a la configuración horaria del sistema, incluyendo la selección de zona horaria, la configuración del servidor NTP y los ajustes manuales de la hora. Es esencial para garantizar la precisión de las marcas de tiempo de las llamadas, la ejecución de tareas programadas y la correlación de los registros del sistema. Admite la sincronización horaria automática mediante NTP o la configuración manual de la hora para redes aisladas.',
     'rest_UserPageTracker_ApiDescription' => 'Rastrea la actividad del usuario en las páginas de la interfaz administrativa. Registra las visitas y salidas de página para saber qué administradores están viendo cada página. Esto se utiliza para la gestión de sesiones, la supervisión de la actividad y la prevención de conflictos durante la edición simultánea.',
     'rest_Users_ApiDescription' => 'Administración de cuentas de usuario para acceder a la interfaz administrativa. Admite operaciones CRUD completas y métodos personalizados para comprobar la disponibilidad del correo electrónico. Los usuarios pueden autenticarse en la interfaz administrativa y tener configuraciones personalizadas, como el idioma y el avatar.',
     'rest_Search_ApiDescription' => 'Búsqueda global del sistema para acceder rápidamente a cualquier entidad y página. Proporciona acceso unificado a todos los elementos disponibles, incluyendo entidades de bases de datos (usuarios, proveedores, colas, etc.) y páginas de menú estáticas. Permite filtrar por número, nombre o índice de búsqueda, y los resultados se cargan a medida que escribe.',
@@ -1715,7 +1715,7 @@ return [
     // OpenAPI Documentation REST API
     // ============================================================================
     'rest_openapi_GetSpec' => 'Obtenga la especificación OpenAPI',
-    'rest_openapi_GetSpecDesc' => 'Devuelve la especificación completa OpenAPI 3.1 de la API REST de MikoPBX en formato JSON o YAML.',
+    'rest_openapi_GetSpecDesc' => 'Devuelve la especificación completa OpenAPI 3.1 de la API REST de Attanasionet PBX-Voip en formato JSON o YAML.',
     'rest_openapi_GetSimplifiedPermissionsDesc' => 'Devuelve una lista de todos los puntos finales de la API REST agrupados por recursos, indicando las acciones disponibles (lectura/escritura) para configurar los derechos de acceso a la clave API.',
     'rest_openapi_ClearCache' => 'Borrar la caché de OpenAPI',
     'rest_openapi_ClearCacheDesc' => 'Borra la caché de metadatos de OpenAPI, lo que fuerza la regeneración de la especificación en la próxima solicitud.',

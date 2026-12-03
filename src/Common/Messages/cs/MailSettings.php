@@ -1,7 +1,7 @@
 <?php
 return [
     /*
- * MikoPBX - free phone system for small business
+ * Attanasionet PBX-Voip - free phone system for small business
  * Copyright © 2017-2025 Alexey Portnov and Nikolay Beketov
  *
  * This program is free software: you can redistribute it and/or modify
@@ -372,7 +372,7 @@ return [
     'ms_EmailNotification_SecurityLog_GrowthRate' => 'Tempo růstu',
     'ms_EmailNotification_SecurityLog_During' => 'pro',
     // System Problems Notifications
-    'ms_EmailNotification_SystemProblems_Subject' => 'V MikoPBX byly zjištěny problémy.',
+    'ms_EmailNotification_SystemProblems_Subject' => 'V Attanasionet PBX-Voip byly zjištěny problémy.',
     'ms_EmailNotification_SystemProblems_Preheader' => 'Vyžaduje pozornost administrátora',
     'ms_EmailNotification_SystemProblems_Message' => 'Systém zjistil %count% problém(ů), které vyžadují vaši pozornost.',
     'ms_EmailNotification_SystemProblems_DetectedProblems' => 'Zjištěné problémy',
@@ -410,7 +410,7 @@ return [
     'ms_EmailNotification_SSHPassword_IPAddress' => 'IP adresa',
     'ms_EmailNotification_SSHPassword_Time' => 'Čas změny',
     'ms_EmailNotification_SSHPassword_SecurityNotice' => 'Bezpečnostní upozornění',
-    'ms_EmailNotification_SSHPassword_SecurityAction' => 'Heslo SSH bylo změněno mimo webové rozhraní MikoPBX. Pokud jste to nebyli vy, okamžitě zkontrolujte nastavení zabezpečení.',
+    'ms_EmailNotification_SSHPassword_SecurityAction' => 'Heslo SSH bylo změněno mimo webové rozhraní Attanasionet PBX-Voip. Pokud jste to nebyli vy, okamžitě zkontrolujte nastavení zabezpečení.',
     'ms_EmailNotification_SSHPassword_ReviewSecuritySettings' => 'Zkontrolujte nastavení zabezpečení',
     'ms_EmailNotification_SSHPassword_Footer' => 'Toto je kritické bezpečnostní upozornění. Ignorování této zprávy může vést k narušení bezpečnosti systému.',
     'ms_EmailNotification_SystemProblems_PleaseResolve' => 'Prosíme o co nejrychlejší vyřešení zjištěných problémů, aby byl zajištěn stabilní provoz telefonní stanice.',
@@ -444,7 +444,7 @@ return [
     'ms_EmailNotification_Voicemail_Date' => 'Datum a čas',
     'ms_EmailNotification_Voicemail_HelpText' => 'Nahrávku si můžete poslechnout otevřením přiloženého audio souboru.',
     // Login Notifications
-    'ms_EmailNotification_Login_Subject' => 'Přihlaste se do administračního panelu MikoPBX',
+    'ms_EmailNotification_Login_Subject' => 'Přihlaste se do administračního panelu Attanasionet PBX-Voip',
     'ms_EmailNotification_Login_Preheader' => 'Zjištěno nové přihlášení',
     'ms_EmailNotification_Login_Message' => 'Bylo detekováno přihlášení do administračního panelu vaší ústředny.',
     'ms_EmailNotification_Login_Username' => 'uživatel',

@@ -62,7 +62,7 @@ return [
     'ext_ModuleChangeStatusError' => 'Проблемы при изменении статуса модуля',
     'ext_ModuleChangedObjects' => 'Изменены следующие объекты',
     'ext_ModuleChangelogTab' => 'История версий',
-    'ext_ModuleDependsHigherVersion' => 'Для установки модуля необходима %version% или более новая версия MikoPBX',
+    'ext_ModuleDependsHigherVersion' => 'Для установки модуля необходима %version% или более новая версия Attanasionet PBX-Voip',
     'ext_ModuleDescriptionTab' => 'Описание модуля',
     'ext_ModuleDisabledStatusDisabled' => 'Модуль отключен',
     'ext_ModuleDisabledStatusEnabled' => 'Модуль включен',
@@ -96,7 +96,7 @@ return [
     'ext_SettingsForModule' => 'Настройки модуля:',
     'ext_ShowModuleItemAtMainMenu' => 'Показывать модуль в боковом меню',
     'ext_ShowModuleRepoDetails' => 'Открыть подробное описание модуля',
-    'ext_SystemVersionRequired' => 'Минимально совместимая версия MikoPBX',
+    'ext_SystemVersionRequired' => 'Минимально совместимая версия Attanasionet PBX-Voip',
     'ext_TableColumnDescription' => 'Название модуля',
     'ext_TableColumnDeveloper' => 'Разработчик',
     'ext_TableColumnVersion' => 'Версия',
@@ -128,6 +128,6 @@ return [
     'ext_InvalidModuleUniqueID' => 'В файле module.json архива %filePath% поле moduleUniqueID имеет недопустимое значение: разрешены латинские буквы, цифры, «_» и «-», не длиннее 128 символов',
 
     // Module compatibility validation
-    'ext_ModuleIncompatibleWithVersion' => 'Модуль %module% несовместим с текущей версией MikoPBX',
-    'ext_ModuleMethodSignatureIncompatibility' => 'Модуль %module% несовместим с текущей версией MikoPBX: обнаружена несовместимость сигнатуры метода',
+    'ext_ModuleIncompatibleWithVersion' => 'Модуль %module% несовместим с текущей версией Attanasionet PBX-Voip',
+    'ext_ModuleMethodSignatureIncompatibility' => 'Модуль %module% несовместим с текущей версией Attanasionet PBX-Voip: обнаружена несовместимость сигнатуры метода',
 ];

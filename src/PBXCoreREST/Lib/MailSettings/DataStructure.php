@@ -419,7 +419,7 @@ class DataStructure extends AbstractDataStructure implements OpenApiSchemaProvid
                 'description' => 'rest_schema_ms_test_email_body',
                 'maxLength' => 5000,
                 'sanitize' => 'string',
-                'default' => 'This is a test email from MikoPBX system.',
+                'default' => 'This is a test email from Attanasionet PBX-Voip.',
                 'example' => 'Test message to verify mail configuration.'
             ],
             'provider' => [

@@ -329,7 +329,7 @@ return [
     'pr_ProviderStatusUnreachable' => 'Leverantören är onåbar',
     'pr_ProviderStatusUnregistered' => 'Förlust av registrering',
     'pr_QualifyInstructionsIAX' => 'När detta alternativ är aktiverat skickar Asterisk SIP Options-paket. Detta är nödvändigt för att stödja NAT-tunneling på din router.',
-    'pr_QualifySessionTooltip_desc' => 'När aktiverat kommer MikoPBX att skicka SIP OPTIONS-paket med angiven frekvens.',
+    'pr_QualifySessionTooltip_desc' => 'När aktiverat kommer Attanasionet PBX-Voip att skicka SIP OPTIONS-paket med angiven frekvens.',
     'pr_QualifySessionTooltip_header' => 'NAT-sessionsstöd',
     'pr_QualifySessionTooltip_purpose' => 'Syfte',
     'pr_QualifySessionTooltip_purpose_desc' => 'Stöd för NAT-tunneling på router och kontroll av leverantörens tillgänglighet.',

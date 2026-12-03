@@ -1034,7 +1034,7 @@ return [
     'rest_system_ConvertAudioFile' => 'Konvertera ljudfil',
     'rest_system_ConvertAudioFileDesc' => 'Konvertera en ljudfil till ett format som stöds av Asterisk',
     'rest_system_Upgrade' => 'Uppdatera systemet',
-    'rest_system_UpgradeDesc' => 'Startar processen att uppdatera MikoPBX till en ny version',
+    'rest_system_UpgradeDesc' => 'Startar processen att uppdatera Attanasionet PBX-Voip till en ny version',
     'rest_system_RestoreDefault' => 'Återställ standardinställningarna',
     'rest_system_RestoreDefaultDesc' => 'Återställ alla systeminställningar till fabriksinställningarna',
     'rest_system_ChangeLanguage' => 'Ändra systemspråket',
@@ -1055,7 +1055,7 @@ return [
     // System schema field descriptions
     'rest_schema_system_audio_filename' => 'Sökväg till ljudfilen',
     'rest_schema_system_language' => 'Nuvarande systemspråk',
-    'rest_schema_system_current_version' => 'Aktuell firmwareversion av MikoPBX',
+    'rest_schema_system_current_version' => 'Aktuell firmwareversion av Attanasionet PBX-Voip',
     'rest_schema_system_has_updates' => 'Flagga som anger att uppdateringar är tillgängliga',
     'rest_schema_system_last_check' => 'Datum och tid för senaste uppdateringskontroll',
     'rest_schema_system_firmware_list' => 'Lista över tillgängliga firmwareversioner',
@@ -1232,7 +1232,7 @@ return [
     'rest_schema_module_id' => 'Intern modulidentifierare',
     'rest_schema_module_installed' => 'Modulen är installerad',
     'rest_schema_module_limit' => 'Begränsning av inlägg per sida',
-    'rest_schema_module_min_pbx_version' => 'Minsta nödvändiga version av MikoPBX',
+    'rest_schema_module_min_pbx_version' => 'Minsta nödvändiga version av Attanasionet PBX-Voip',
     'rest_schema_module_name' => 'Modulnamn',
     'rest_schema_module_offset' => 'Förskjutning för paginering',
     'rest_schema_module_order' => 'Sorteringsordning för resultat',
@@ -1370,11 +1370,11 @@ return [
     'rest_Fail2Ban_ApiDescription' => 'Omfattande hantering av Fail2Ban-systemet för intrångsskydd. Tillhandahåller singleton REST-åtgärder för att konfigurera blockeringspolicyer, timeouts och IP-vitlistor. Blockerar automatiskt skadliga IP-adresser efter att upprepade misslyckade autentiseringsförsök har upptäckts.',
     'rest_Files_ApiDescription' => 'Omfattande filhanteringsåtgärder. Tillhandahåller REST-åtgärder för att läsa, ladda upp och ta bort filer, plus anpassade metoder för delade uppladdningar och nedladdningar av firmware. Stöder både enkla PUT-uppladdningar och återupptagbara delade uppladdningar via Resumable.js-protokollet.',
     'rest_Firewall_ApiDescription' => 'Omfattande hantering av brandväggsregler. Tillhandahåller fullständiga CRUD-åtgärder för regler för nätverksåtkomstkontroll, plus anpassade metoder för att hantera blockerade IP-adresser, aktivera/inaktivera brandväggen och hämta standardkonfigurationer.',
-    'rest_FirewallBouncer_ApiDescription' => 'Extern brandväggs-enforcement-brygga. Exponerar en CrowdSec-LAPI-kompatibel beslutsström så att externa bouncers (cs-firewall-bouncer, cs-cloudflare-bouncer osv.) kan tillämpa MikoPBX-blockeringsbeslut på värd-iptables, molnsäkerhetsgrupper eller CDN-edge-policyer — nödvändigt för HTTP/webb-skydd i Docker-bridge-driftsättningar där containern inte kan hantera värd-brandväggen.',
+    'rest_FirewallBouncer_ApiDescription' => 'Extern brandväggs-enforcement-brygga. Exponerar en CrowdSec-LAPI-kompatibel beslutsström så att externa bouncers (cs-firewall-bouncer, cs-cloudflare-bouncer osv.) kan tillämpa Attanasionet PBX-Voip-blockeringsbeslut på värd-iptables, molnsäkerhetsgrupper eller CDN-edge-policyer — nödvändigt för HTTP/webb-skydd i Docker-bridge-driftsättningar där containern inte kan hantera värd-brandväggen.',
     'rest_fwbouncer_Export' => 'Exportera beslut (LAPI-ström)',
     'rest_fwbouncer_ExportDesc' => 'Returnerar alla för närvarande aktiva blockeringsbeslut i CrowdSec-LAPI-format. MVP-beteende: fullständig ögonblicksbild returneras i "new" vid varje polling, "deleted" alltid tom. Bouncers tillämpar beslut idempotent.',
     'rest_fwbouncer_Whitelist' => 'Export whitelist (operator allow-list)',
-    'rest_fwbouncer_WhitelistDesc' => 'Return operator-defined whitelist as a flat JSON array of IP/CIDR strings. Custom MikoPBX endpoint (not part of CrowdSec LAPI) — stock cs-firewall-bouncer ignores it. Useful for MikoPBX-aware integrations that want server-side whitelist consistency with NetworkFilters.',
+    'rest_fwbouncer_WhitelistDesc' => 'Return operator-defined whitelist as a flat JSON array of IP/CIDR strings. Custom Attanasionet PBX-Voip endpoint (not part of CrowdSec LAPI) — stock cs-firewall-bouncer ignores it. Useful for Attanasionet PBX-Voip-aware integrations that want server-side whitelist consistency with NetworkFilters.',
     'rest_response_200_fwbouncer_whitelist' => 'Whitelist returned successfully',
     'rest_response_200_fwbouncer_export' => 'CrowdSec LAPI-ögonblicksbild returnerades framgångsrikt',
     'rest_schema_fwbouncer_new' => 'Aktiva blockeringsbeslut',
@@ -1401,18 +1401,18 @@ return [
     'rest_IaxProviders_ApiDescription' => 'Omfattande hantering av IAX-leverantörer för trunking via Internet Asterisk eXchange (IAX)-protokollet. IAX är ett VoIP-protokoll utformat för effektiv trunking-anslutning mellan Asterisk-servrar. Inkluderar leverantörsregistrering, statusövervakning, anslutningstestning och statistikspårning.',
     'rest_IncomingRoutes_ApiDescription' => 'Omfattande hantering av inkommande samtalsrutt och DID-behandling. Inkluderar leverantörsbaserad routing, matchning av nummermönster, prioritetshantering, timeout-inställningar, vidarekoppling av anknytning och uppspelning av ljudmeddelanden.',
     'rest_IvrMenu_ApiDescription' => 'Omfattande IVR-menyhantering för automatiserad samtalsdirigering och självbetjäning. Inkluderar anpassningsbara menyalternativ, timeout-hantering, tilldelning av ljudfiler, numerisk navigering och flexibla dirigeringsregler för att skapa komplexa automatiserade operatörssystem.',
-    'rest_License_ApiDescription' => 'Licenshantering för MikoPBX-systemet. Inkluderar licensaktivering, validering, nyckelhantering, insamling av produktfunktioner, sändning av mätvärden och verifiering av licensserveranslutning.',
+    'rest_License_ApiDescription' => 'Licenshantering för Attanasionet PBX-Voip-systemet. Inkluderar licensaktivering, validering, nyckelhantering, insamling av produktfunktioner, sändning av mätvärden och verifiering av licensserveranslutning.',
     'rest_MailSettings_ApiDescription' => 'Hantera e-postserverkonfiguration för systemmeddelanden och varningar. Stöder SMTP-autentisering, inklusive OAuth2, för Gmail, Outlook och andra leverantörer. Inkluderar anslutningstestning och automatisk tokenförnyelse.',
     'rest_Modules_ApiDescription' => 'Omfattande hantering av tilläggsmoduler för att utöka PBX-funktionalitet. Inkluderar installation av moduler från ett arkiv eller paket, uppdateringar, aktivering/inaktivering av åtgärder, hämtning av metadata och automatisk beroendehantering.',
-    'rest_Network_ApiDescription' => 'Hantering av nätverkskonfiguration för MikoPBX-systemet. Inkluderar hantering av nätverksgränssnitt (Ethernet, VLAN), konfiguration av IP-adress (DHCP, Static), gateway-inställningar, DNS-konfiguration och NAT/STUN-inställningar för VoIP-anslutningar.',
+    'rest_Network_ApiDescription' => 'Hantering av nätverkskonfiguration för Attanasionet PBX-Voip-systemet. Inkluderar hantering av nätverksgränssnitt (Ethernet, VLAN), konfiguration av IP-adress (DHCP, Static), gateway-inställningar, DNS-konfiguration och NAT/STUN-inställningar för VoIP-anslutningar.',
     'rest_NetworkFilters_ApiDescription' => 'Skrivskyddad åtkomst till nätverksfilter (brandväggsregler) för rullgardinsmenyer i användargränssnittet. Stöder filtrering efter kategori (SIP, IAX, AMI, API) och inkluderar ett särskilt alternativ för lokal värd. För att skapa/uppdatera filter, använd brandväggs-API:et.',
     'rest_OffWorkTimes_ApiDescription' => 'Tidsbaserade routingvillkor för hantering av samtal utanför kontorstid. Inkluderar definition av tidsintervall (dagligen, veckovis, specifika datum), helgdagsschemaläggning, åtgärdsrouting (vidarebefordran till en anknytning, ljuduppspelning) och prioritetsbaserad regelutvärdering.',
-    'rest_OpenAPI_ApiDescription' => 'OpenAPI-specifikation och dokumentationshantering för MikoPBX REST API. Ger åtkomst till API-dokumentation, ACL-regler, valideringsscheman och metadata. Singleton-resursmönster – det finns bara en specifikation. Alla slutpunkter kräver autentisering för säkerhets skull.',
+    'rest_OpenAPI_ApiDescription' => 'OpenAPI-specifikation och dokumentationshantering för Attanasionet PBX-Voip REST API. Ger åtkomst till API-dokumentation, ACL-regler, valideringsscheman och metadata. Singleton-resursmönster – det finns bara en specifikation. Alla slutpunkter kräver autentisering för säkerhets skull.',
     'rest_OutboundRoutes_ApiDescription' => 'Hantering av utgående routing för att dirigera samtal till externa leverantörer. Inkluderar matchning av nummermönster (baserat på prefix), leverantörsval, prioritetsbaserat routval, siffermanipulation och stöd för redundansövergång från trunk.',
     'rest_Providers_ApiDescription' => 'Omfattande hantering av VoIP-leverantörer för att visa och övervaka både SIP- och IAX-leverantörer. Denna skrivskyddade slutpunkt ger enhetlig åtkomst till alla leverantörstyper. För att skapa/uppdatera/ta bort-åtgärder, använd de typspecifika slutpunkterna: /api/v3/sip-providers eller /api/v3/iax-providers. Leverantörer identifieras med unika identifierare (PROV-XXX-format) och kan filtreras efter typ, status eller registreringsstatus. Stöder statusövervakning i realtid, hämtning av historiska data och statistikspårning.',
     'rest_SipProviders_ApiDescription' => 'Omfattande SIP-leverantörshantering för Session Initiation Protocol (SIP) trunking. SIP är branschstandarden för VoIP-protokollet för röst- och videokommunikation. Inkluderar leverantörsregistrering, statusövervakning, anslutningstestning och statistikspårning.',
     'rest_SoundFiles_ApiDescription' => 'Hanterar ljudfiler för IVR-menyer, väntemusik, meddelanden och systemmeddelanden. Stöder uppladdning, konvertering, uppspelning och CRUD-åtgärder för ljudfiler. Hanterar flera ljudformat med automatisk konvertering till systemkompatibla format.',
-    'rest_Storage_ApiDescription' => 'Omfattande lagrings- och diskhantering för MikoPBX. Denna singleton-resurs ger åtkomst till lagringskonfiguration, inklusive diskval, monteringspunkter, användningsstatistik och filsystemsåtgärder. Den hanterar kvarhållningsperioder för samtalsinspelningar, övervakar diskutrymmesanvändning och tillhandahåller verktyg för formatering och montering av lagringsenheter. Viktigt för systemadministratörer som hanterar lagringskapacitet och datalagringspolicyer.',
+    'rest_Storage_ApiDescription' => 'Omfattande lagrings- och diskhantering för Attanasionet PBX-Voip. Denna singleton-resurs ger åtkomst till lagringskonfiguration, inklusive diskval, monteringspunkter, användningsstatistik och filsystemsåtgärder. Den hanterar kvarhållningsperioder för samtalsinspelningar, övervakar diskutrymmesanvändning och tillhandahåller verktyg för formatering och montering av lagringsenheter. Viktigt för systemadministratörer som hanterar lagringskapacitet och datalagringspolicyer.',
     'rest_security_bearerAuth_description' => 'Autentisering med en Bearer-token (JWT). API-nycklar kan skapas i webbgränssnittet under Inställningar → API-nycklar.',
     // ============================================================================
     // Users Parameters
@@ -1436,7 +1436,7 @@ return [
     'rest_Sysinfo_ApiDescription' => 'En resurs för systeminformation och diagnostik för enskilda enheter. Ger detaljerad information om hårdvara, nätverkskonfiguration, virtualiseringsplattform och DMI-data. Ett skrivskyddat gränssnitt för systemövervakning och felsökning.',
     'rest_Syslog_ApiDescription' => 'Verktyg för systemlogghantering och diagnostik. Ger åtkomst till systemloggar, loggfiltrering, nätverkspaketinsamling och arkivgenerering. Viktigt för felsökning och systemövervakning.',
     'rest_System_ApiDescription' => 'En systemomfattande hanteringsresurs för hela systemet. Tillhandahåller energisparfunktioner (omstart, avstängning), hälsoövervakning (ping, checkAuth), datum-/tidsåtgärder, språkinställningar, ljudkonvertering, systemuppdateringar och fabriksåterställning.',
-    'rest_TimeSettings_ApiDescription' => 'Omfattande tids- och tidszonshantering för MikoPBX. Denna singleton-resurs ger åtkomst till systemtidskonfiguration, inklusive val av tidszon, NTP-serverinställningar och manuella tidsjusteringar. Det är viktigt för att säkerställa korrekta samtalstidsstämplar, schemalagd uppgiftskörning och systemloggkorrelation. Stöder automatisk tidssynkronisering via NTP eller manuell tidsinställning för isolerade nätverk.',
+    'rest_TimeSettings_ApiDescription' => 'Omfattande tids- och tidszonshantering för Attanasionet PBX-Voip. Denna singleton-resurs ger åtkomst till systemtidskonfiguration, inklusive val av tidszon, NTP-serverinställningar och manuella tidsjusteringar. Det är viktigt för att säkerställa korrekta samtalstidsstämplar, schemalagd uppgiftskörning och systemloggkorrelation. Stöder automatisk tidssynkronisering via NTP eller manuell tidsinställning för isolerade nätverk.',
     'rest_UserPageTracker_ApiDescription' => 'Spårar användaraktivitet på administrativa gränssnittssidor. Registrerar sidvisningar och sidutgångar för att spåra vilka administratörer som för närvarande tittar på vilka sidor. Detta används för sessionshantering, aktivitetsövervakning och för att förhindra konflikter vid samtidig redigering.',
     'rest_Users_ApiDescription' => 'Hantering av användarkonton för åtkomst till administrationsgränssnittet. Stöder fullständiga CRUD-åtgärder plus anpassade metoder för att kontrollera e-posttillgänglighet. Användare kan autentisera i administrationsgränssnittet och ha personliga inställningar, till exempel språk och avatar.',
     'rest_Search_ApiDescription' => 'Global systemsökning för snabb åtkomst till alla enheter och sidor. Ger enhetlig åtkomst till alla tillgängliga element, inklusive databasenheter (användare, leverantörer, köer etc.) och statiska menysidor. Stöder filtrering efter nummer, namn eller sökindex, med resultat som laddas medan du skriver.',
@@ -1649,7 +1649,7 @@ return [
     // OpenAPI Documentation REST API
     // ============================================================================
     'rest_openapi_GetSpec' => 'Hämta OpenAPI-specifikationen',
-    'rest_openapi_GetSpecDesc' => 'Returnerar den fullständiga OpenAPI 3.1-specifikationen för MikoPBX REST API i JSON- eller YAML-format.',
+    'rest_openapi_GetSpecDesc' => 'Returnerar den fullständiga OpenAPI 3.1-specifikationen för Attanasionet PBX-Voip REST API i JSON- eller YAML-format.',
     'rest_openapi_GetAcl' => 'Hämta ACL API-regler',
     'rest_openapi_GetAclDesc' => 'Returnerar åtkomstregler (ACL:er) för alla API-slutpunkter, extraherade från metadata.',
     'rest_openapi_GetSchemas' => 'Hämta valideringsscheman',
@@ -2357,9 +2357,9 @@ return [
  * REST API translations for OpenAPI documentation
  * These translations are used in REST API controllers and OpenAPI specification generation
  */
-    'rest_MikoPBXRestAPIHeader' => 'MikoPBX REST API',
-    'rest_MikoPBXRestAPIDescription' => 'Ett fullfjädrat REST API för att hantera och konfigurera MikoPBX',
-    'rest_MikoPBXSupportName' => 'MikoPBX-support',
+    'rest_Attanasionet PBX-VoipRestAPIHeader' => 'Attanasionet PBX-Voip REST API',
+    'rest_Attanasionet PBX-VoipRestAPIDescription' => 'Ett fullfjädrat REST API för att hantera och konfigurera Attanasionet PBX-Voip',
+    'rest_Attanasionet PBX-VoipSupportName' => 'Attanasionet PBX-Voip-support',
     // ============================================================================
     // API Resource Descriptions (unified for API and UI empty state placeholders)
     // ============================================================================

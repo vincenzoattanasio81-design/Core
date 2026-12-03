@@ -45,7 +45,7 @@ return [
     'cm_Uptime' => 'Öffnungszeiten',
     /**
  * Console menu translations (Russian)
- * Переводы для SSH консольного меню MikoPBX
+ * Переводы для SSH консольного меню Attanasionet PBX-Voip
  */
     // Menu titles and actions
     'cm_ChooseAction' => 'Wählen Sie eine Aktion aus',

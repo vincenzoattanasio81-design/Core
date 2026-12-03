@@ -63,7 +63,7 @@ return [
     'cm_RestartMenuHint' => 'მენიუს გასაშვებად, გაუშვით',
     /**
  * Console menu translations (Russian)
- * Переводы для SSH консольного меню MikoPBX
+ * Переводы для SSH консольного меню Attanasionet PBX-Voip
  */
     // Menu titles and actions
     'cm_ChooseAction' => 'აირჩიეთ მოქმედება',

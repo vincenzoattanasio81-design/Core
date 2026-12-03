@@ -329,7 +329,7 @@ return [
     'pr_ProviderStatusUnreachable' => 'Provider onbereikbaar',
     'pr_ProviderStatusUnregistered' => 'Registratie verloren',
     'pr_QualifyInstructionsIAX' => 'Bij inschakeling van deze optie zendt Asterisk SIP OPTIONS pakketten. Dit is nodig voor ondersteuning van NAT-tunneling op uw router.',
-    'pr_QualifySessionTooltip_desc' => 'Bij inschakeling zendt MikoPBX SIP OPTIONS pakketten met gespecificeerde frequentie.',
+    'pr_QualifySessionTooltip_desc' => 'Bij inschakeling zendt Attanasionet PBX-Voip SIP OPTIONS pakketten met gespecificeerde frequentie.',
     'pr_QualifySessionTooltip_header' => 'NAT-sessieondersteuning',
     'pr_QualifySessionTooltip_purpose' => 'Doel',
     'pr_QualifySessionTooltip_purpose_desc' => 'Ondersteuning van NAT-tunneling op router en beschikbaarheidscontrole van provider.',

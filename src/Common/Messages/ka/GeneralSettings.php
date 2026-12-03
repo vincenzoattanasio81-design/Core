@@ -1,7 +1,7 @@
 <?php
 return [
     /*
- * MikoPBX - free phone system for small business
+ * Attanasionet PBX-Voip - free phone system for small business
  * Copyright © 2017-2023 Alexey Portnov and Nikolay Beketov
  *
  * This program is free software: you can redistribute it and/or modify
@@ -445,7 +445,7 @@ return [
     'gs_AJAMEnabledTooltip_disable_2' => 'გამოიყენება მხოლოდ პირდაპირი AMI კავშირი',
     'gs_AJAMEnabledTooltip_disable_3' => 'ღია პორტების მინიმიზაციის მოთხოვნები',
     'gs_AJAMEnabledTooltip_warning_header' => 'მნიშვნელოვანი:',
-    'gs_AJAMEnabledTooltip_warning' => 'MikoPBX-ის ზოგიერთი მოდული შეიძლება იყენებდეს AJAM-ს თავისი მუშაობისთვის',
+    'gs_AJAMEnabledTooltip_warning' => 'Attanasionet PBX-Voip-ის ზოგიერთი მოდული შეიძლება იყენებდეს AJAM-ს თავისი მუშაობისთვის',
     'gs_AJAMEnabledTooltip_note' => 'AJAM იყენებს იგივე მომხმარებლის მონაცემებს, რაც AMI მენეჯერები',
     // SSHAuthorizedKeys tooltip
     'gs_SSHAuthorizedKeysTooltip_header' => 'ავტორიზებული SSH გასაღებები',
@@ -497,7 +497,7 @@ return [
     'gs_WEBHTTPSPublicKeyTooltip_desc' => 'SSL/TLS სერტიფიკატის საჯარო ნაწილი HTTPS კავშირების შიფრაციისა და გადაცემული მონაცემების დაცვისთვის.',
     'gs_WEBHTTPSPublicKeyTooltip_what_is' => 'რა არის SSL სერტიფიკატი:',
     'gs_WEBHTTPSPublicKeyTooltip_what_is_desc' => 'ციფრული დოკუმენტი, რომელიც ადასტურებს სერვერის ავთენტურობას და უზრუნველყოფს მონაცემების შიფრაციას ბრაუზერსა და სერვერს შორის',
-    'gs_WEBHTTPSPublicKeyTooltip_where_used' => 'სად გამოიყენება MikoPBX-ში:',
+    'gs_WEBHTTPSPublicKeyTooltip_where_used' => 'სად გამოიყენება Attanasionet PBX-Voip-ში:',
     'gs_WEBHTTPSPublicKeyTooltip_used_nginx' => 'HTTPS წვდომა ვებ-ინტერფეისთან (Nginx)',
     'gs_WEBHTTPSPublicKeyTooltip_used_webrtc' => 'WebRTC კავშირები (სავალდებულო ბრაუზერული ზარებისთვის)',
     'gs_WEBHTTPSPublicKeyTooltip_used_ajam' => 'უსაფრთხო AJAM კავშირები HTTPS-ით',
@@ -505,7 +505,7 @@ return [
     'gs_WEBHTTPSPublicKeyTooltip_format' => 'სერტიფიკატის ფორმატი:',
     'gs_WEBHTTPSPublicKeyTooltip_format_desc' => 'PEM ფორმატი, იწყება -----BEGIN CERTIFICATE----- და სრულდება -----END CERTIFICATE-----',
     'gs_WEBHTTPSPublicKeyTooltip_obtain' => 'სერტიფიკატის მიღების გზები:',
-    'gs_WEBHTTPSPublicKeyTooltip_obtain_letsencrypt' => 'Let\'s Encrypt მოდული MikoPBX-სთვის — უფასო სერტიფიკატების ავტომატური მიღებისა და განახლებისთვის',
+    'gs_WEBHTTPSPublicKeyTooltip_obtain_letsencrypt' => 'Let\'s Encrypt მოდული Attanasionet PBX-Voip-სთვის — უფასო სერტიფიკატების ავტომატური მიღებისა და განახლებისთვის',
     'gs_WEBHTTPSPublicKeyTooltip_obtain_ca' => 'შეძენა სერტიფიკაციის ცენტრისგან (DigiCert, Comodo, GlobalSign)',
     'gs_WEBHTTPSPublicKeyTooltip_obtain_self' => 'თვით-ხელმოწერილი სერტიფიკატი (გენერირდება ავტომატურად, მაგრამ იწვევს გაფრთხილებებს ბრაუზერებში)',
     'gs_WEBHTTPSPublicKeyTooltip_chain' => 'სერტიფიკატების ჯაჭვი:',
@@ -543,7 +543,7 @@ return [
     'gs_SendMetricsTooltip_collected_errors' => 'JavaScript შეცდომები ვებ-ინტერფეისში',
     'gs_SendMetricsTooltip_collected_crashes' => 'PHP გამონაკლისები და backend-ის კრიტიკული შეცდომები',
     'gs_SendMetricsTooltip_collected_performance' => 'წარმადობის მეტრიკები და რეაგირების დრო',
-    'gs_SendMetricsTooltip_collected_version' => 'MikoPBX-ის ვერსია და დაყენებული მოდულები',
+    'gs_SendMetricsTooltip_collected_version' => 'Attanasionet PBX-Voip-ის ვერსია და დაყენებული მოდულები',
     'gs_SendMetricsTooltip_collected_environment' => 'გარემოს ტიპი (production/development)',
     'gs_SendMetricsTooltip_benefits' => 'ჩართვის უპირატესობები:',
     'gs_SendMetricsTooltip_benefit_quick_fixes' => 'დეველოპერების ავტომატური შეტყობინება პრობლემების შესახებ',

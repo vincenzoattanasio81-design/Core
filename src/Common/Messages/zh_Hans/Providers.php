@@ -329,7 +329,7 @@ return [
     'pr_ProviderStatusUnreachable' => '提供商不可达',
     'pr_ProviderStatusUnregistered' => '注册丢失',
     'pr_QualifyInstructionsIAX' => '启用此选项后，Asterisk将发送SIP选项数据包。这是支持路由器上NAT隧道所必需的。',
-    'pr_QualifySessionTooltip_desc' => '启用时，MikoPBX将以指定频率发送SIP OPTIONS数据包。',
+    'pr_QualifySessionTooltip_desc' => '启用时，Attanasionet PBX-Voip将以指定频率发送SIP OPTIONS数据包。',
     'pr_QualifySessionTooltip_header' => 'NAT会话支持',
     'pr_QualifySessionTooltip_purpose' => '目的',
     'pr_QualifySessionTooltip_purpose_desc' => '支持路由器上的NAT隧道和提供商可用性检查。',

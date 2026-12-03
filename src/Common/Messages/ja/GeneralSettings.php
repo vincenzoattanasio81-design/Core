@@ -1,7 +1,7 @@
 <?php
 return [
     /*
- * MikoPBX - free phone system for small business
+ * Attanasionet PBX-Voip - free phone system for small business
  * Copyright © 2017-2023 Alexey Portnov and Nikolay Beketov
  *
  * This program is free software: you can redistribute it and/or modify
@@ -448,7 +448,7 @@ return [
     'gs_AJAMEnabledTooltip_disable_2' => '直接AMI接続のみ使用',
     'gs_AJAMEnabledTooltip_disable_3' => 'オープンポート最小化要件',
     'gs_AJAMEnabledTooltip_warning_header' => '重要：',
-    'gs_AJAMEnabledTooltip_warning' => '一部のMikoPBXモジュールは動作にAJAMを使用する可能性があります',
+    'gs_AJAMEnabledTooltip_warning' => '一部のAttanasionet PBX-Voipモジュールは動作にAJAMを使用する可能性があります',
     'gs_AJAMEnabledTooltip_note' => 'AJAMはAMIマネージャーと同じ資格情報を使用',
     // SSHAuthorizedKeys tooltip
     'gs_SSHAuthorizedKeysTooltip_header' => '承認SSHキー',
@@ -500,7 +500,7 @@ return [
     'gs_WEBHTTPSPublicKeyTooltip_desc' => 'HTTPS接続暗号化と送信データ保護用SSL/TLS証明書の公開部分。',
     'gs_WEBHTTPSPublicKeyTooltip_what_is' => 'SSL証明書とは：',
     'gs_WEBHTTPSPublicKeyTooltip_what_is_desc' => 'サーバー真正性確認とブラウザ・サーバー間データ暗号化保証のデジタル文書',
-    'gs_WEBHTTPSPublicKeyTooltip_where_used' => 'MikoPBX使用場所：',
+    'gs_WEBHTTPSPublicKeyTooltip_where_used' => 'Attanasionet PBX-Voip使用場所：',
     'gs_WEBHTTPSPublicKeyTooltip_used_nginx' => 'ウェブインターフェースHTTPSアクセス (Nginx)',
     'gs_WEBHTTPSPublicKeyTooltip_used_webrtc' => 'WebRTC接続 (ブラウザ通話必須)',
     'gs_WEBHTTPSPublicKeyTooltip_used_ajam' => 'HTTPS経由セキュアAJAM接続',
@@ -508,7 +508,7 @@ return [
     'gs_WEBHTTPSPublicKeyTooltip_format' => '証明書形式：',
     'gs_WEBHTTPSPublicKeyTooltip_format_desc' => 'PEM形式、-----BEGIN CERTIFICATE-----開始、-----END CERTIFICATE-----終了',
     'gs_WEBHTTPSPublicKeyTooltip_obtain' => '証明書取得方法：',
-    'gs_WEBHTTPSPublicKeyTooltip_obtain_letsencrypt' => 'MikoPBX用Let\'s Encryptモジュール - 無料証明書の自動取得・更新',
+    'gs_WEBHTTPSPublicKeyTooltip_obtain_letsencrypt' => 'Attanasionet PBX-Voip用Let\'s Encryptモジュール - 無料証明書の自動取得・更新',
     'gs_WEBHTTPSPublicKeyTooltip_obtain_ca' => '認証局からの購入 (DigiCert, Comodo, GlobalSign)',
     'gs_WEBHTTPSPublicKeyTooltip_obtain_self' => '自己署名証明書 (自動生成だがブラウザ警告発生)',
     'gs_WEBHTTPSPublicKeyTooltip_chain' => '証明書チェーン：',
@@ -546,7 +546,7 @@ return [
     'gs_SendMetricsTooltip_collected_errors' => 'ウェブインターフェースJavaScriptエラー',
     'gs_SendMetricsTooltip_collected_crashes' => 'PHP例外・backendクリティカルエラー',
     'gs_SendMetricsTooltip_collected_performance' => 'パフォーマンスメトリクス・応答時間',
-    'gs_SendMetricsTooltip_collected_version' => 'MikoPBXバージョン・インストール済みモジュール',
+    'gs_SendMetricsTooltip_collected_version' => 'Attanasionet PBX-Voipバージョン・インストール済みモジュール',
     'gs_SendMetricsTooltip_collected_environment' => '環境タイプ (production/development)',
     'gs_SendMetricsTooltip_benefits' => '有効化メリット：',
     'gs_SendMetricsTooltip_benefit_quick_fixes' => '問題の開発者自動通知',

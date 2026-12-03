@@ -1,7 +1,7 @@
 <?php
 return [
     /*
- * MikoPBX - free phone system for small business
+ * Attanasionet PBX-Voip - free phone system for small business
  * Copyright © 2017-2025 Alexey Portnov and Nikolay Beketov
  *
  * This program is free software: you can redistribute it and/or modify
@@ -407,9 +407,9 @@ return [
     'ms_EmailNotification_SSHPassword_ChangedBy' => 'Modifié',
     'ms_EmailNotification_SSHPassword_Time' => 'L\'heure du changement',
     'ms_EmailNotification_SSHPassword_SecurityNotice' => 'Avertissement de sécurité',
-    'ms_EmailNotification_SSHPassword_SecurityAction' => 'Le mot de passe SSH a été modifié en dehors de l\'interface web de MikoPBX. Si vous n\'êtes pas à l\'origine de cette modification, veuillez vérifier immédiatement vos paramètres de sécurité.',
+    'ms_EmailNotification_SSHPassword_SecurityAction' => 'Le mot de passe SSH a été modifié en dehors de l\'interface web de Attanasionet PBX-Voip. Si vous n\'êtes pas à l\'origine de cette modification, veuillez vérifier immédiatement vos paramètres de sécurité.',
     // System Problems Notifications
-    'ms_EmailNotification_SystemProblems_Subject' => 'Des problèmes ont été détectés dans MikoPBX.',
+    'ms_EmailNotification_SystemProblems_Subject' => 'Des problèmes ont été détectés dans Attanasionet PBX-Voip.',
     'ms_EmailNotification_SystemProblems_PleaseResolve' => 'Veuillez résoudre les problèmes identifiés dès que possible afin d\'assurer le fonctionnement stable de la station téléphonique.',
     'ms_EmailNotification_SystemProblems_GoToAdminPanel' => 'Accédez au panneau de commande',
     'ms_EmailNotification_SystemProblems_HelpText' => 'Si vous avez besoin d\'aide pour le dépannage, veuillez contacter le support technique ou consulter notre base de connaissances.',
@@ -426,7 +426,7 @@ return [
     'ms_EmailNotification_Voicemail_Date' => 'Date et heure',
     'ms_EmailNotification_Voicemail_HelpText' => 'Vous pouvez écouter l\'enregistrement en ouvrant le fichier audio joint.',
     // Login Notifications
-    'ms_EmailNotification_Login_Subject' => 'Connectez-vous au panneau d\'administration MikoPBX',
+    'ms_EmailNotification_Login_Subject' => 'Connectez-vous au panneau d\'administration Attanasionet PBX-Voip',
     'ms_EmailNotification_Login_Preheader' => 'Nouvelle connexion détectée',
     'ms_EmailNotification_Login_Message' => 'Une connexion au panneau d\'administration de votre PBX a été détectée.',
     'ms_EmailNotification_Login_Username' => 'utilisateur',

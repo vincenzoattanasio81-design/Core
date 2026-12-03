@@ -1,7 +1,7 @@
 <?php
 return [
     /*
- * MikoPBX - free phone system for small business
+ * Attanasionet PBX-Voip - free phone system for small business
  * Copyright © 2017-2023 Alexey Portnov and Nikolay Beketov
  *
  * This program is free software: you can redistribute it and/or modify
@@ -223,15 +223,15 @@ return [
     'gs_SystemEmailForNotifications' => 'ที่อยู่อีเมลระบบ',
     'gs_SystemEmailForNotificationsDescription' => 'ที่อยู่อีเมลสำหรับการแจ้งเตือนระบบและคำเตือน',
     'gs_CloudInstanceId' => 'ID อินสแตนซ์ cloud',
-    'gs_CloudInstanceIdDescription' => 'ID ที่ไม่ซ้ำกันสำหรับอินสแตนซ์ cloud ของ MikoPBX นี้',
+    'gs_CloudInstanceIdDescription' => 'ID ที่ไม่ซ้ำกันสำหรับอินสแตนซ์ cloud ของ Attanasionet PBX-Voip นี้',
     'gs_CloudPublicKey' => 'คีย์สาธารณะ cloud',
     'gs_CloudPublicKeyDescription' => 'คีย์สาธารณะสำหรับการสื่อสารที่ปลอดภัยกับบริการ cloud',
     'gs_CloudSecretKey' => 'คีย์ลับ cloud',
     'gs_CloudSecretKeyDescription' => 'คีย์ลับสำหรับการตรวจสอบสิทธิ์บริการ cloud',
     'gs_PBXVersion' => 'เวอร์ชัน PBX',
-    'gs_PBXVersionDescription' => 'เวอร์ชันปัจจุบันของระบบ MikoPBX',
+    'gs_PBXVersionDescription' => 'เวอร์ชันปัจจุบันของระบบ Attanasionet PBX-Voip',
     'gs_BuildNumber' => 'หมายเลข build',
-    'gs_BuildNumberDescription' => 'หมายเลข build สำหรับเวอร์ชันของ MikoPBX นี้',
+    'gs_BuildNumberDescription' => 'หมายเลข build สำหรับเวอร์ชันของ Attanasionet PBX-Voip นี้',
     'gs_ExternalSIPHostname' => 'ชื่อโฮสต์ SIP ภายนอก',
     'gs_ExternalSIPHostnameDescription' => 'ชื่อโฮสต์สาธารณะหรือที่อยู่ IP สำหรับการเชื่อมต่อ SIP จากภายนอก',
     'gs_ExternalSIPPort' => 'พอร์ต SIP ภายนอก',
@@ -243,9 +243,9 @@ return [
     'gs_LicenseKey' => 'คีย์ใบอนุญาต',
     'gs_LicenseKeyDescription' => 'คีย์ใบอนุญาตเชิงพาณิชย์สำหรับคุณสมบัติขั้นสูง',
     'gs_MarketPlaceLogin' => 'การเข้าสู่ระบบ marketplace',
-    'gs_MarketPlaceLoginDescription' => 'ชื่อผู้ใช้สำหรับ marketplace MikoPBX สำหรับการดาวน์โหลดโมดูล',
+    'gs_MarketPlaceLoginDescription' => 'ชื่อผู้ใช้สำหรับ marketplace Attanasionet PBX-Voip สำหรับการดาวน์โหลดโมดูล',
     'gs_MarketPlacePassword' => 'รหัสผ่าน marketplace',
-    'gs_MarketPlacePasswordDescription' => 'รหัสผ่านสำหรับ marketplace MikoPBX',
+    'gs_MarketPlacePasswordDescription' => 'รหัสผ่านสำหรับ marketplace Attanasionet PBX-Voip',
     'gs_PBXCallParkingExt' => 'หมายเลขส่วนขยายการจอดสาย',
     'gs_PBXCallParkingExtDescription' => 'หมายเลขส่วนขยายสำหรับจอดสาย',
     'gs_PBXCallParkingStartSlot' => 'ที่จอดสายแรก',
@@ -500,7 +500,7 @@ return [
     'gs_SSH_ID_RSA_PUBTooltip_use_1' => 'คัดลอกรหัสนี้',
     'gs_WEBHTTPSPublicKeyTooltip_what_is' => 'ใบรับรอง SSL คืออะไร:',
     'gs_WEBHTTPSPublicKeyTooltip_what_is_desc' => 'เอกสารดิจิทัลที่ใช้ตรวจสอบความถูกต้องของเซิร์ฟเวอร์และรับประกันการเข้ารหัสข้อมูลระหว่างเบราว์เซอร์และเซิร์ฟเวอร์',
-    'gs_WEBHTTPSPublicKeyTooltip_where_used' => 'ใช้ในระบบ MikoPBX ที่ใดบ้าง:',
+    'gs_WEBHTTPSPublicKeyTooltip_where_used' => 'ใช้ในระบบ Attanasionet PBX-Voip ที่ใดบ้าง:',
     'gs_WEBHTTPSPrivateKeyTooltip_warning_header' => 'วิกฤต:',
     'gs_WEBHTTPSPrivateKeyTooltip_security' => 'ข้อควรระวังเพื่อความปลอดภัย:',
     'gs_WEBHTTPSPrivateKeyTooltip_security_1' => 'จัดเก็บไฟล์สำรองไว้ในสถานที่ที่ปลอดภัย',
@@ -826,7 +826,7 @@ return [
     'gs_AJAMEnabledTooltip_usage_widgets' => 'วิดเจ็ตแสดงสถานะบนเว็บไซต์',
     'gs_AJAMEnabledTooltip_usage_monitoring' => 'การตรวจสอบเว็บโดยไม่ต้องเชื่อมต่อโดยตรงกับ AMI',
     'gs_AJAMEnabledTooltip_warning_header' => 'สำคัญ:',
-    'gs_AJAMEnabledTooltip_warning' => 'โมดูล MikoPBX บางรุ่นสามารถใช้ AJAM ในการทำงานได้',
+    'gs_AJAMEnabledTooltip_warning' => 'โมดูล Attanasionet PBX-Voip บางรุ่นสามารถใช้ AJAM ในการทำงานได้',
     // SSHAuthorizedKeys tooltip
     'gs_SSHAuthorizedKeysTooltip_header' => 'คีย์ที่ได้รับอนุญาต SSH',
     'gs_SSHAuthorizedKeysTooltip_desc' => 'รายการคีย์ SSH สาธารณะสำหรับการเข้าถึงระบบโดยไม่ต้องใช้รหัสผ่าน ช่วยให้สามารถเข้าสู่ระบบ SSH โดยใช้คีย์ส่วนตัวแทนรหัสผ่าน',
@@ -864,7 +864,7 @@ return [
     'gs_WEBHTTPSPublicKeyTooltip_used_webrtc' => 'การเชื่อมต่อ WebRTC (จำเป็นสำหรับการเรียกใช้ผ่านเบราว์เซอร์)',
     'gs_WEBHTTPSPublicKeyTooltip_used_ajam' => 'การเชื่อมต่อ AJAM ที่ปลอดภัยผ่าน HTTPS',
     'gs_WEBHTTPSPublicKeyTooltip_obtain' => 'วิธีการขอรับใบรับรอง:',
-    'gs_WEBHTTPSPublicKeyTooltip_obtain_letsencrypt' => 'โมดูล Let\'s Encrypt สำหรับ MikoPBX - รับและอัปเดตใบรับรองฟรีโดยอัตโนมัติ',
+    'gs_WEBHTTPSPublicKeyTooltip_obtain_letsencrypt' => 'โมดูล Let\'s Encrypt สำหรับ Attanasionet PBX-Voip - รับและอัปเดตใบรับรองฟรีโดยอัตโนมัติ',
     'gs_WEBHTTPSPublicKeyTooltip_obtain_ca' => 'การซื้อใบรับรองจากหน่วยงานรับรอง (DigiCert, Comodo, GlobalSign)',
     'gs_WEBHTTPSPublicKeyTooltip_obtain_self' => 'ใบรับรองที่ลงนามด้วยตนเอง (สร้างโดยอัตโนมัติ แต่จะทำให้เบราว์เซอร์แสดงคำเตือน)',
     'gs_WEBHTTPSPublicKeyTooltip_chain_desc' => 'หากคุณมีใบรับรองระดับกลาง ให้เพิ่มใบรับรองเหล่านั้นต่อจากใบรับรองหลักในช่องเดียวกัน',
@@ -916,7 +916,7 @@ return [
     'gs_WEBHTTPSPrivateKeyTooltip_warning' => 'ห้ามเปิดเผยรหัสส่วนตัวของคุณให้บุคคลที่สามทราบเด็ดขาด! หากรหัสถูกเปิดเผย ผู้โจมตีจะสามารถดักฟังข้อมูลที่เข้ารหัสได้',
     'gs_SendMetricsTooltip_purpose' => 'วัตถุประสงค์ของฟังก์ชัน:',
     'gs_SendMetricsTooltip_collected_errors' => 'ข้อผิดพลาด JavaScript ในเว็บอินเทอร์เฟซ',
-    'gs_SendMetricsTooltip_collected_version' => 'เวอร์ชัน MikoPBX และโมดูลที่ติดตั้ง',
+    'gs_SendMetricsTooltip_collected_version' => 'เวอร์ชัน Attanasionet PBX-Voip และโมดูลที่ติดตั้ง',
     'gs_SendMetricsTooltip_privacy_desc' => 'ข้อมูลต่อไปนี้จะไม่ถูกส่งต่อ: รหัสผ่าน บันทึกการโทร ข้อมูลส่วนบุคคล เนื้อหาในฐานข้อมูล',
     'gs_CertificateValidFor' => 'ใช้ได้ต่อไปอีก {วัน} วัน',
     'gs_CertificateSelfSigned' => 'ลงนามด้วยตนเอง',

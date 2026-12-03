@@ -1,6 +1,6 @@
 <?php
 /*
- * MikoPBX - free phone system for small business
+ * Attanasionet PBX-Voip - free phone system for small business
  * Copyright © 2017-2025 Alexey Portnov and Nikolay Beketov
  *
  * This program is free software: you can redistribute it and/or modify
@@ -429,7 +429,7 @@ return [
     'ms_EmailNotification_Voicemail_HelpText' => 'You can listen to the recording by opening the attached audio file.',
 
     // Login Notifications
-    'ms_EmailNotification_Login_Subject' => 'Login to MikoPBX Admin Panel',
+    'ms_EmailNotification_Login_Subject' => 'Login to Attanasionet PBX-Voip Admin Panel',
     'ms_EmailNotification_Login_Preheader' => 'New login detected',
     'ms_EmailNotification_Login_Message' => 'A login to your PBX administrative panel has been detected.',
     'ms_EmailNotification_Login_Username' => 'Username',
@@ -482,12 +482,12 @@ return [
     'ms_EmailNotification_SSHPassword_IPAddress' => 'IP Address',
     'ms_EmailNotification_SSHPassword_Time' => 'Change Time',
     'ms_EmailNotification_SSHPassword_SecurityNotice' => 'Security Warning',
-    'ms_EmailNotification_SSHPassword_SecurityAction' => 'The SSH password was changed outside the MikoPBX web interface. If this wasn\'t you, immediately review your security settings.',
+    'ms_EmailNotification_SSHPassword_SecurityAction' => 'The SSH password was changed outside the Attanasionet PBX-Voip web interface. If this wasn\'t you, immediately review your security settings.',
     'ms_EmailNotification_SSHPassword_ReviewSecuritySettings' => 'Review Security Settings',
     'ms_EmailNotification_SSHPassword_Footer' => 'This is a critical security notification. Ignoring this message may lead to system compromise.',
 
     // System Problems Notifications
-    'ms_EmailNotification_SystemProblems_Subject' => 'MikoPBX System Problems Detected',
+    'ms_EmailNotification_SystemProblems_Subject' => 'Attanasionet PBX-Voip System Problems Detected',
     'ms_EmailNotification_SystemProblems_Preheader' => 'Administrator attention required',
     'ms_EmailNotification_SystemProblems_Message' => 'The system has detected %count% problem(s) that require your attention.',
     'ms_EmailNotification_SystemProblems_DetectedProblems' => 'Detected Problems',

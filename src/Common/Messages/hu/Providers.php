@@ -329,7 +329,7 @@ return [
     'pr_ProviderStatusUnreachable' => 'Szolgáltató elérhetetlen',
     'pr_ProviderStatusUnregistered' => 'Regisztráció elvesztése',
     'pr_QualifyInstructionsIAX' => 'Ha ez az opció engedélyezve van, az Asterisk SIP Options csomagokat küld. Erre azért van szükség, hogy támogassa a NAT alagútkezelést az útválasztón.',
-    'pr_QualifySessionTooltip_desc' => 'Ha engedélyezve van, a MikoPBX SIP OPTIONS csomagokat küld a megadott gyakorisággal.',
+    'pr_QualifySessionTooltip_desc' => 'Ha engedélyezve van, a Attanasionet PBX-Voip SIP OPTIONS csomagokat küld a megadott gyakorisággal.',
     'pr_QualifySessionTooltip_header' => 'NAT munkamenet támogatás',
     'pr_QualifySessionTooltip_purpose' => 'Cél',
     'pr_QualifySessionTooltip_purpose_desc' => 'NAT alagútkezelés támogatása az útválasztón és szolgáltató elérhetőségének ellenőrzése.',

@@ -1,7 +1,7 @@
 <?php
 return [
     /*
- * MikoPBX - free phone system for small business
+ * Attanasionet PBX-Voip - free phone system for small business
  * Copyright © 2017-2025 Alexey Portnov and Nikolay Beketov
  *
  * This program is free software: you can redistribute it and/or modify
@@ -404,11 +404,11 @@ return [
     'ms_EmailNotification_SSHPassword_IPAddress' => 'IP-adresse',
     'ms_EmailNotification_SSHPassword_Time' => 'Tidspunkt for forandring',
     'ms_EmailNotification_SSHPassword_SecurityNotice' => 'Sikkerhedsadvarsel',
-    'ms_EmailNotification_SSHPassword_SecurityAction' => 'SSH-adgangskoden blev ændret uden for MikoPBX-webgrænsefladen. Hvis det ikke var dig, skal du straks kontrollere dine sikkerhedsindstillinger.',
+    'ms_EmailNotification_SSHPassword_SecurityAction' => 'SSH-adgangskoden blev ændret uden for Attanasionet PBX-Voip-webgrænsefladen. Hvis det ikke var dig, skal du straks kontrollere dine sikkerhedsindstillinger.',
     'ms_EmailNotification_SSHPassword_ReviewSecuritySettings' => 'Tjek sikkerhedsindstillinger',
     'ms_EmailNotification_SSHPassword_Footer' => 'Dette er en kritisk sikkerhedsadvarsel. Hvis denne meddelelse ikke ignoreres, kan det føre til systemkompromittering.',
     // System Problems Notifications
-    'ms_EmailNotification_SystemProblems_Subject' => 'Der er opdaget problemer i MikoPBX.',
+    'ms_EmailNotification_SystemProblems_Subject' => 'Der er opdaget problemer i Attanasionet PBX-Voip.',
     'ms_EmailNotification_SystemProblems_Preheader' => 'Administrators opmærksomhed kræves',
     'ms_EmailNotification_SystemProblems_Message' => 'Systemet har registreret %count% problem(er), der kræver din opmærksomhed.',
     'ms_EmailNotification_SystemProblems_DetectedProblems' => 'Opdagede problemer',
@@ -440,7 +440,7 @@ return [
     'ms_EmailNotification_Voicemail_Date' => 'Dato og klokkeslæt',
     'ms_EmailNotification_Voicemail_HelpText' => 'Du kan lytte til beskeden ved at åbne den vedhæftede lydfil.',
     // Login Notifications
-    'ms_EmailNotification_Login_Subject' => 'Log ind på MikoPBX-administrationspanelet',
+    'ms_EmailNotification_Login_Subject' => 'Log ind på Attanasionet PBX-Voip-administrationspanelet',
     'ms_EmailNotification_Login_Preheader' => 'Ny login registreret',
     'ms_EmailNotification_Login_Message' => 'Der er registreret login til din PBX\'s administrationspanel.',
     'ms_EmailNotification_Login_Username' => 'bruger',

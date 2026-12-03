@@ -1,7 +1,7 @@
 <?php
 return [
     /*
- * MikoPBX - free phone system for small business
+ * Attanasionet PBX-Voip - free phone system for small business
  * Copyright © 2017-2023 Alexey Portnov and Nikolay Beketov
  *
  * This program is free software: you can redistribute it and/or modify
@@ -223,15 +223,15 @@ return [
     'gs_SystemEmailForNotifications' => '系统电子邮件地址',
     'gs_SystemEmailForNotificationsDescription' => '系统通知和警告的电子邮件地址。',
     'gs_CloudInstanceId' => '云实例ID',
-    'gs_CloudInstanceIdDescription' => '此MikoPBX云实例的唯一ID。',
+    'gs_CloudInstanceIdDescription' => '此Attanasionet PBX-Voip云实例的唯一ID。',
     'gs_CloudPublicKey' => '云公钥',
     'gs_CloudPublicKeyDescription' => '与云服务安全通信的公钥。',
     'gs_CloudSecretKey' => '云密钥',
     'gs_CloudSecretKeyDescription' => '云服务认证的密钥。',
     'gs_PBXVersion' => 'PBX版本',
-    'gs_PBXVersionDescription' => 'MikoPBX系统的当前版本。',
+    'gs_PBXVersionDescription' => 'Attanasionet PBX-Voip系统的当前版本。',
     'gs_BuildNumber' => '构建号',
-    'gs_BuildNumberDescription' => '此MikoPBX版本的构建号。',
+    'gs_BuildNumberDescription' => '此Attanasionet PBX-Voip版本的构建号。',
     'gs_ExternalSIPHostname' => '外部SIP主机名',
     'gs_ExternalSIPHostnameDescription' => '外部SIP连接的公共主机名或IP地址。',
     'gs_ExternalSIPPort' => '外部SIP端口',
@@ -243,9 +243,9 @@ return [
     'gs_LicenseKey' => '许可证密钥',
     'gs_LicenseKeyDescription' => '高级功能的商业许可证密钥。',
     'gs_MarketPlaceLogin' => '市场登录',
-    'gs_MarketPlaceLoginDescription' => '用于下载模块的MikoPBX市场用户名。',
+    'gs_MarketPlaceLoginDescription' => '用于下载模块的Attanasionet PBX-Voip市场用户名。',
     'gs_MarketPlacePassword' => '市场密码',
-    'gs_MarketPlacePasswordDescription' => 'MikoPBX市场的密码。',
+    'gs_MarketPlacePasswordDescription' => 'Attanasionet PBX-Voip市场的密码。',
     'gs_PBXCallParkingExt' => '呼叫驻留分机号',
     'gs_PBXCallParkingExtDescription' => '用于驻留呼叫的分机号。',
     'gs_PBXCallParkingStartSlot' => '第一个驻留位',
@@ -492,7 +492,7 @@ return [
     'gs_WEBHTTPSPrivateKeyTooltip_security_1' => '将备份文件存放在安全的地方',
     'gs_WEBHTTPSPrivateKeyTooltip_compatibility' => '兼容性：',
     'gs_WEBHTTPSPrivateKeyTooltip_note' => '提示：Let\'s Encrypt 模块会自动管理密钥对。',
-    'gs_SendMetricsTooltip_collected_version' => 'MikoPBX 版本和已安装模块',
+    'gs_SendMetricsTooltip_collected_version' => 'Attanasionet PBX-Voip 版本和已安装模块',
     'gs_SendMetricsTooltip_collected_environment' => '环境类型（生产/开发）',
     'gs_SendMetricsTooltip_benefits' => '包容的益处：',
     'gs_SendMetricsTooltip_privacy_desc' => '以下内容不会被传输：密码、通话录音、个人数据、数据库内容',
@@ -850,7 +850,7 @@ return [
     'gs_AJAMEnabledTooltip_disable_2' => '仅使用直接 AMI 连接',
     'gs_AJAMEnabledTooltip_disable_3' => '减少开放端口的要求',
     'gs_AJAMEnabledTooltip_warning_header' => '重要的：',
-    'gs_AJAMEnabledTooltip_warning' => '某些 MikoPBX 模块可以使用 AJAM 进行操作',
+    'gs_AJAMEnabledTooltip_warning' => '某些 Attanasionet PBX-Voip 模块可以使用 AJAM 进行操作',
     'gs_SSHAuthorizedKeysTooltip_desc' => '用于无密码访问系统的公共 SSH 密钥列表。允许使用私钥而非密码进行 SSH 登录。',
     'gs_SSHAuthorizedKeysTooltip_what_is' => '什么是SSH密钥：',
     'gs_SSHAuthorizedKeysTooltip_what_is_desc' => '用于安全身份验证且无需共享密码的加密密钥对（公钥和私钥）',
@@ -889,7 +889,7 @@ return [
     'gs_WEBHTTPSPublicKeyTooltip_desc' => 'SSL/TLS 证书的公共部分，用于加密 HTTPS 连接和保护传输的数据。',
     'gs_WEBHTTPSPublicKeyTooltip_what_is' => '什么是SSL证书：',
     'gs_WEBHTTPSPublicKeyTooltip_what_is_desc' => '用于验证服务器真实性并确保浏览器与服务器之间数据加密的数字文档。',
-    'gs_WEBHTTPSPublicKeyTooltip_where_used' => '它在MikoPBX中的应用场景：',
+    'gs_WEBHTTPSPublicKeyTooltip_where_used' => '它在Attanasionet PBX-Voip中的应用场景：',
     'gs_WEBHTTPSPublicKeyTooltip_used_nginx' => '通过 HTTPS 访问 Web 界面（Nginx）',
     'gs_WEBHTTPSPublicKeyTooltip_used_webrtc' => 'WebRTC 连接（浏览器调用所需）',
     'gs_WEBHTTPSPublicKeyTooltip_used_ajam' => '通过 HTTPS 建立安全的 AJAM 连接',
@@ -979,7 +979,7 @@ return [
     'gs_SSH_ID_RSA_PUBTooltip_note' => '注意：更改或重新生成密钥需要更新所有使用该密钥的服务器。',
     // WEBHTTPSPublicKey tooltip
     'gs_WEBHTTPSPublicKeyTooltip_header' => 'SSL/TLS证书（公钥）',
-    'gs_WEBHTTPSPublicKeyTooltip_obtain_letsencrypt' => 'MikoPBX 的 Let\'s Encrypt 模块 - 自动获取和更新免费证书',
+    'gs_WEBHTTPSPublicKeyTooltip_obtain_letsencrypt' => 'Attanasionet PBX-Voip 的 Let\'s Encrypt 模块 - 自动获取和更新免费证书',
     'gs_WEBHTTPSPublicKeyTooltip_chain' => '证书链：',
     'gs_WEBHTTPSPublicKeyTooltip_footer' => '重要提示：更换证书后，Web 服务器将重新启动。',
     // WEBHTTPSPrivateKey tooltip

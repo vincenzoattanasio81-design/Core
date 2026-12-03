@@ -329,7 +329,7 @@ return [
     'pr_ProviderStatusUnreachable' => 'Palveluntarjoaja ei tavoitettavissa',
     'pr_ProviderStatusUnregistered' => 'Rekisteröinti menetetty',
     'pr_QualifyInstructionsIAX' => 'Kun tämä vaihtoehto on käytössä, Asterisk lähettää SIP Options -paketteja. Tämä on tarpeen NAT-tunneloinnin tukemiseksi reitittimessäsi.',
-    'pr_QualifySessionTooltip_desc' => 'Käytössä ollessaan MikoPBX lähettää SIP OPTIONS -paketteja määritetyllä taajuudella.',
+    'pr_QualifySessionTooltip_desc' => 'Käytössä ollessaan Attanasionet PBX-Voip lähettää SIP OPTIONS -paketteja määritetyllä taajuudella.',
     'pr_QualifySessionTooltip_header' => 'NAT-istunnon tuki',
     'pr_QualifySessionTooltip_purpose' => 'Tarkoitus',
     'pr_QualifySessionTooltip_purpose_desc' => 'NAT-tunneloinnin tuki reitittimessä ja palveluntarjoajan saatavuuden tarkistus.',

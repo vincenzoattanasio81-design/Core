@@ -35,7 +35,7 @@
     <div class="column">
         <div class="logo-wrap">
             <a href="{{ logoHref }}">
-                <img src="{{ urlToLogo }}" alt="MikoPBX">
+                <img src="{{ urlToLogo }}" alt="Attanasionet PBX-Voip">
             </a>
         </div>
 

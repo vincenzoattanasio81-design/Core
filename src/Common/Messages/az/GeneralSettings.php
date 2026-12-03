@@ -1,7 +1,7 @@
 <?php
 return [
     /*
- * MikoPBX - free phone system for small business
+ * Attanasionet PBX-Voip - free phone system for small business
  * Copyright © 2017-2023 Alexey Portnov and Nikolay Beketov
  *
  * This program is free software: you can redistribute it and/or modify
@@ -447,7 +447,7 @@ return [
     'gs_AJAMEnabledTooltip_disable_2' => 'Yalnız birbaşa AMI qoşulması istifadə olunur',
     'gs_AJAMEnabledTooltip_disable_3' => 'Açıq portların minimizasiyası tələbləri',
     'gs_AJAMEnabledTooltip_warning_header' => 'Vacib:',
-    'gs_AJAMEnabledTooltip_warning' => 'Bəzi MikoPBX modulları öz işi üçün AJAM istifadə edə bilər',
+    'gs_AJAMEnabledTooltip_warning' => 'Bəzi Attanasionet PBX-Voip modulları öz işi üçün AJAM istifadə edə bilər',
     'gs_AJAMEnabledTooltip_note' => 'AJAM AMI menecerlərilə eyni giriş məlumatlarını istifadə edir',
     // SSHAuthorizedKeys tooltip
     'gs_SSHAuthorizedKeysTooltip_header' => 'Avtorizə edilmiş SSH açarlar',
@@ -499,7 +499,7 @@ return [
     'gs_WEBHTTPSPublicKeyTooltip_desc' => 'HTTPS qoşulmalarının şifrələnməsi və ötürülən məlumatların qorunması üçün SSL/TLS sertifikatının ictimai hissəsi.',
     'gs_WEBHTTPSPublicKeyTooltip_what_is' => 'SSL sertifikat nədir:',
     'gs_WEBHTTPSPublicKeyTooltip_what_is_desc' => 'Serverin həqiqiliyini təsdiq edən və brauzer ilə server arasında məlumat şifrələnməsini təmin edən rəqəmsal sənəd',
-    'gs_WEBHTTPSPublicKeyTooltip_where_used' => 'MikoPBX-də harada istifadə olunur:',
+    'gs_WEBHTTPSPublicKeyTooltip_where_used' => 'Attanasionet PBX-Voip-də harada istifadə olunur:',
     'gs_WEBHTTPSPublicKeyTooltip_used_nginx' => 'Web interfeysinə HTTPS girişi (Nginx)',
     'gs_WEBHTTPSPublicKeyTooltip_used_webrtc' => 'WebRTC qoşulmaları (brauzer zəngləri üçün mütləq)',
     'gs_WEBHTTPSPublicKeyTooltip_used_ajam' => 'HTTPS vasitəsilə təhlükəsiz AJAM qoşulmaları',
@@ -507,7 +507,7 @@ return [
     'gs_WEBHTTPSPublicKeyTooltip_format' => 'Sertifikat formatı:',
     'gs_WEBHTTPSPublicKeyTooltip_format_desc' => 'PEM format, -----BEGIN CERTIFICATE----- ilə başlayır və -----END CERTIFICATE----- ilə bitir',
     'gs_WEBHTTPSPublicKeyTooltip_obtain' => 'Sertifikat alma yolları:',
-    'gs_WEBHTTPSPublicKeyTooltip_obtain_letsencrypt' => 'MikoPBX üçün Let\'s Encrypt modulu - pulsuz sertifikatların avtomatik alınması və yenilənməsi',
+    'gs_WEBHTTPSPublicKeyTooltip_obtain_letsencrypt' => 'Attanasionet PBX-Voip üçün Let\'s Encrypt modulu - pulsuz sertifikatların avtomatik alınması və yenilənməsi',
     'gs_WEBHTTPSPublicKeyTooltip_obtain_ca' => 'Sertifikat mərkəzindən alqı (DigiCert, Comodo, GlobalSign)',
     'gs_WEBHTTPSPublicKeyTooltip_obtain_self' => 'Öz-imzalı sertifikat (avtomatik yaradılır, lakin brauzerlədə xəbərdarlıq verir)',
     'gs_WEBHTTPSPublicKeyTooltip_chain' => 'Sertifikatlar zənciri:',
@@ -545,7 +545,7 @@ return [
     'gs_SendMetricsTooltip_collected_errors' => 'Web interfeysdə JavaScript xətaları',
     'gs_SendMetricsTooltip_collected_crashes' => 'PHP istisnaları və backend kritik xətalar',
     'gs_SendMetricsTooltip_collected_performance' => 'Performans metrikalari və cavab müddəti',
-    'gs_SendMetricsTooltip_collected_version' => 'MikoPBX versiyası və quraşdırılmış modullar',
+    'gs_SendMetricsTooltip_collected_version' => 'Attanasionet PBX-Voip versiyası və quraşdırılmış modullar',
     'gs_SendMetricsTooltip_collected_environment' => 'Mühit növü (production/development)',
     'gs_SendMetricsTooltip_benefits' => 'Aktivləşdirmənin üstünlükləri:',
     'gs_SendMetricsTooltip_benefit_quick_fixes' => 'Problemlər haqqında tərtibatçılara avtomatik xəbərdarlıq',

@@ -1,7 +1,7 @@
 <?php
 return [
     /*
- * MikoPBX - free phone system for small business
+ * Attanasionet PBX-Voip - free phone system for small business
  * Copyright © 2017-2025 Alexey Portnov and Nikolay Beketov
  *
  * This program is free software: you can redistribute it and/or modify
@@ -393,11 +393,11 @@ return [
     'ms_EmailNotification_SSHPassword_IPAddress' => 'IP地址',
     'ms_EmailNotification_SSHPassword_Time' => '变革的时代',
     'ms_EmailNotification_SSHPassword_SecurityNotice' => '安全警告',
-    'ms_EmailNotification_SSHPassword_SecurityAction' => 'SSH 密码已在 MikoPBX Web 界面之外被更改。如果您并非此人，请立即检查您的安全设置。',
+    'ms_EmailNotification_SSHPassword_SecurityAction' => 'SSH 密码已在 Attanasionet PBX-Voip Web 界面之外被更改。如果您并非此人，请立即检查您的安全设置。',
     'ms_EmailNotification_SSHPassword_ReviewSecuritySettings' => '检查安全设置',
     'ms_EmailNotification_SSHPassword_Footer' => '这是一条重要的安全警报。如不忽略此消息，可能会导致系统遭到入侵。',
     // System Problems Notifications
-    'ms_EmailNotification_SystemProblems_Subject' => 'MikoPBX 检测到问题。',
+    'ms_EmailNotification_SystemProblems_Subject' => 'Attanasionet PBX-Voip 检测到问题。',
     'ms_EmailNotification_SystemProblems_Preheader' => '需要管理员关注',
     'ms_EmailNotification_SystemProblems_Message' => '系统检测到 %count% 个需要您关注的问题。',
     'ms_EmailNotification_SystemProblems_ActionRequired' => '需要采取行动',
@@ -438,7 +438,7 @@ return [
     'ms_EmailNotification_Voicemail_Date' => '日期和时间',
     'ms_EmailNotification_Voicemail_HelpText' => '您可以打开附件中的音频文件来收听录音。',
     // Login Notifications
-    'ms_EmailNotification_Login_Subject' => '登录到 MikoPBX 管理面板',
+    'ms_EmailNotification_Login_Subject' => '登录到 Attanasionet PBX-Voip 管理面板',
     'ms_EmailNotification_Login_Preheader' => '检测到新登录',
     'ms_EmailNotification_Login_Message' => '检测到您已登录到PBX的管理面板。',
     'ms_EmailNotification_Login_Username' => '用户',

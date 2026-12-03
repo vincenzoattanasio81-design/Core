@@ -329,7 +329,7 @@ return [
     'pr_ProviderStatusUnreachable' => 'Sağlayıcı erişilemiyor',
     'pr_ProviderStatusUnregistered' => 'Kayıt kaybı',
     'pr_QualifyInstructionsIAX' => 'Bu seçenek etkinleştirildiğinde, Asterisk SIP Options paketleri gönderecektir. Bu, yönlendiriciinizde NAT tünel desteği için gereklidir.',
-    'pr_QualifySessionTooltip_desc' => 'Etkinleştirildiğinde, MikoPBX belirtilen sıklıkla SIP OPTIONS paketleri gönderecektir.',
+    'pr_QualifySessionTooltip_desc' => 'Etkinleştirildiğinde, Attanasionet PBX-Voip belirtilen sıklıkla SIP OPTIONS paketleri gönderecektir.',
     'pr_QualifySessionTooltip_header' => 'NAT oturum desteği',
     'pr_QualifySessionTooltip_purpose' => 'Amaç',
     'pr_QualifySessionTooltip_purpose_desc' => 'Yönlendiricideki NAT tünel desteği ve sağlayıcı kullanılabilirlik kontrolü.',

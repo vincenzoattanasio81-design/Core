@@ -1,6 +1,6 @@
 <?php
 /*
- * MikoPBX - free phone system for small business
+ * Attanasionet PBX-Voip - free phone system for small business
  * Copyright © 2017-2023 Alexey Portnov and Nikolay Beketov
  *
  * This program is free software: you can redistribute it and/or modify
@@ -80,7 +80,7 @@ return [
     'ext_ModuleChangeStatusError' => 'Problem with module status',
     'ext_ModuleChangedObjects' => 'Changed the following objects',
     'ext_ModuleChangelogTab' => 'Version history',
-    'ext_ModuleDependsHigherVersion' => '%version% or a newer version of MikoPBX is required to install the module',
+    'ext_ModuleDependsHigherVersion' => '%version% or a newer version of Attanasionet PBX-Voip is required to install the module',
     'ext_ModuleDescriptionTab' => 'Module description',
     'ext_ModuleDisabledStatusDisabled' => 'Module disabled',
     'ext_ModuleDisabledStatusEnabled' => 'Module enabled',
@@ -114,7 +114,7 @@ return [
     'ext_SettingsForModule' => 'Settings for module:',
     'ext_ShowModuleItemAtMainMenu' => 'Show item in sidebar menu',
     'ext_ShowModuleRepoDetails' => 'Open detailed module description',
-    'ext_SystemVersionRequired' => 'Minimum compatible version of MikoPBX',
+    'ext_SystemVersionRequired' => 'Minimum compatible version of Attanasionet PBX-Voip',
     'ext_TableColumnDescription' => 'Module name',
     'ext_TableColumnDeveloper' => 'Creator',
     'ext_TableColumnVersion' => 'Version',
@@ -146,6 +146,6 @@ return [
     'ext_InvalidModuleUniqueID' => 'The moduleUniqueID field in module.json of the archive %filePath% is invalid: only Latin letters, digits, "_" and "-" are allowed, up to 128 characters',
 
     // Module compatibility validation
-    'ext_ModuleIncompatibleWithVersion' => 'Module %module% is incompatible with current MikoPBX version',
-    'ext_ModuleMethodSignatureIncompatibility' => 'Module %module% is incompatible with current MikoPBX version: method signature incompatibility detected',
+    'ext_ModuleIncompatibleWithVersion' => 'Module %module% is incompatible with current Attanasionet PBX-Voip version',
+    'ext_ModuleMethodSignatureIncompatibility' => 'Module %module% is incompatible with current Attanasionet PBX-Voip version: method signature incompatibility detected',
 ];

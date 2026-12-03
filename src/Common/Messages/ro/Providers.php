@@ -329,7 +329,7 @@ return [
     'pr_ProviderStatusUnreachable' => 'Furnizorul este inaccesibil',
     'pr_ProviderStatusUnregistered' => 'Pierderea înregistrării',
     'pr_QualifyInstructionsIAX' => 'Când această opțiune este activată, Asterisk va trimite pachete SIP Options. Acest lucru este necesar pentru a suporta tunelul NAT pe router.',
-    'pr_QualifySessionTooltip_desc' => 'Când este activat, MikoPBX va trimite pachete SIP OPTIONS cu frecvența specificată.',
+    'pr_QualifySessionTooltip_desc' => 'Când este activat, Attanasionet PBX-Voip va trimite pachete SIP OPTIONS cu frecvența specificată.',
     'pr_QualifySessionTooltip_header' => 'Suport pentru sesiunea NAT',
     'pr_QualifySessionTooltip_purpose' => 'Destinație',
     'pr_QualifySessionTooltip_purpose_desc' => 'Suport pentru tunelul NAT pe router și verificarea disponibilității furnizorului.',

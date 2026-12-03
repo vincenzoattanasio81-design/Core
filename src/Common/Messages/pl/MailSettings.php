@@ -1,7 +1,7 @@
 <?php
 return [
     /*
- * MikoPBX - free phone system for small business
+ * Attanasionet PBX-Voip - free phone system for small business
  * Copyright © 2017-2025 Alexey Portnov and Nikolay Beketov
  *
  * This program is free software: you can redistribute it and/or modify
@@ -382,7 +382,7 @@ return [
     'ms_EmailNotification_SSHPassword_ReviewSecuritySettings' => 'Sprawdź ustawienia zabezpieczeń',
     'ms_EmailNotification_SSHPassword_Footer' => 'To krytyczny alert bezpieczeństwa. Zignorowanie tego komunikatu może spowodować naruszenie bezpieczeństwa systemu.',
     // System Problems Notifications
-    'ms_EmailNotification_SystemProblems_Subject' => 'Wykryto problemy w MikoPBX.',
+    'ms_EmailNotification_SystemProblems_Subject' => 'Wykryto problemy w Attanasionet PBX-Voip.',
     'ms_EmailNotification_SystemProblems_Preheader' => 'Wymagana uwaga administratora',
     'ms_EmailNotification_SystemProblems_Message' => 'System wykrył %count% problem(ów) wymagających Twojej uwagi.',
     'ms_EmailNotification_SystemProblems_GoToAdminPanel' => 'Przejdź do panelu sterowania',
@@ -404,7 +404,7 @@ return [
     'ms_EmailNotification_SSHPassword_IPAddress' => 'Adres IP',
     'ms_EmailNotification_SSHPassword_Time' => 'Czas zmian',
     'ms_EmailNotification_SSHPassword_SecurityNotice' => 'Ostrzeżenie bezpieczeństwa',
-    'ms_EmailNotification_SSHPassword_SecurityAction' => 'Hasło SSH zostało zmienione poza interfejsem webowym MikoPBX. Jeśli to nie Ty, natychmiast sprawdź ustawienia zabezpieczeń.',
+    'ms_EmailNotification_SSHPassword_SecurityAction' => 'Hasło SSH zostało zmienione poza interfejsem webowym Attanasionet PBX-Voip. Jeśli to nie Ty, natychmiast sprawdź ustawienia zabezpieczeń.',
     'ms_EmailNotification_SystemProblems_DetectedProblems' => 'Odkryte problemy',
     'ms_EmailNotification_SystemProblems_ActionRequired' => 'Wymagane działanie',
     'ms_EmailNotification_SystemProblems_PleaseResolve' => 'Prosimy o jak najszybsze rozwiązanie zidentyfikowanych problemów w celu zapewnienia stabilnej pracy stacji telefonicznej.',
@@ -440,7 +440,7 @@ return [
     'ms_EmailNotification_Voicemail_Date' => 'Data i godzina',
     'ms_EmailNotification_Voicemail_HelpText' => 'Możesz odsłuchać nagranie, otwierając załączony plik audio.',
     // Login Notifications
-    'ms_EmailNotification_Login_Subject' => 'Zaloguj się do panelu administracyjnego MikoPBX',
+    'ms_EmailNotification_Login_Subject' => 'Zaloguj się do panelu administracyjnego Attanasionet PBX-Voip',
     'ms_EmailNotification_Login_Preheader' => 'Wykryto nowe logowanie',
     'ms_EmailNotification_Login_Message' => 'Wykryto logowanie do panelu administracyjnego Twojej centrali PBX.',
     'ms_EmailNotification_Login_Username' => 'użytkownik',

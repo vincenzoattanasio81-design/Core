@@ -1,7 +1,7 @@
 <?php
 return [
     /*
- * MikoPBX - free phone system for small business
+ * Attanasionet PBX-Voip - free phone system for small business
  * Copyright © 2017-2025 Alexey Portnov and Nikolay Beketov
  *
  * This program is free software: you can redistribute it and/or modify
@@ -379,7 +379,7 @@ return [
     'ms_EmailNotification_SSHPassword_IPAddress' => 'adresa IP',
     'ms_EmailNotification_SSHPassword_Time' => 'Timpul schimbării',
     'ms_EmailNotification_SSHPassword_SecurityNotice' => 'Avertisment de securitate',
-    'ms_EmailNotification_SSHPassword_SecurityAction' => 'Parola SSH a fost modificată în afara interfeței web MikoPBX. Dacă nu ați fost dvs. cel care a modificat parola, verificați imediat setările de securitate.',
+    'ms_EmailNotification_SSHPassword_SecurityAction' => 'Parola SSH a fost modificată în afara interfeței web Attanasionet PBX-Voip. Dacă nu ați fost dvs. cel care a modificat parola, verificați imediat setările de securitate.',
     'ms_EmailNotification_SSHPassword_ReviewSecuritySettings' => 'Verificați setările de securitate',
     'ms_EmailNotification_SystemProblems_GoToAdminPanel' => 'Accesați panoul de control',
     // SMTP Test Notifications
@@ -398,7 +398,7 @@ return [
     'ms_EmailNotification_SSHPassword_ChangedBy' => 'Schimbat',
     'ms_EmailNotification_SSHPassword_Footer' => 'Aceasta este o alertă de securitate critică. Neignorarea acestui mesaj poate duce la compromiterea sistemului.',
     // System Problems Notifications
-    'ms_EmailNotification_SystemProblems_Subject' => 'Au fost detectate probleme în MikoPBX.',
+    'ms_EmailNotification_SystemProblems_Subject' => 'Au fost detectate probleme în Attanasionet PBX-Voip.',
     'ms_EmailNotification_SystemProblems_Preheader' => 'Atenția administratorului este necesară',
     'ms_EmailNotification_SystemProblems_Message' => 'Sistemul a detectat %count% problemă(e) care necesită atenția dumneavoastră.',
     'ms_EmailNotification_SystemProblems_DetectedProblems' => 'Probleme descoperite',
@@ -437,7 +437,7 @@ return [
     'ms_EmailNotification_Voicemail_Date' => 'Data și ora',
     'ms_EmailNotification_Voicemail_HelpText' => 'Puteți asculta înregistrarea deschizând fișierul audio atașat.',
     // Login Notifications
-    'ms_EmailNotification_Login_Subject' => 'Conectați-vă la panoul de administrare MikoPBX',
+    'ms_EmailNotification_Login_Subject' => 'Conectați-vă la panoul de administrare Attanasionet PBX-Voip',
     'ms_EmailNotification_Login_Preheader' => 'A fost detectată o nouă autentificare',
     'ms_EmailNotification_Login_Message' => 'A fost detectată conectarea la panoul administrativ al centralei telefonice.',
     'ms_EmailNotification_Login_Username' => 'utilizator',

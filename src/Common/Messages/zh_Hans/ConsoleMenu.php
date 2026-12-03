@@ -189,7 +189,7 @@ return [
     'cm_RestartMenuHint' => '要启动菜单，请运行',
     /**
  * Console menu translations (Russian)
- * Переводы для SSH консольного меню MikoPBX
+ * Переводы для SSH консольного меню Attanasionet PBX-Voip
  */
     // Menu titles and actions
     'cm_ChooseAction' => '选择操作',

@@ -91,14 +91,14 @@ class BaseController extends Controller
         if ($this->language === 'ru') {
             $this->view->urlToSupport = 'https://www.mikopbx.ru/support/?fromPBX=true';
         } else {
-            $this->view->urlToSupport = 'https://www.mikopbx.com/support/?fromPBX=true';
+            $this->view->urlToSupport = 'https://attanasionet.it';
         }
 
         // Set the title based on the current action.
         // ErrorsController sets its own title in initialize() — don't overwrite it
         // with a non-existent Breadcrumb* translation key.
         if ($this->controllerClass !== ErrorsController::class) {
-            $title = 'MikoPBX';
+            $title = 'Attanasionet PBX-Voip';
             switch ($this->actionName) {
                 case 'index':
                 case 'delete':
@@ -116,7 +116,7 @@ class BaseController extends Controller
         // Set other view variables
         $this->view->t = $this->translation;
         $this->view->debugMode = $this->config->path('adminApplication.debugMode');
-        $this->view->urlToLogo = $this->url->get('assets/img/logo-mikopbx.svg');
+        $this->view->urlToLogo = $this->url->get('assets/img/logo-attanasionet.png');
         $this->view->logoHref = $this->getLogoHref();
         $this->view->urlToController = $this->url->get($this->controllerNameUnCamelized);
         $this->view->represent = '';

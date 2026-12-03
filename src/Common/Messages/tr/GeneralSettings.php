@@ -1,7 +1,7 @@
 <?php
 return [
     /*
- * MikoPBX - free phone system for small business
+ * Attanasionet PBX-Voip - free phone system for small business
  * Copyright © 2017-2023 Alexey Portnov and Nikolay Beketov
  *
  * This program is free software: you can redistribute it and/or modify
@@ -223,15 +223,15 @@ return [
     'gs_SystemEmailForNotifications' => 'Sistem e-posta adresi',
     'gs_SystemEmailForNotificationsDescription' => 'Sistem bildirimleri ve uyarıları için e-posta adresi.',
     'gs_CloudInstanceId' => 'Bulut örneği ID',
-    'gs_CloudInstanceIdDescription' => 'Bu MikoPBX bulut örneği için benzersiz ID.',
+    'gs_CloudInstanceIdDescription' => 'Bu Attanasionet PBX-Voip bulut örneği için benzersiz ID.',
     'gs_CloudPublicKey' => 'Bulut genel anahtarı',
     'gs_CloudPublicKeyDescription' => 'Bulut hizmetleriyle güvenli iletişim için genel anahtar.',
     'gs_CloudSecretKey' => 'Bulut gizli anahtarı',
     'gs_CloudSecretKeyDescription' => 'Bulut hizmet kimlik doğrulaması için gizli anahtar.',
     'gs_PBXVersion' => 'PBX sürümü',
-    'gs_PBXVersionDescription' => 'MikoPBX sisteminin mevcut sürümü.',
+    'gs_PBXVersionDescription' => 'Attanasionet PBX-Voip sisteminin mevcut sürümü.',
     'gs_BuildNumber' => 'Yapı numarası',
-    'gs_BuildNumberDescription' => 'Bu MikoPBX sürümü için yapı numarası.',
+    'gs_BuildNumberDescription' => 'Bu Attanasionet PBX-Voip sürümü için yapı numarası.',
     'gs_ExternalSIPHostname' => 'Harici SIP hostname',
     'gs_ExternalSIPHostnameDescription' => 'Dışarıdan SIP bağlantıları için genel hostname veya IP adresi.',
     'gs_ExternalSIPPort' => 'Harici SIP portu',
@@ -243,9 +243,9 @@ return [
     'gs_LicenseKey' => 'Lisans anahtarı',
     'gs_LicenseKeyDescription' => 'Gelişmiş özellikler için ticari lisans anahtarı.',
     'gs_MarketPlaceLogin' => 'Pazaryeri girişi',
-    'gs_MarketPlaceLoginDescription' => 'Modül indirmek için MikoPBX pazaryeri kullanıcı adı.',
+    'gs_MarketPlaceLoginDescription' => 'Modül indirmek için Attanasionet PBX-Voip pazaryeri kullanıcı adı.',
     'gs_MarketPlacePassword' => 'Pazaryeri şifresi',
-    'gs_MarketPlacePasswordDescription' => 'MikoPBX pazaryeri için şifre.',
+    'gs_MarketPlacePasswordDescription' => 'Attanasionet PBX-Voip pazaryeri için şifre.',
     'gs_PBXCallParkingExt' => 'Arama park etme dahili numarası',
     'gs_PBXCallParkingExtDescription' => 'Aramaları park etmek için dahili numara.',
     'gs_PBXCallParkingStartSlot' => 'İlk park yeri',
@@ -877,7 +877,7 @@ return [
     'gs_AJAMEnabledTooltip_disable_1' => 'PBX ile çalışan hiçbir web uygulaması bulunmamaktadır.',
     'gs_AJAMEnabledTooltip_disable_2' => 'Yalnızca doğrudan AMI bağlantısı kullanılır.',
     'gs_AJAMEnabledTooltip_disable_3' => 'Açık bağlantı noktalarının en aza indirilmesine yönelik gereksinimler',
-    'gs_AJAMEnabledTooltip_warning' => 'Bazı MikoPBX modülleri, çalışma prensipleri için AJAM\'ı kullanabilir.',
+    'gs_AJAMEnabledTooltip_warning' => 'Bazı Attanasionet PBX-Voip modülleri, çalışma prensipleri için AJAM\'ı kullanabilir.',
     'gs_AJAMEnabledTooltip_note' => 'AJAM, AMI yöneticileriyle aynı kimlik bilgilerini kullanır.',
     // SSHAuthorizedKeys tooltip
     'gs_SSHAuthorizedKeysTooltip_header' => 'SSH yetkili anahtarları',
@@ -921,7 +921,7 @@ return [
     'gs_WEBHTTPSPublicKeyTooltip_header' => 'SSL/TLS sertifikası (açık anahtar)',
     'gs_WEBHTTPSPublicKeyTooltip_desc' => 'HTTPS bağlantılarını şifrelemek ve iletilen verileri korumak için kullanılan SSL/TLS sertifikasının herkese açık kısmı.',
     'gs_WEBHTTPSPublicKeyTooltip_what_is_desc' => 'Bir sunucunun orijinalliğini doğrulayan ve tarayıcı ile sunucu arasında veri şifrelemesini sağlayan dijital bir belge.',
-    'gs_WEBHTTPSPublicKeyTooltip_where_used' => 'MikoPBX\'te nerede kullanılır:',
+    'gs_WEBHTTPSPublicKeyTooltip_where_used' => 'Attanasionet PBX-Voip\'te nerede kullanılır:',
     'gs_WEBHTTPSPublicKeyTooltip_used_nginx' => 'Web arayüzüne HTTPS erişimi (Nginx)',
     'gs_WEBHTTPSPublicKeyTooltip_used_webrtc' => 'WebRTC bağlantıları (tarayıcı çağrıları için gereklidir)',
     'gs_WEBHTTPSPublicKeyTooltip_used_ajam' => 'HTTPS üzerinden güvenli AJAM bağlantıları',
@@ -929,7 +929,7 @@ return [
     'gs_WEBHTTPSPublicKeyTooltip_format' => 'Sertifika formatı:',
     'gs_WEBHTTPSPublicKeyTooltip_format_desc' => 'PEM formatı, -----BEGIN CERTIFICATE----- ile başlar ve -----END CERTIFICATE----- ile biter.',
     'gs_WEBHTTPSPublicKeyTooltip_obtain' => 'Sertifika alma yöntemleri:',
-    'gs_WEBHTTPSPublicKeyTooltip_obtain_letsencrypt' => 'MikoPBX için Let\'s Encrypt modülü - ücretsiz sertifikaları otomatik olarak edinir ve günceller.',
+    'gs_WEBHTTPSPublicKeyTooltip_obtain_letsencrypt' => 'Attanasionet PBX-Voip için Let\'s Encrypt modülü - ücretsiz sertifikaları otomatik olarak edinir ve günceller.',
     'gs_WEBHTTPSPublicKeyTooltip_obtain_ca' => 'Sertifikasyon yetkilisi (DigiCert, Comodo, GlobalSign) üzerinden satın alma işlemi.',
     'gs_SIPAuthPrefixTooltip_when_to_use' => 'Önek ne zaman kullanılır:',
     'gs_SIPAuthPrefixTooltip_use_1' => 'Harici SIP cihazlarını internet üzerinden bağlama',
@@ -958,7 +958,7 @@ return [
     'gs_SendMetricsTooltip_desc' => 'Ürün kalitesini artırmak için hata bilgilerini otomatik olarak Sentry\'ye gönderin.',
     'gs_SendMetricsTooltip_collected_crashes' => 'PHP istisnaları ve kritik arka uç hataları',
     'gs_SendMetricsTooltip_collected_performance' => 'Performans ölçütleri ve yanıt süresi',
-    'gs_SendMetricsTooltip_collected_version' => 'MikoPBX sürümü ve yüklü modüller',
+    'gs_SendMetricsTooltip_collected_version' => 'Attanasionet PBX-Voip sürümü ve yüklü modüller',
     'gs_SendMetricsTooltip_collected_environment' => 'Ortam türü (üretim/geliştirme)',
     'gs_SendMetricsTooltip_benefit_quick_fixes' => 'Geliştiricilere sorunlar hakkında otomatik bildirim',
     'gs_SendMetricsTooltip_benefit_stability' => 'Yeni sürümlerde hızlı hata düzeltmeleri.',

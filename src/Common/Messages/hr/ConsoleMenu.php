@@ -124,7 +124,7 @@ return [
     'cm_SubnetValidationFailed' => 'Nevažeći prefiks. IPv4: 1-32 (npr. 24), IPv6: 1-128 (npr. 64)',
     /**
  * Console menu translations (Russian)
- * Переводы для SSH консольного меню MikoPBX
+ * Переводы для SSH консольного меню Attanasionet PBX-Voip
  */
     // Menu titles and actions
     'cm_ChooseAction' => 'Odaberite radnju',

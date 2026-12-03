@@ -329,7 +329,7 @@ return [
     'pr_ProviderStatusUnreachable' => 'Poskytovatel nedostupný',
     'pr_ProviderStatusUnregistered' => 'Ztráta registrace',
     'pr_QualifyInstructionsIAX' => 'Pokud je tato možnost povolena, Asterisk bude odesílat pakety SIP Options. To je nezbytné pro podporu tunelování NAT ve vašem routeru.',
-    'pr_QualifySessionTooltip_desc' => 'Při zapnutí bude MikoPBX odesílat pakety SIP OPTIONS se stanovenou frekvencí.',
+    'pr_QualifySessionTooltip_desc' => 'Při zapnutí bude Attanasionet PBX-Voip odesílat pakety SIP OPTIONS se stanovenou frekvencí.',
     'pr_QualifySessionTooltip_header' => 'Podpora NAT relace',
     'pr_QualifySessionTooltip_purpose' => 'Účel',
     'pr_QualifySessionTooltip_purpose_desc' => 'Podpora NAT tunelování na routeru a kontrola dostupnosti poskytovatele.',

@@ -189,7 +189,7 @@ return [
     'cm_From' => 'Vel',
     /**
  * Console menu translations (Russian)
- * Переводы для SSH консольного меню MikoPBX
+ * Переводы для SSH консольного меню Attanasionet PBX-Voip
  */
     // Menu titles and actions
     'cm_ChooseAction' => 'Válasszon egy műveletet',

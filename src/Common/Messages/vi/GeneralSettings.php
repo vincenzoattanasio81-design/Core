@@ -1,7 +1,7 @@
 <?php
 return [
     /*
- * MikoPBX - free phone system for small business
+ * Attanasionet PBX-Voip - free phone system for small business
  * Copyright © 2017-2023 Alexey Portnov and Nikolay Beketov
  *
  * This program is free software: you can redistribute it and/or modify
@@ -223,15 +223,15 @@ return [
     'gs_SystemEmailForNotifications' => 'Địa chỉ email hệ thống',
     'gs_SystemEmailForNotificationsDescription' => 'Địa chỉ email cho thông báo hệ thống và cảnh báo.',
     'gs_CloudInstanceId' => 'ID phiên bản cloud',
-    'gs_CloudInstanceIdDescription' => 'ID duy nhất cho phiên bản cloud MikoPBX này.',
+    'gs_CloudInstanceIdDescription' => 'ID duy nhất cho phiên bản cloud Attanasionet PBX-Voip này.',
     'gs_CloudPublicKey' => 'Khóa công khai cloud',
     'gs_CloudPublicKeyDescription' => 'Khóa công khai để giao tiếp bảo mật với dịch vụ cloud.',
     'gs_CloudSecretKey' => 'Khóa bí mật cloud',
     'gs_CloudSecretKeyDescription' => 'Khóa bí mật để xác thực dịch vụ cloud.',
     'gs_PBXVersion' => 'Phiên bản PBX',
-    'gs_PBXVersionDescription' => 'Phiên bản hiện tại của hệ thống MikoPBX.',
+    'gs_PBXVersionDescription' => 'Phiên bản hiện tại của hệ thống Attanasionet PBX-Voip.',
     'gs_BuildNumber' => 'Số build',
-    'gs_BuildNumberDescription' => 'Số build cho phiên bản MikoPBX này.',
+    'gs_BuildNumberDescription' => 'Số build cho phiên bản Attanasionet PBX-Voip này.',
     'gs_ExternalSIPHostname' => 'Hostname SIP bên ngoài',
     'gs_ExternalSIPHostnameDescription' => 'Hostname công khai hoặc địa chỉ IP cho kết nối SIP từ bên ngoài.',
     'gs_ExternalSIPPort' => 'Cổng SIP bên ngoài',
@@ -243,9 +243,9 @@ return [
     'gs_LicenseKey' => 'Khóa giấy phép',
     'gs_LicenseKeyDescription' => 'Khóa giấy phép thương mại cho các tính năng nâng cao.',
     'gs_MarketPlaceLogin' => 'Đăng nhập marketplace',
-    'gs_MarketPlaceLoginDescription' => 'Tên người dùng cho marketplace MikoPBX để tải xuống module.',
+    'gs_MarketPlaceLoginDescription' => 'Tên người dùng cho marketplace Attanasionet PBX-Voip để tải xuống module.',
     'gs_MarketPlacePassword' => 'Mật khẩu marketplace',
-    'gs_MarketPlacePasswordDescription' => 'Mật khẩu cho marketplace MikoPBX.',
+    'gs_MarketPlacePasswordDescription' => 'Mật khẩu cho marketplace Attanasionet PBX-Voip.',
     'gs_PBXCallParkingExt' => 'Số máy lẻ đỗ cuộc gọi',
     'gs_PBXCallParkingExtDescription' => 'Số máy lẻ để đỗ cuộc gọi.',
     'gs_PBXCallParkingStartSlot' => 'Vị trí đỗ đầu tiên',
@@ -526,7 +526,7 @@ return [
     'gs_SSH_ID_RSA_PUBTooltip_header' => 'Khóa công khai PBX',
     'gs_SSH_ID_RSA_PUBTooltip_desc' => 'Khóa công khai RSA của tổng đài PBX này dùng để kết nối với các hệ thống khác mà không cần mật khẩu.',
     'gs_WEBHTTPSPublicKeyTooltip_obtain' => 'Các phương pháp để nhận được chứng chỉ:',
-    'gs_WEBHTTPSPublicKeyTooltip_obtain_letsencrypt' => 'Mô-đun Let\'s Encrypt dành cho MikoPBX - tự động lấy và cập nhật chứng chỉ miễn phí',
+    'gs_WEBHTTPSPublicKeyTooltip_obtain_letsencrypt' => 'Mô-đun Let\'s Encrypt dành cho Attanasionet PBX-Voip - tự động lấy và cập nhật chứng chỉ miễn phí',
     'gs_WEBHTTPSPublicKeyTooltip_footer' => 'Lưu ý quan trọng: Sau khi thay đổi chứng chỉ, máy chủ web sẽ khởi động lại.',
     'gs_WEBHTTPSPrivateKeyTooltip_security_3' => 'Cập nhật chứng chỉ và khóa thường xuyên',
     'gs_WEBHTTPSPrivateKeyTooltip_security_4' => 'Nếu bị xâm phạm, hãy thay thế cặp khóa ngay lập tức.',
@@ -958,7 +958,7 @@ return [
     'gs_AJAMEnabledTooltip_default_desc' => 'Đã bật (bắt buộc đối với giao diện web)',
     'gs_AJAMEnabledTooltip_when_disable' => 'Khi nào bạn có thể vô hiệu hóa:',
     'gs_AJAMEnabledTooltip_disable_1' => 'Hiện không có ứng dụng web nào hoạt động được với hệ thống PBX.',
-    'gs_AJAMEnabledTooltip_warning' => 'Một số mô-đun MikoPBX có thể sử dụng AJAM cho hoạt động của chúng.',
+    'gs_AJAMEnabledTooltip_warning' => 'Một số mô-đun Attanasionet PBX-Voip có thể sử dụng AJAM cho hoạt động của chúng.',
     'gs_AJAMEnabledTooltip_note' => 'AJAM sử dụng cùng thông tin xác thực với trình quản lý AMI.',
     // SSHAuthorizedKeys tooltip
     'gs_SSHAuthorizedKeysTooltip_header' => 'Khóa được ủy quyền SSH',
@@ -1001,7 +1001,7 @@ return [
     'gs_WEBHTTPSPublicKeyTooltip_desc' => 'Phần công khai của chứng chỉ SSL/TLS dùng để mã hóa các kết nối HTTPS và bảo vệ dữ liệu được truyền tải.',
     'gs_WEBHTTPSPublicKeyTooltip_what_is' => 'Chứng chỉ SSL là gì?',
     'gs_WEBHTTPSPublicKeyTooltip_what_is_desc' => 'Một tài liệu kỹ thuật số xác minh tính xác thực của máy chủ và đảm bảo mã hóa dữ liệu giữa trình duyệt và máy chủ.',
-    'gs_WEBHTTPSPublicKeyTooltip_where_used' => 'Nó được sử dụng ở đâu trong MikoPBX:',
+    'gs_WEBHTTPSPublicKeyTooltip_where_used' => 'Nó được sử dụng ở đâu trong Attanasionet PBX-Voip:',
     'gs_WEBHTTPSPublicKeyTooltip_used_nginx' => 'Truy cập HTTPS vào giao diện web (Nginx)',
     'gs_WEBHTTPSPublicKeyTooltip_used_ajam' => 'Kết nối AJAM an toàn thông qua HTTPS',
     'gs_WEBHTTPSPublicKeyTooltip_used_api' => 'API REST bảo mật dành cho việc tích hợp',
@@ -1034,7 +1034,7 @@ return [
     'gs_SendMetricsTooltip_purpose' => 'Mục đích của chức năng:',
     'gs_SendMetricsTooltip_purpose_desc' => 'Thu thập và phân tích các lỗi ở giao diện người dùng và máy chủ để nhanh chóng khắc phục sự cố và cải thiện tính ổn định của hệ thống.',
     'gs_SendMetricsTooltip_collected_performance' => 'Các chỉ số hiệu năng và thời gian phản hồi',
-    'gs_SendMetricsTooltip_collected_version' => 'Phiên bản MikoPBX và các mô-đun đã cài đặt',
+    'gs_SendMetricsTooltip_collected_version' => 'Phiên bản Attanasionet PBX-Voip và các mô-đun đã cài đặt',
     'gs_SendMetricsTooltip_collected_environment' => 'Loại môi trường (sản xuất/phát triển)',
     'gs_SendMetricsTooltip_benefits' => 'Lợi ích của sự hòa nhập:',
     'gs_SendMetricsTooltip_benefit_quick_fixes' => 'Thông báo tự động cho nhà phát triển về các sự cố',

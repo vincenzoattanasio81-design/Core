@@ -38,7 +38,7 @@ return [
     'cm_NotConfigured' => 'Non configurato',
     /**
  * Console menu translations (Russian)
- * Переводы для SSH консольного меню MikoPBX
+ * Переводы для SSH консольного меню Attanasionet PBX-Voip
  */
     // Menu titles and actions
     'cm_ChooseAction' => 'Seleziona un\'azione',

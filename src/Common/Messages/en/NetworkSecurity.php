@@ -1,7 +1,7 @@
 <?php
 return [
     /*
- * MikoPBX - free phone system for small business
+ * Attanasionet PBX-Voip - free phone system for small business
  * Copyright © 2017-2023 Alexey Portnov and Nikolay Beketov
  *
  * This program is free software: you can redistribute it and/or modify
@@ -140,8 +140,8 @@ return [
     'fw_ItIsLocalNetwork' => 'This is VPN or local network, phones from this network connect to the PBX directly without NAT routing',
     'fw_LocalAddressDetection' => 'Device addresses will be detected as local',
     'fw_LocalhostOnly' => 'Localhost connections only',
-    'fw_LocalNetworkTooltip' => 'Specify this option for local networks or VPN where devices connect to MikoPBX directly without NAT. This affects SIP packet processing and allows proper detection of device addresses in local network.',
-    'fw_LocalNetworksRule' => 'Subnet where MikoPBX is located',
+    'fw_LocalNetworkTooltip' => 'Specify this option for local networks or VPN where devices connect to Attanasionet PBX-Voip directly without NAT. This affects SIP packet processing and allows proper detection of device addresses in local network.',
+    'fw_LocalNetworksRule' => 'Subnet where Attanasionet PBX-Voip is located',
     'fw_NATHandling' => 'Network',
     'fw_NeedConfigureRule' => 'Configuration required',
     'fw_NewerBlockIp' => 'Never block addresses from this network, ignore phone authorization errors and password entry errors in Web interface',
@@ -186,7 +186,7 @@ return [
     'fw_sshDescription' => 'SSH - root access to system console',
     'fw_sshDescriptionHint' => 'SSH (Secure Shell) - secure access to Linux command line<br>Used for remote system administration<br>Connection with root login and password or SSH key',
     'fw_webDescription' => 'WEB - access to this web interface',
-    'fw_webDescriptionHint' => 'HTTP/HTTPS - protocols for accessing MikoPBX web interface<br>Access via browser with administrator login and password<br>HTTPS is recommended for security',
+    'fw_webDescriptionHint' => 'HTTP/HTTPS - protocols for accessing Attanasionet PBX-Voip web interface<br>Access via browser with administrator login and password<br>HTTPS is recommended for security',
     // IPv6 Firewall Support
     'fw_ValidateIPv4Address' => 'Invalid IPv4 address format',
     'fw_ValidateIPv6Address' => 'Invalid IPv6 address format',
@@ -278,7 +278,7 @@ return [
     'f2b_MaxRetryTooltip_how_it_works_desc' => 'Fail2Ban analyzes Asterisk, SSH and web interface logs. When the threshold is reached within the observation window, the IP is blocked at the firewall or Asterisk ACL level.',
     'f2b_MaxRetryTooltip_examples_header' => 'Recommended values:',
     'f2b_MaxRetryTooltip_example_3' => '2–5 — for public servers with high attack risk',
-    'f2b_MaxRetryTooltip_example_5' => '5–10 — standard MikoPBX protection (balance of security and convenience)',
+    'f2b_MaxRetryTooltip_example_5' => '5–10 — standard Attanasionet PBX-Voip protection (balance of security and convenience)',
     'f2b_MaxRetryTooltip_example_10' => '10–20 — for office networks with frequent user errors',
     'f2b_MaxRetryTooltip_warning_header' => '⚠️ Important',
     'f2b_MaxRetryTooltip_warning' => 'Too low a value may block legitimate users on accidental password entry errors. Consider the specifics of your network.',
@@ -306,7 +306,7 @@ return [
     'f2b_BanTimeTooltip_desc' => 'How long an IP address is blocked after exceeding the failed attempts limit. After this time, the IP is automatically unblocked.',
     'f2b_BanTimeTooltip_duration_header' => 'Slider values:',
     'f2b_BanTimeTooltip_1hour' => '3 hours — initial block for first violations',
-    'f2b_BanTimeTooltip_24hours' => '12 hours — MikoPBX standard, optimal protection',
+    'f2b_BanTimeTooltip_24hours' => '12 hours — Attanasionet PBX-Voip standard, optimal protection',
     'f2b_BanTimeTooltip_7days' => '24 hours — enhanced protection for public services',
     'f2b_BanTimeTooltip_note' => '3–7 days — maximum protection against repeated attacks',
     'f2b_BanTimeTooltip_warning_header' => '💡 Recommendation',
@@ -316,7 +316,7 @@ return [
     'f2b_FindTimeTooltip_desc' => 'Time interval for counting failed attempts. If the number of attempts exceeds maxretry during this period, the IP will be blocked.',
     'f2b_FindTimeTooltip_window_header' => 'Slider values:',
     'f2b_FindTimeTooltip_10min' => '10 min — protection against fast brute-force attacks',
-    'f2b_FindTimeTooltip_30min' => '30 min — MikoPBX standard, protection balance',
+    'f2b_FindTimeTooltip_30min' => '30 min — Attanasionet PBX-Voip standard, protection balance',
     'f2b_FindTimeTooltip_1hour' => '1 hour — for detecting slow scanning',
     'f2b_FindTimeTooltip_3hours' => '3 hours — for cautious scanners during the workday',
     'f2b_FindTimeTooltip_note' => '⚠️ Too short a window will not protect against distributed attacks, too long may block users for errors at different times of day.',

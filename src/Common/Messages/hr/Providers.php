@@ -329,7 +329,7 @@ return [
     'pr_ProviderStatusUnreachable' => 'Davatelj usluga nedostupan',
     'pr_ProviderStatusUnregistered' => 'Gubitak registracije',
     'pr_QualifyInstructionsIAX' => 'Kada je ova opcija omogućena, Asterisk će slati pakete SIP Options. Ovo je neophodno za podršku NAT tuneliranja na vašem usmjerivaču.',
-    'pr_QualifySessionTooltip_desc' => 'Kad je omogućeno, MikoPBX će slati SIP OPTIONS pakete na određenoj frekvenciji.',
+    'pr_QualifySessionTooltip_desc' => 'Kad je omogućeno, Attanasionet PBX-Voip će slati SIP OPTIONS pakete na određenoj frekvenciji.',
     'pr_QualifySessionTooltip_header' => 'Podrška NAT sesije',
     'pr_QualifySessionTooltip_purpose' => 'Svrha',
     'pr_QualifySessionTooltip_purpose_desc' => 'Podrška NAT tuneliranja na usmjerivaču i provjera dostupnosti davatelja usluga.',

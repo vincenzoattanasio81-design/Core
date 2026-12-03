@@ -329,7 +329,7 @@ return [
     'pr_ProviderStatusUnreachable' => 'ผู้ให้บริการติดต่อไม่ได้',
     'pr_ProviderStatusUnregistered' => 'สูญเสียการลงทะเบียน',
     'pr_QualifyInstructionsIAX' => 'เมื่อเปิดใช้งานตัวเลือกนี้ Asterisk จะส่งแพ็กเก็ต SIP Options นี่เป็นสิ่งจำเป็นเพื่อรองรับ NAT tunneling บนเราเตอร์ของคุณ',
-    'pr_QualifySessionTooltip_desc' => 'เมื่อเปิดใช้งาน MikoPBX จะส่งแพ็กเก็ต SIP OPTIONS ด้วยความถี่ที่ระบุ',
+    'pr_QualifySessionTooltip_desc' => 'เมื่อเปิดใช้งาน Attanasionet PBX-Voip จะส่งแพ็กเก็ต SIP OPTIONS ด้วยความถี่ที่ระบุ',
     'pr_QualifySessionTooltip_header' => 'การสนับสนุนเซสชัน NAT',
     'pr_QualifySessionTooltip_purpose' => 'วัตถุประสงค์',
     'pr_QualifySessionTooltip_purpose_desc' => 'รองรับ NAT tunneling บนเราเตอร์และตรวจสอบความพร้อมใช้งานของผู้ให้บริการ',
